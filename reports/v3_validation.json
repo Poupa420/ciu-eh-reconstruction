@@ -1,0 +1,243 @@
+{
+ "confidence_counts": {
+  "verified": 17,
+  "missing": 1,
+  "estimated": 641,
+  "image-derived": 176,
+  "provisional": 7
+ },
+ "fibaa_net_area_placed_m2": {
+  "L0": 897.6,
+  "L1": 883.6,
+  "L2": 1422.1
+ },
+ "ifc_classes": {
+  "IfcWall": 209,
+  "IfcMember": 121,
+  "IfcCovering": 103,
+  "IfcFurniture": 88,
+  "IfcSpace": 69,
+  "IfcDoor": 65,
+  "IfcLightFixture": 58,
+  "IfcWindow": 41,
+  "IfcOpeningElement": 40,
+  "IfcShadingDevice": 19,
+  "IfcRailing": 10,
+  "IfcSlab": 9,
+  "IfcColumn": 7,
+  "IfcStairFlight": 6,
+  "IfcBuildingStorey": 4,
+  "IfcBuildingElementProxy": 3,
+  "IfcSanitaryTerminal": 3,
+  "IfcRoof": 1,
+  "IfcBuilding": 1,
+  "IfcSite": 1
+ },
+ "EH_DigitalTwin_V3.glb": {
+  "nodes": 895,
+  "meshes": 756,
+  "materials": 33
+ },
+ "EH_Exterior_V3.glb": {
+  "nodes": 386,
+  "meshes": 247,
+  "materials": 17
+ },
+ "checks": [
+  {
+   "check": "all element meshes finite / valid indices",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "check": "element meshes closed & consistently oriented (index-welded, open-edge test only)",
+   "result": "PASS",
+   "detail": "837/837 closed; open (mostly per-box meshes that are closed per part but not welded): 0"
+  },
+  {
+   "check": "degenerate triangles",
+   "result": "PASS",
+   "detail": "0"
+  },
+  {
+   "check": "no open edges (every directed edge has its opposite)",
+   "result": "PASS",
+   "detail": "837/837"
+  },
+  {
+   "check": "manifold edges (multi-part meshes: touching boxes share edges)",
+   "result": "PASS",
+   "detail": "index-based: 0 meshes with an edge used >2x. Parts inside one element (desk boxes, step blocks) are separate closed shells that may TOUCH geometrically (independent QA counted 195 such meshes) - fine for rendering/BIM; run a boolean union before 3D printing or CFD"
+  },
+  {
+   "check": "every element has confidence + source",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "check": "stair flights reach the next floor level (\u00b12 cm)",
+   "result": "PASS",
+   "detail": "[('SF-L0-1', np.float64(3.9), 3.9), ('SF-L1-1', np.float64(8.1), 8.1), ('SF-L0-2', np.float64(3.9), 3.9), ('SF-L1-2', np.float64(8.1), 8.1)]"
+  },
+  {
+   "check": "SL-L1 has wells/void (more vertices than outline)",
+   "result": "PASS",
+   "detail": "25 top verts vs 13 outline"
+  },
+  {
+   "check": "SL-L2 has wells/void (more vertices than outline)",
+   "result": "PASS",
+   "detail": "25 top verts vs 13 outline"
+  },
+  {
+   "check": "all 46 FIBAA rooms placed",
+   "result": "PASS",
+   "detail": "{'L0': 897.6, 'L1': 883.6, 'L2': 1422.1}"
+  },
+  {
+   "check": "every room has a door",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "IFC4 schema validation (ifcopenshell.validate)",
+   "result": "PASS",
+   "detail": "0 issues"
+  },
+  {
+   "check": "every physical IfcElement has Pset CIU_Provenance",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "check": "every IfcElement is contained in a storey",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "check": "IFC has >= 4 IfcStairFlight",
+   "result": "PASS",
+   "detail": "6"
+  },
+  {
+   "check": "IFC has >= 60 IfcDoor",
+   "result": "PASS",
+   "detail": "65"
+  },
+  {
+   "check": "IFC has >= 50 IfcFurniture",
+   "result": "PASS",
+   "detail": "88"
+  },
+  {
+   "check": "IFC has >= 40 IfcLightFixture",
+   "result": "PASS",
+   "detail": "58"
+  },
+  {
+   "check": "IFC has >= 60 IfcCovering",
+   "result": "PASS",
+   "detail": "103"
+  },
+  {
+   "check": "IFC has >= 50 IfcSpace",
+   "result": "PASS",
+   "detail": "69"
+  },
+  {
+   "check": "IFC geometry tessellates (every 7th element)",
+   "result": "PASS",
+   "detail": "112/112"
+  },
+  {
+   "check": "EH_DigitalTwin_V3.glb: glTF 2.0 binary, length matches",
+   "result": "PASS",
+   "detail": "7477 kB"
+  },
+  {
+   "check": "EH_DigitalTwin_V3.glb: nodes carry provenance extras",
+   "result": "PASS",
+   "detail": "895/895 nodes, 756 meshes"
+  },
+  {
+   "check": "EH_Exterior_V3.glb: glTF 2.0 binary, length matches",
+   "result": "PASS",
+   "detail": "1535 kB"
+  },
+  {
+   "check": "EH_Exterior_V3.glb: nodes carry provenance extras",
+   "result": "PASS",
+   "detail": "386/386 nodes, 247 meshes"
+  },
+  {
+   "check": "EH_DigitalTwin_V3.blend opens headless",
+   "result": "PASS",
+   "detail": "BLENDOK 965 {'partition': 147, 'tree': 140, 'furniture': 88, 'door': 65, 'door_frame': 65, 'floor_finish': 63}"
+  },
+  {
+   "check": "EH_Exterior_V3.blend opens headless",
+   "result": "PASS",
+   "detail": "BLENDOK 390 {'tree': 140, 'wall': 49, 'frame': 40, 'window': 40, 'cladding': 21, 'bracket': 16}"
+  },
+  {
+   "check": "EH_Interior_V3.blend opens headless",
+   "result": "PASS",
+   "detail": "BLENDOK 709 {'partition': 147, 'furniture': 88, 'door_frame': 65, 'door': 63, 'floor_finish': 63, 'light_fixture': 58}"
+  },
+  {
+   "check": "renders/V3_exterior_front.png at 4K",
+   "result": "PASS",
+   "detail": "(3840, 2160)"
+  },
+  {
+   "check": "renders/V3_exterior_rear.png at 4K",
+   "result": "PASS",
+   "detail": "(3840, 2160)"
+  },
+  {
+   "check": "renders/V3_exterior_left.png at 4K",
+   "result": "PASS",
+   "detail": "(3840, 2160)"
+  },
+  {
+   "check": "renders/V3_exterior_right.png at 4K",
+   "result": "PASS",
+   "detail": "(3840, 2160)"
+  },
+  {
+   "check": "renders/V3_roof.png at 4K",
+   "result": "PASS",
+   "detail": "(3840, 2160)"
+  },
+  {
+   "check": "renders/V3_facade_details.png at 4K",
+   "result": "PASS",
+   "detail": "(3840, 2160)"
+  },
+  {
+   "check": "renders/V3_ground_floor.png at 4K",
+   "result": "PASS",
+   "detail": "(3840, 2160)"
+  },
+  {
+   "check": "renders/V3_first_floor.png at 4K",
+   "result": "PASS",
+   "detail": "(3840, 2160)"
+  },
+  {
+   "check": "renders/V3_second_floor.png at 4K",
+   "result": "PASS",
+   "detail": "(3840, 2160)"
+  },
+  {
+   "check": "renders/V3_interior_corridors.png at 4K",
+   "result": "PASS",
+   "detail": "(3840, 2160)"
+  },
+  {
+   "check": "renders/V3_exploded_building.png at 4K",
+   "result": "PASS",
+   "detail": "(3840, 2160)"
+  }
+ ]
+}

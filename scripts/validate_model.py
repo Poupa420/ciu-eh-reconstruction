@@ -342,7 +342,7 @@ sys.path.insert(0, str(P / "scripts"))
 from export_meshes import ENVELOPE  # single source of truth for what EH_Exterior.* contains
 env = np.vstack([np.array(e["mesh"]["v"]) for e in E if e.get("mesh") and (e["type"] in ENVELOPE or (e["type"] == "door" and e.get("exterior")))])
 elo, ehi = env.min(0), env.max(0)
-for fn in sorted((P / "models").glob("*.glb")) + sorted((P / "models").glob("*.obj")):
+for fn in [f for f in sorted((P / "models").glob("*.glb")) + sorted((P / "models").glob("*.obj")) if "_V3" not in f.name]:  # V3 files: scripts/validate_v3.py
     tm = trimesh.load(fn, force="mesh")
     if len(tm.faces) == 0:
         chk(S, f"{fn.name} non-empty", False, "0 faces"); continue

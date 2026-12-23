@@ -24,7 +24,7 @@
 | NE terrace depth | 5.0 m | 4.5–6.1 | image-derived | Metrology; pier at 9.6 m from the SE corner |
 | Loggias (w × d) | 5.0 × 3.0 m | 4–6 × 2–4 | image-derived (depth estimated) | User photos |
 | SE recessed bay depth | 3.0 m | 2.0–4.5 | image-derived | CIU-tour drone panos + 2008 aerial |
-| NW opaque infill share | 45 % | 40–50 % | image-derived | CIU tour + user photo |
+| NW opaque infill share | 0 % (continuous glazing on L1/L2) | 0–45 % | image-derived | User photo 2 + SDG 7 audit RGB (NW, 2021): flush ribbon glazing; the drone-view "panels" are internal blinds. **Open:** SDG 7 oblique shows a long SOLID L0 wall stretch on the NW side; not yet modelled (segment unknown) |
 | Raised roof volume (w, h) | 6.0, 1.4 m | 4–8, 1–2 | image-derived | CIU-tour drone panos; function unknown |
 | Rooftop boxes | 2, positions estimated | — | estimated | CIU-tour drone panos |
 | SW porch | open corner cut-out, ~5.2 m wide | 4–7 | image-derived shape / estimated width | Photo metrology: no corner pier |

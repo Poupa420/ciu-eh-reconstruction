@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EH Digital Twin V3</title>
+<style>
+  :root { --bg:#f4f4f2; --panel:rgba(255,255,255,.92); --ink:#1d1f22; --muted:#5d636b; --accent:#2b6cb0; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg:#15171a; --panel:rgba(28,31,35,.92); --ink:#e8eaed; --muted:#9aa1aa; --accent:#7fb2ff; } }
+  :root[data-theme="dark"] { --bg:#15171a; --panel:rgba(28,31,35,.92); --ink:#e8eaed; --muted:#9aa1aa; --accent:#7fb2ff; }
+  html, body { margin:0; height:100%; background:var(--bg); color:var(--ink); font:14px/1.4 system-ui, sans-serif; overflow:hidden; }
+  #ui { position:absolute; top:12px; left:12px; width:min(300px, calc(100vw - 32px)); background:var(--panel); border-radius:10px; padding:12px 14px; box-shadow:0 2px 12px rgba(0,0,0,.18); }
+  #ui h1 { font-size:15px; margin:0 0 4px; } #ui p { margin:4px 0; color:var(--muted); font-size:12px; }
+  label { display:inline-flex; gap:4px; margin:3px 10px 3px 0; cursor:pointer; }
+  button { margin:4px 4px 0 0; padding:5px 9px; border:1px solid var(--muted); background:transparent; color:var(--ink); border-radius:6px; cursor:pointer; }
+  button.on { background:var(--accent); color:#fff; border-color:var(--accent); }
+  #info { position:absolute; right:12px; bottom:12px; max-width:min(420px, calc(100vw - 32px)); background:var(--panel); border-radius:10px; padding:10px 12px; font-size:12px; display:none; }
+  #info b { color:var(--accent); } #load { position:absolute; inset:0; display:grid; place-items:center; color:var(--muted); }
+  .legend span { display:inline-block; width:10px; height:10px; border-radius:2px; margin-right:4px; vertical-align:middle; }
+</style>
+</head>
+<body>
+<div id="load">Loading model… (serve this folder over http: <code>python3 -m http.server</code> in the repo root, open /viewer/)</div>
+<div id="ui">
+  <h1>CIU EH Building — V3 digital twin</h1>
+  <p>Exterior image-derived; interior layout <b>estimated</b> (not surveyed). Click an element for its provenance.</p>
+  <div id="levels"></div>
+  <div>
+    <button id="mode">Walk mode (WASD)</button><button id="conf">Colour by confidence</button>
+  </div>
+  <div class="legend" id="legend" style="display:none;margin-top:6px">
+    <div><span style="background:#2f9e44"></span>verified</div><div><span style="background:#1c7ed6"></span>image-derived</div>
+    <div><span style="background:#f59f00"></span>estimated</div><div><span style="background:#e8590c"></span>provisional</div>
+  </div>
+  <p id="hint">Orbit: drag · Pan: right-drag · Zoom: wheel</p>
+</div>
+<div id="info"></div>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+<script type="module">
+import * as THREE from "three";
+import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
+import { OrbitControls } from "three/addons/controls/OrbitControls.js";
+import { PointerLockControls } from "three/addons/controls/PointerLockControls.js";
+
+const MODEL = new URLSearchParams(location.search).get("model") || "../models/EH_DigitalTwin_V3.glb";
+const renderer = new THREE.WebGLRenderer({ antialias: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2)); renderer.setSize(innerWidth, innerHeight);
+document.body.appendChild(renderer.domElement);
+const scene = new THREE.Scene(); scene.background = new THREE.Color(0xbcd3ea);
+const camera = new THREE.PerspectiveCamera(50, innerWidth / innerHeight, 0.1, 3000);
+camera.position.set(120, 90, 120);
+scene.add(new THREE.HemisphereLight(0xffffff, 0x667755, 1.6));
+const sun = new THREE.DirectionalLight(0xffffff, 2.2); sun.position.set(-60, 120, 90); scene.add(sun);
+const ground = new THREE.Mesh(new THREE.CircleGeometry(400, 48).rotateX(-Math.PI / 2), new THREE.MeshLambertMaterial({ color: 0x7f9a5c }));
+ground.position.y = -0.03; scene.add(ground);  // illustrative lawn (flat; terrain not surveyed)
+const orbit = new OrbitControls(camera, renderer.domElement); orbit.target.set(0, 6, 0); orbit.update();
+const walk = new PointerLockControls(camera, document.body);
+const FFL = { L0: 0.45, L1: 3.9, L2: 8.1 };
+const groups = { L0: [], L1: [], L2: [], RF: [], Exterior: [], Environment: [] };
+const pickable = []; const origMat = new Map();
+const CONF = { verified: 0x2f9e44, "image-derived": 0x1c7ed6, estimated: 0xf59f00, provisional: 0xe8590c };
+
+new GLTFLoader().load(MODEL, (g) => {
+  document.getElementById("load").remove();
+  scene.add(g.scene);
+  g.scene.traverse((o) => {
+    if (!o.isMesh) return;
+    const d = o.userData.type ? o.userData : (o.parent && o.parent.userData) || {};
+    o.userData = Object.assign({}, d, o.userData);
+    const t = o.userData.type || "", lv = o.userData.level || "";
+    let k = ["tree", "context_massing", "ground"].includes(t) ? "Environment" : (o.userData.exterior === true || o.userData.exterior === "True") ? "Exterior" : (groups[lv] ? lv : "Exterior");
+    if (lv === "RF") k = "RF";
+    groups[k].push(o); pickable.push(o); origMat.set(o, o.material);
+  });
+  const box = document.getElementById("levels");
+  for (const k of Object.keys(groups)) {
+    const l = document.createElement("label");
+    l.innerHTML = `<input type="checkbox" checked> ${k} <small>(${groups[k].length})</small>`;
+    l.querySelector("input").onchange = (e) => groups[k].forEach((o) => (o.visible = e.target.checked));
+    box.appendChild(l);
+  }
+}, undefined, (err) => { document.getElementById("load").textContent = "Could not load " + MODEL + " — " + err; });
+
+// confidence colouring
+let confOn = false;
+document.getElementById("conf").onclick = (e) => {
+  confOn = !confOn; e.target.classList.toggle("on", confOn);
+  document.getElementById("legend").style.display = confOn ? "block" : "none";
+  for (const o of pickable) o.material = confOn ? new THREE.MeshLambertMaterial({ color: CONF[o.userData.confidence] ?? 0x999999 }) : origMat.get(o);
+};
+
+// provenance on click
+const ray = new THREE.Raycaster(), ptr = new THREE.Vector2(), info = document.getElementById("info");
+renderer.domElement.addEventListener("click", (ev) => {
+  if (walk.isLocked) return;
+  ptr.set((ev.clientX / innerWidth) * 2 - 1, -(ev.clientY / innerHeight) * 2 + 1);
+  ray.setFromCamera(ptr, camera);
+  const hit = ray.intersectObjects(pickable.filter((o) => o.visible), false)[0];
+  if (!hit) { info.style.display = "none"; return; }
+  const u = hit.object.userData; info.style.display = "block";
+  info.innerHTML = `<b>${u.id || hit.object.name}</b> · ${u.type || ""} · level ${u.level || "–"}<br>confidence: <b>${u.confidence || "?"}</b>` +
+    (u.room ? `<br>room: ${u.room}` : "") + `<br><span style="color:var(--muted)">${(u.source || "").slice(0, 400)}</span>`;
+});
+
+// walk mode: eye 1.6 m above the floor of the storey you start on
+const keys = {}; addEventListener("keydown", (e) => (keys[e.code] = true)); addEventListener("keyup", (e) => (keys[e.code] = false));
+const modeBtn = document.getElementById("mode");
+modeBtn.onclick = () => {
+  const p = prompt("Storey to walk (L0, L1, L2)?", "L0"); if (!FFL[p]) return;
+  // glTF is Y-up: local (x, y, z) -> (x, z, -y). Start in the corridor near the light well.
+  camera.position.set(-6, FFL[p] + 1.6, 6); orbit.enabled = false; walk.lock();
+};
+walk.addEventListener("lock", () => { modeBtn.classList.add("on"); document.getElementById("hint").textContent = "WASD move · mouse look · Q/E change storey · Esc exit"; });
+walk.addEventListener("unlock", () => { modeBtn.classList.remove("on"); orbit.enabled = true; document.getElementById("hint").textContent = "Orbit: drag · Pan: right-drag · Zoom: wheel"; });
+addEventListener("keydown", (e) => {
+  if (!walk.isLocked) return;
+  const lv = Object.values(FFL); const y = camera.position.y - 1.6;
+  const i = lv.reduce((b, v, j) => (Math.abs(v - y) < Math.abs(lv[b] - y) ? j : b), 0);
+  if (e.code === "KeyE" && i < 2) camera.position.y = lv[i + 1] + 1.6;
+  if (e.code === "KeyQ" && i > 0) camera.position.y = lv[i - 1] + 1.6;
+});
+const clock = new THREE.Clock();
+renderer.setAnimationLoop(() => {
+  const dt = Math.min(clock.getDelta(), 0.1), v = (keys.ShiftLeft ? 6 : 2.5) * dt;
+  if (walk.isLocked) {
+    if (keys.KeyW) walk.moveForward(v); if (keys.KeyS) walk.moveForward(-v);
+    if (keys.KeyD) walk.moveRight(v); if (keys.KeyA) walk.moveRight(-v);
+  }
+  renderer.render(scene, camera);
+});
+addEventListener("resize", () => { camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix(); renderer.setSize(innerWidth, innerHeight); });
+</script>
+</body>
+</html>

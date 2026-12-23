@@ -24,7 +24,7 @@ transom_low,1.0,0.7,1.3,image-derived,"two-tier glazing: lower row of panes belo
 entrance,"(5.2, 4.0, 3.9)","(4.0, 3.0, 3.4)","(7.0, 6.0, 4.1)",image-derived,"open corner cut-out (porch) at the SW-end / SE-facade junction, open on both faces, 2 steps + landing (CIU photo 1, 2008 aerial, metrology: no corner pier); (width, depth, height) estimated"
 end_win_h,1.2,0.8,1.8,estimated,end-wall window height
 end_win_sill,1.2,0.9,1.5,estimated,end-wall window sill
-corridor_w,3.0,2.4,3.6,provisional,"double-loaded corridor with light well seen in CIU photo 2; position/width unknown, placed on the footprint mid-line as a framework only"
+corridor_w,3.6,3.0,4.8,provisional,V3 QA: CIU photo 2 shows a wide HALL (~7-10 m) under the light well narrowing to a corridor at the back; corridor width itself not measurable -> provisional; position = footprint mid-line (not surveyed)
 footprint_position,0,-6.85,6.85,verified,max outline disagreement OSM vs Microsoft (Hausdorff); neither surveyed
 upper_floor_cantilever_depth,unknown,0,2.0,missing,photo shows floors stepping out; footprint = roof outline; ground-floor setback unknown
 interior_layout,unknown,,,missing,no floor plans found; FIBAA gives room list + net areas only

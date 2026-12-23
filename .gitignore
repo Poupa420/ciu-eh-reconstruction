@@ -43,3 +43,13 @@ data/processed/metrology_overlays/
 # third-party documents: cited by URL, not redistributed
 data/raw/web/ciu_sustainability/
 data/raw/web/energy_lit/
+
+# V3: third-party / private pixels stay local (metadata in data/imagery/*.csv|json is published)
+data/raw/imagery/sdg7/
+data/raw/web/ciu_photos_extra/
+data/imagery/contact_sheets/
+data/imagery/extracted/
+inputs/**/*
+!inputs/**/
+!inputs/**/.gitkeep
+.playwright-mcp/

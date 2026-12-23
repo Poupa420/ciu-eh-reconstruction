@@ -67,8 +67,8 @@ PARAM = {
                  "open corner cut-out (porch) at the SW-end / SE-facade junction, open on both faces, 2 steps + landing (CIU photo 1, 2008 aerial, metrology: no corner pier); (width, depth, height) estimated"),
     "end_win_h": (1.20, 0.80, 1.80, "estimated", "end-wall window height"),
     "end_win_sill": (1.20, 0.90, 1.50, "estimated", "end-wall window sill"),
-    "corridor_w": (3.00, 2.40, 3.60, "provisional", "double-loaded corridor with light well seen in CIU photo 2; position/width unknown, "
-                   "placed on the footprint mid-line as a framework only"),
+    "corridor_w": (3.60, 3.00, 4.80, "provisional", "V3 QA: CIU photo 2 shows a wide HALL (~7-10 m) under the light well narrowing to a corridor "
+                   "at the back; corridor width itself not measurable -> provisional; position = footprint mid-line (not surveyed)"),
 }
 V = {k: v[0] for k, v in PARAM.items()}
 CLASSES = ["verified", "image-derived", "estimated", "provisional", "missing"]
@@ -453,8 +453,8 @@ def build_model(ev, cc):
             if not win:
                 continue
             s0, s1, zs, zh, wkind = win
-            add(f"G-{c}-S{k:02d}", "window", cls, prism(quad(a, b, n_in, s0, s1, 0.13, 0.17), zs, zh), c,
-                src=SRC.get(fac, SRC["NE"]) + "; sizes estimated", host=wid, facade=fac, s0=s0, s1=s1, sill=zs, head=zh,
+            add(f"G-{c}-S{k:02d}", "window", cls if fac in SRC else "estimated", prism(quad(a, b, n_in, s0, s1, 0.13, 0.17), zs, zh), c,
+                src=SRC.get(fac, f"glazing in the {fac} cut-out wall: the opening is seen in photos, its glazing is NOT observed") + "; sizes estimated", host=wid, facade=fac, s0=s0, s1=s1, sill=zs, head=zh,
                 width=s1 - s0, height=zh - zs, out_az_true=round((bearing(n_out) - conv) % 360, 1), material="glass")
             # frames: mullions; lower transom (two-tier glazing) on long facades; door transom on storefronts
             fw, w_ = 0.06, s1 - s0
@@ -611,7 +611,7 @@ def build_model(ev, cc):
     add("RF-VOLUME", "roof_volume", "image-derived", prism(rv, roof_top, roof_top + rh), "RF",
         src="raised central roof volume (CIU 3DVista tour drone panoramas (start12, CIU Arena; used under CIU permission stated by the user)); function unknown (skylight/plant?); width/height estimated",
         polygon=[list(p) for p in rv.exterior.coords][:-1], z0=roof_top, z1=roof_top + rh, material="roof_light")
-    for j, frac in enumerate((0.12, 0.88)):  # 2 boxy overruns: existence from the tour, positions/size estimated
+    for j, frac in enumerate((0.30, 0.70)):  # 2 boxy overruns flanking the central volume (tour drone views; V3 QA), positions/size estimated
         pt_ = spine_pre.interpolate(frac, normalized=True)
         bx = orient(Point(pt_.coords[0]).buffer(1.6, cap_style="square"), 1.0)
         add(f"RF-OVERRUN-{j}", "roof_volume", "image-derived", prism(bx, roof_top, roof_top + 2.4), "RF",
@@ -871,6 +871,13 @@ INTERIOR_IFC = {"roof_volume": ("IfcBuildingElementProxy", None),
                 "room": ("IfcSpace", None), "toilet": ("IfcSpace", None), "unallocated": ("IfcSpace", None),
                 "lightwell": ("IfcSpace", None), "stair": ("IfcStair", "STRAIGHT_RUN_STAIR"),
                 "partition": ("IfcWall", "PARTITIONING"), "door": ("IfcDoor", "DOOR")}
+MESH_IFC = {"slab": ("IfcSlab", "FLOOR"), "roof": ("IfcRoof", "FLAT_ROOF"), "roof_volume": ("IfcBuildingElementProxy", None),
+            "partition": ("IfcWall", "PARTITIONING"), "door": ("IfcDoor", "DOOR"), "door_frame": ("IfcMember", "USERDEFINED"),
+            "stair_flight": ("IfcStairFlight", "STRAIGHT"), "stair_landing": ("IfcSlab", "LANDING"), "railing": ("IfcRailing", "GUARDRAIL"),
+            "ceiling": ("IfcCovering", "CEILING"), "floor_finish": ("IfcCovering", "FLOORING"), "trim": ("IfcCovering", "MOLDING"),
+            "shaft_lining": ("IfcCovering", "CLADDING"), "skylight": ("IfcWindow", "SKYLIGHT"),
+            "light_fixture": ("IfcLightFixture", "NOTDEFINED"), "furniture": ("IfcFurniture", "NOTDEFINED"),
+            "sanitary": ("IfcSanitaryTerminal", "NOTDEFINED")}  # context_massing deliberately not exported
 
 
 def build_ifc(m, path):
@@ -928,6 +935,17 @@ def build_ifc(m, path):
     for e in m["elements"]:
         st = storeys.get(e["level"] or "L0")
         mz = np.eye(4)
+        if e.get("mesh_rep"):  # V3 detail (scripts/v3_detail.py): triangulated body in global coordinates
+            if e["type"] not in MESH_IFC:
+                continue
+            cls, pdt = MESH_IFC[e["type"]]
+            el = api.root.create_entity(f, ifc_class=cls, name=e["id"], **({"predefined_type": pdt} if pdt else {}))
+            place(el, np.eye(4), st)
+            rep = api.geometry.add_mesh_representation(f, context=body, vertices=[[tuple(v) for v in e["mesh"]["v"]]],
+                                                       faces=[[tuple(t) for t in e["mesh"]["f"]]])
+            api.geometry.assign_representation(f, product=el, representation=rep)
+            prov(el, e)
+            continue
         if e["type"] in ("wall", "parapet"):
             el = api.root.create_entity(f, ifc_class="IfcWall", name=e["id"],
                                         predefined_type="PARAPET" if e["type"] == "parapet" else "SOLIDWALL")

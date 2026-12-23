@@ -1,0 +1,33 @@
+quantity,value,unit,confidence,source_or_method,note
+footprint_area,2793.906,m2,verified,"OSM way 690488226; MS ML footprint 2817 m2, IoU 0.641",+/- MS-OSM difference
+footprint_perimeter,284.245,m,verified,OSM way 690488226,
+overall_length_principal_axis,119.289,m,verified,min. rotated rectangle of footprint,
+overall_width_principal_axis,30.724,m,verified,min. rotated rectangle (bounding width; real width varies 15-28 m),
+long_axis_bearing_true,50.016,deg,verified,"footprint min. rotated rectangle, grid convergence applied",
+grid_convergence,0.241,deg,verified,pyproj UTM 36N,
+storeys_above_grade,3,-,image-derived,CIU photo 1 shows ground + 2 upper floors; FIBAA room numbers EH1xx/EH2xx/EH3xx; JSP 2023 text says '2-story' (logged as discrepancy D2),
+gross_floor_area_model,7966.788,m2,estimated,3 x inset footprint,
+gross_floor_area_3x_outline,8381.718,m2,verified,3 x footprint outline,
+floor_area_reported_JSP2023,8286.0,m2,reported,Akhgar et al. 2023,
+year_built_reported,2008,-,reported,Akhgar et al. 2023,
+teaching_room_net_area_total_FIBAA,3203.3,m2,reported,FIBAA 2024 room table,incl. AMFI4
+teaching_room_count_FIBAA,46,-,reported,FIBAA 2024 room table,incl. AMFI4
+seat_capacity_FIBAA,1428,-,reported,FIBAA 2024 room table,incl. AMFI4 210
+ffl_L0,0.45,m above grade,image-derived,photo metrology (reports/height_metrology.md),
+ffl_L1,3.9,m above grade,image-derived,photo metrology (reports/height_metrology.md),
+ffl_L2,8.1,m above grade,image-derived,photo metrology (reports/height_metrology.md),
+ffl_RF,12.3,m above grade,image-derived,photo metrology (reports/height_metrology.md),
+parapet_top,13.2,m,estimated,roof + parapet_h,
+edge_00_length,28.491,m,verified,"end wall, outward azimuth 226 deg true",
+edge_01_length,20.441,m,verified,"long wall, outward azimuth 130 deg true",
+edge_02_length,23.811,m,verified,"long wall, outward azimuth 155 deg true",
+edge_03_length,5.65,m,verified,"long wall, outward azimuth 129 deg true",
+edge_04_length,10.991,m,verified,"long wall, outward azimuth 128 deg true",
+edge_05_length,4.825,m,verified,"long wall, outward azimuth 133 deg true",
+edge_06_length,20.169,m,verified,"long wall, outward azimuth 149 deg true",
+edge_07_length,6.726,m,verified,"long wall, outward azimuth 140 deg true",
+edge_08_length,26.229,m,verified,"long wall, outward azimuth 134 deg true",
+edge_09_length,14.93,m,verified,"end wall, outward azimuth 51 deg true",
+edge_10_length,53.122,m,verified,"long wall, outward azimuth 333 deg true",
+edge_11_length,44.161,m,verified,"long wall, outward azimuth 312 deg true",
+edge_12_length,24.7,m,verified,"long wall, outward azimuth 335 deg true",

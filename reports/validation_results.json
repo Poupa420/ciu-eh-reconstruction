@@ -1,0 +1,718 @@
+{
+ "summary": {
+  "PASS": 95,
+  "WARN": 13
+ },
+ "checks": [
+  {
+   "section": "1 units",
+   "check": "model meta units = metre",
+   "status": "PASS",
+   "detail": "metre"
+  },
+  {
+   "section": "1 units",
+   "check": "IFC LENGTHUNIT is SI METRE without prefix",
+   "status": "PASS",
+   "detail": "[('METRE', None)]"
+  },
+  {
+   "section": "2 internal consistency",
+   "check": "level elevations strictly increasing",
+   "status": "PASS",
+   "detail": "[0.45, 3.9, 8.1, 12.3]"
+  },
+  {
+   "section": "2 internal consistency",
+   "check": "level spacing = declared storey heights",
+   "status": "PASS",
+   "detail": "[('L0', 0.45, 3.45), ('L1', 3.9, 4.2), ('L2', 8.1, 4.2), ('RF', 12.3, 0)]"
+  },
+  {
+   "section": "2 internal consistency",
+   "check": "wall z-ranges match storeys",
+   "status": "PASS",
+   "detail": "[]"
+  },
+  {
+   "section": "2 internal consistency",
+   "check": "every window inside its host wall extent",
+   "status": "PASS",
+   "detail": "40 windows"
+  },
+  {
+   "section": "2 internal consistency",
+   "check": "slab tops at storey FFL",
+   "status": "PASS",
+   "detail": "[]"
+  },
+  {
+   "section": "2 internal consistency",
+   "check": "roof slab top = roof level",
+   "status": "PASS",
+   "detail": "12.3"
+  },
+  {
+   "section": "2 internal consistency",
+   "check": "wall/parapet mesh z within declared range",
+   "status": "PASS",
+   "detail": "[]"
+  },
+  {
+   "section": "2 internal consistency",
+   "check": "sum of storey outlines (8221 m2) vs JSP-2023 reported 8286 m2 (%diff)",
+   "status": "PASS",
+   "detail": "-0.78 %"
+  },
+  {
+   "section": "2 internal consistency",
+   "check": "model GFA (inset by wall) vs 8286 m2 (%diff)",
+   "status": "PASS",
+   "detail": "-3.85 %"
+  },
+  {
+   "section": "2 internal consistency",
+   "check": "FIBAA teaching net area < gross storey area (L0)",
+   "status": "PASS",
+   "detail": "897.6 < 2581.0 m2 (35 %)"
+  },
+  {
+   "section": "2 internal consistency",
+   "check": "FIBAA teaching net area < gross storey area (L1)",
+   "status": "PASS",
+   "detail": "883.6 < 2692.9 m2 (33 %)"
+  },
+  {
+   "section": "2 internal consistency",
+   "check": "FIBAA teaching net area < gross storey area (L2)",
+   "status": "PASS",
+   "detail": "1068.4 < 2692.9 m2 (40 %)"
+  },
+  {
+   "section": "2 internal consistency",
+   "check": "L2 net incl. AMFI4 (level unconfirmed) < gross",
+   "status": "PASS",
+   "detail": "1422.1 < 2692.9 m2"
+  },
+  {
+   "section": "2 internal consistency",
+   "check": "interior cells + partitions cover gross storey (L0, %)",
+   "status": "PASS",
+   "detail": "100.00 %"
+  },
+  {
+   "section": "2 internal consistency",
+   "check": "interior cells + partitions cover gross storey (L1, %)",
+   "status": "PASS",
+   "detail": "100.00 %"
+  },
+  {
+   "section": "2 internal consistency",
+   "check": "interior cells + partitions cover gross storey (L2, %)",
+   "status": "PASS",
+   "detail": "100.00 %"
+  },
+  {
+   "section": "3 footprint vs references",
+   "check": "OSM vs Microsoft IoU",
+   "status": "WARN",
+   "detail": "0.641"
+  },
+  {
+   "section": "3 footprint vs references",
+   "check": "OSM vs Microsoft Hausdorff (m)",
+   "status": "WARN",
+   "detail": "6.85 m"
+  },
+  {
+   "section": "3 footprint vs references",
+   "check": "OSM vs Microsoft centroid offset (m)",
+   "status": "WARN",
+   "detail": "6.17 m"
+  },
+  {
+   "section": "3 footprint vs references",
+   "check": "OSM vs Microsoft area diff",
+   "status": "PASS",
+   "detail": "+0.82 %"
+  },
+  {
+   "section": "3 footprint vs references",
+   "check": "CIU campus-map polygon offset from OSM (m)",
+   "status": "WARN",
+   "detail": "76.1 m (schematic map)"
+  },
+  {
+   "section": "3 footprint vs references",
+   "check": "CIU-map shape IoU after centroid alignment",
+   "status": "WARN",
+   "detail": "0.569"
+  },
+  {
+   "section": "3 footprint vs references",
+   "check": "Yandex 'Education and Humanities center' point inside footprint",
+   "status": "PASS",
+   "detail": "[1.37, 3.0]"
+  },
+  {
+   "section": "3 footprint vs references",
+   "check": "Google pano CIABIhB4f8Tl2c4HiZP1_VoJEvqM camera within 15 m of facade",
+   "status": "PASS",
+   "detail": "6.01 m"
+  },
+  {
+   "section": "3 footprint vs references",
+   "check": "Google pano CIABIhAonOy38N3HNsDLrHYsC-mL camera within 15 m of facade",
+   "status": "PASS",
+   "detail": "2.43 m"
+  },
+  {
+   "section": "3 footprint vs references",
+   "check": "user reference coordinate within 15 m of footprint",
+   "status": "WARN",
+   "detail": "36.4 m (it matches the CIU-map polygon vertex, not the building)"
+  },
+  {
+   "section": "3 footprint vs references",
+   "check": "Sentinel-2: OSM footprint brighter than 10-40 m ring (bright roof)",
+   "status": "PASS",
+   "detail": "+74 DN (28 px @10 m)"
+  },
+  {
+   "section": "3 footprint vs references",
+   "check": "Sentinel-2: CIU-map polygon NOT roof-bright (supports misregistration)",
+   "status": "PASS",
+   "detail": "-1 DN"
+  },
+  {
+   "section": "4 elevations model-IFC-IDF",
+   "check": "IFC storey 'Ground Floor' elevation+placement = 0.45",
+   "status": "PASS",
+   "detail": "0.45"
+  },
+  {
+   "section": "4 elevations model-IFC-IDF",
+   "check": "IFC storey 'First Floor' elevation+placement = 3.9",
+   "status": "PASS",
+   "detail": "3.9"
+  },
+  {
+   "section": "4 elevations model-IFC-IDF",
+   "check": "IFC storey 'Second Floor' elevation+placement = 8.1",
+   "status": "PASS",
+   "detail": "8.1"
+  },
+  {
+   "section": "4 elevations model-IFC-IDF",
+   "check": "IFC storey 'Roof' elevation+placement = 12.3",
+   "status": "PASS",
+   "detail": "12.3"
+  },
+  {
+   "section": "4 elevations model-IFC-IDF",
+   "check": "IDF zone floor/ceiling heights = model (CIU_EH_S0_baseline_as_audited)",
+   "status": "PASS",
+   "detail": "Z_L0..Z_L2 ok"
+  },
+  {
+   "section": "4 elevations model-IFC-IDF",
+   "check": "IDF zone floor/ceiling heights = model (CIU_EH_S1_post_ECM)",
+   "status": "PASS",
+   "detail": "Z_L0..Z_L2 ok"
+  },
+  {
+   "section": "4 elevations model-IFC-IDF",
+   "check": "IDF zone floor/ceiling heights = model (CIU_EH_S2_envelope_low)",
+   "status": "PASS",
+   "detail": "Z_L0..Z_L2 ok"
+  },
+  {
+   "section": "4 elevations model-IFC-IDF",
+   "check": "IDF zone floor/ceiling heights = model (CIU_EH_S3_envelope_high)",
+   "status": "PASS",
+   "detail": "Z_L0..Z_L2 ok"
+  },
+  {
+   "section": "5 mesh validity",
+   "check": "element meshes watertight + consistent winding (420)",
+   "status": "PASS",
+   "detail": "all"
+  },
+  {
+   "section": "5 mesh validity",
+   "check": "element meshes positive (outward) volume",
+   "status": "PASS",
+   "detail": "all"
+  },
+  {
+   "section": "5 mesh validity",
+   "check": "no degenerate (zero-area) faces",
+   "status": "PASS",
+   "detail": "none"
+  },
+  {
+   "section": "5 mesh validity",
+   "check": "exported mesh files present (meshes/)",
+   "status": "WARN",
+   "detail": "none yet (Blender step)"
+  },
+  {
+   "section": "6 coordinates",
+   "check": "IFC world bboxes match model JSON within 1 cm (443 shapes)",
+   "status": "PASS",
+   "detail": "max dev 9.06 mm"
+  },
+  {
+   "section": "6 coordinates",
+   "check": "IfcMapConversion = local_origin_utm, no rotation, scale 1",
+   "status": "PASS",
+   "detail": "E 538041.0 N 3897717.0; CRS EPSG:32636"
+  },
+  {
+   "section": "6 coordinates",
+   "check": "IfcProjectedCRS = model CRS",
+   "status": "PASS",
+   "detail": "EPSG:32636"
+  },
+  {
+   "section": "6 coordinates",
+   "check": "IFC TrueNorth = model true north",
+   "status": "PASS",
+   "detail": "(-0.004208269937470971, 0.9999911451928629)"
+  },
+  {
+   "section": "6 coordinates",
+   "check": "Sentinel-2 crop CRS + bounds = local frame +-300 m (1 px tol)",
+   "status": "PASS",
+   "detail": "EPSG:32636 (537741.0, 3897417.0, 538341.0, 3898017.0)"
+  },
+  {
+   "section": "6 coordinates",
+   "check": "GeoJSON (WGS84) round-trips to local footprint < 1 cm",
+   "status": "PASS",
+   "detail": "max 0.000 mm"
+  },
+  {
+   "section": "7 IFC",
+   "check": "IFC opens, schema",
+   "status": "PASS",
+   "detail": "IFC4"
+  },
+  {
+   "section": "7 IFC",
+   "check": "ifcopenshell.validate schema errors = 0",
+   "status": "PASS",
+   "detail": "0 errors"
+  },
+  {
+   "section": "7 IFC",
+   "check": "every product with a Representation builds (443)",
+   "status": "PASS",
+   "detail": "all built"
+  },
+  {
+   "section": "7 IFC",
+   "check": "required classes present (storeys, walls, slabs, roof, windows, spaces)",
+   "status": "PASS",
+   "detail": "{'IfcBuildingElementProxy': 3, 'IfcColumn': 7, 'IfcCovering': 34, 'IfcDoor': 48, 'IfcMember': 56, 'IfcRailing': 2, 'IfcRoof': 1, 'IfcShadingDevice': 19, 'IfcSlab': 5, 'IfcStair': 6, 'IfcStairFlight': 2, 'IfcWall': 111, 'IfcWindow': 40, 'IfcOpeningElement': 40, 'IfcBuilding': 1, 'IfcBuildingStorey': 4, 'IfcSite': 1, 'IfcSpace': 69}"
+  },
+  {
+   "section": "7 IFC",
+   "check": "IFC doors present",
+   "status": "PASS",
+   "detail": "48 IfcDoor (all ESTIMATED positions)"
+  },
+  {
+   "section": "7 IFC",
+   "check": "each window fills an opening that voids a wall; only porch openings unfilled",
+   "status": "PASS",
+   "detail": "fills 40 windows 40 voids 40; unfilled []"
+  },
+  {
+   "section": "7 IFC",
+   "check": "every building element carries CIU_Provenance pset",
+   "status": "PASS",
+   "detail": "all"
+  },
+  {
+   "section": "8 EnergyPlus",
+   "check": "S0_baseline_as_audited: annual run completes, 0 severe/fatal",
+   "status": "PASS",
+   "detail": "severe 0 fatal 0 warnings 1"
+  },
+  {
+   "section": "8 EnergyPlus",
+   "check": "S1_post_ECM: annual run completes, 0 severe/fatal",
+   "status": "PASS",
+   "detail": "severe 0 fatal 0 warnings 1"
+  },
+  {
+   "section": "8 EnergyPlus",
+   "check": "S2_envelope_low: annual run completes, 0 severe/fatal",
+   "status": "PASS",
+   "detail": "severe 0 fatal 0 warnings 1"
+  },
+  {
+   "section": "8 EnergyPlus",
+   "check": "S3_envelope_high: annual run completes, 0 severe/fatal",
+   "status": "PASS",
+   "detail": "severe 0 fatal 0 warnings 1"
+  },
+  {
+   "section": "9 interior (ESTIMATED layout)",
+   "check": "every FIBAA room placed exactly once (46)",
+   "status": "PASS",
+   "detail": "{'missing': [], 'dupes': [], 'extra': []}"
+  },
+  {
+   "section": "9 interior (ESTIMATED layout)",
+   "check": "room cell area within 0-10 % above FIBAA net",
+   "status": "PASS",
+   "detail": "all 46"
+  },
+  {
+   "section": "9 interior (ESTIMATED layout)",
+   "check": "AMFI4 placement level (unconfirmed in source)",
+   "status": "WARN",
+   "detail": "placed on L2; FIBAA level ambiguous"
+  },
+  {
+   "section": "9 interior (ESTIMATED layout)",
+   "check": "all interior polygons inside their storey's inner enclosure (<0.05 m2 outside)",
+   "status": "PASS",
+   "detail": "all"
+  },
+  {
+   "section": "9 interior (ESTIMATED layout)",
+   "check": "no room/stair/toilet/corridor overlap > 0.5 m2",
+   "status": "PASS",
+   "detail": "none"
+  },
+  {
+   "section": "9 interior (ESTIMATED layout)",
+   "check": "LW-L0 sits in corridor only (void over corridor, photo 2); area double-counted in space schedule",
+   "status": "WARN",
+   "detail": "18.2 m2 inside corridor; overlaps rooms none"
+  },
+  {
+   "section": "9 interior (ESTIMATED layout)",
+   "check": "LW-L1 sits in corridor only (void over corridor, photo 2); area double-counted in space schedule",
+   "status": "WARN",
+   "detail": "18.2 m2 inside corridor; overlaps rooms none"
+  },
+  {
+   "section": "9 interior (ESTIMATED layout)",
+   "check": "LW-L2 sits in corridor only (void over corridor, photo 2); area double-counted in space schedule",
+   "status": "WARN",
+   "detail": "18.2 m2 inside corridor; overlaps rooms none"
+  },
+  {
+   "section": "9 interior (ESTIMATED layout)",
+   "check": "each room door touches its room AND the corridor (<=5 cm)",
+   "status": "PASS",
+   "detail": "46/46"
+  },
+  {
+   "section": "9 interior (ESTIMATED layout)",
+   "check": "EH_DigitalTwin.ifc IfcSpace names = model spaces (69)",
+   "status": "PASS",
+   "detail": "{'missing': [], 'extra': [], 'dupes': []}"
+  },
+  {
+   "section": "9 interior (ESTIMATED layout)",
+   "check": "EH_DigitalTwin.ifc IfcDoor count = model door+entrance_door count",
+   "status": "PASS",
+   "detail": "48 vs 48"
+  },
+  {
+   "section": "9 interior (ESTIMATED layout)",
+   "check": "EH_DigitalTwin.ifc IfcStair count = model stair count",
+   "status": "PASS",
+   "detail": "6 vs 6"
+  },
+  {
+   "section": "10 models/ + MCP",
+   "check": "EH_DigitalTwin.glb: building nodes bbox = model building (<=1 cm); CTX-* context excluded",
+   "status": "PASS",
+   "detail": "max dev 0.0 mm; building [114.26  94.14  14.73] m; full scene incl. context [114.3  94.1  14.7] m"
+  },
+  {
+   "section": "10 models/ + MCP",
+   "check": "EH_Exterior.glb: 14396 faces, bbox = model envelope (<=1 cm)",
+   "status": "PASS",
+   "detail": "max dev 0.0 mm"
+  },
+  {
+   "section": "10 models/ + MCP",
+   "check": "EH_Exterior.obj: 14396 faces, bbox = model envelope (<=1 cm)",
+   "status": "PASS",
+   "detail": "max dev 0.0 mm"
+  },
+  {
+   "section": "10 models/ + MCP",
+   "check": "ifc MCP ifc_validate(EH_DigitalTwin.ifc) -> valid",
+   "status": "PASS",
+   "detail": "{\"valid\":true,\"issues\":[]}"
+  },
+  {
+   "section": "10 models/ + MCP",
+   "check": "cadquery STEP parts = model ids (parapet/tray/cladding/louver: 53)",
+   "status": "PASS",
+   "detail": "{'missing': [], 'unknown': [], 'parts': 69}"
+  },
+  {
+   "section": "10 models/ + MCP",
+   "check": "cadquery MCP STEP bbox = model parts bbox (<=1 cm)",
+   "status": "PASS",
+   "detail": "max dev 0.0 mm; size [109.53  89.46  14.7 ] m; volume 34433.3115 m3 (assembly sum)"
+  },
+  {
+   "section": "10 models/ + MCP",
+   "check": "scripts/verify_outputs.py: 0 FAIL",
+   "status": "PASS",
+   "detail": "26 PASS, 0 FAIL, rc 0; "
+  },
+  {
+   "section": "11 exterior detail",
+   "check": "L0 storey polygon valid and inside footprint",
+   "status": "PASS",
+   "detail": "2665.1 m2 (128.8 m2 cut out)"
+  },
+  {
+   "section": "11 exterior detail",
+   "check": "L1 storey polygon valid and inside footprint",
+   "status": "PASS",
+   "detail": "2777.9 m2 (16.0 m2 cut out)"
+  },
+  {
+   "section": "11 exterior detail",
+   "check": "L2 storey polygon valid and inside footprint",
+   "status": "PASS",
+   "detail": "2777.9 m2 (16.0 m2 cut out)"
+  },
+  {
+   "section": "11 exterior detail",
+   "check": "every wall segment's outer edge lies on its storey polygon (<=1 cm)",
+   "status": "PASS",
+   "detail": "49 segments"
+  },
+  {
+   "section": "11 exterior detail",
+   "check": "wall segments close each storey perimeter (length diff <=1 cm)",
+   "status": "PASS",
+   "detail": "{'L0': 0.0, 'L1': 0.0, 'L2': 0.0}"
+  },
+  {
+   "section": "11 exterior detail",
+   "check": "frames align with their window s0/s1/sill/head (<=1 cm, 40)",
+   "status": "PASS",
+   "detail": "all"
+  },
+  {
+   "section": "11 exterior detail",
+   "check": "louvers: on tray, within tray depth, below window head, within host (16)",
+   "status": "PASS",
+   "detail": "all"
+  },
+  {
+   "section": "11 exterior detail",
+   "check": "louvers never reach behind the facade line",
+   "status": "PASS",
+   "detail": "none"
+  },
+  {
+   "section": "11 exterior detail",
+   "check": "brackets inside tray depth (16)",
+   "status": "PASS",
+   "detail": "all"
+  },
+  {
+   "section": "11 exterior detail",
+   "check": "louvers/brackets only on photographed SE facade",
+   "status": "PASS",
+   "detail": "['SE']"
+  },
+  {
+   "section": "11 exterior detail",
+   "check": "cladding bands project 0..0.10 m beyond their wall face (2)",
+   "status": "PASS",
+   "detail": "max 0.080 m"
+  },
+  {
+   "section": "11 exterior detail",
+   "check": "window-surround boxes (BX-*) projection (12)",
+   "status": "WARN",
+   "detail": "project 0.35 m (image-derived projecting surround, depth ESTIMATED) - exceeds 0.10 m by design"
+  },
+  {
+   "section": "11 exterior detail",
+   "check": "coping sits on parapet top (13)",
+   "status": "PASS",
+   "detail": "z0 = parapet top 13.20 m"
+  },
+  {
+   "section": "11 exterior detail",
+   "check": "parapet top = roof + declared parapet height",
+   "status": "PASS",
+   "detail": "12.3 + 0.9"
+  },
+  {
+   "section": "11 exterior detail",
+   "check": "trays: SE side only, outside footprint, not past end walls (3)",
+   "status": "PASS",
+   "detail": "all"
+  },
+  {
+   "section": "11 exterior detail",
+   "check": "each tray ends flush with an end-wall plane (<=1 cm)",
+   "status": "PASS",
+   "detail": "6 flush ends for 3 trays"
+  },
+  {
+   "section": "11 exterior detail",
+   "check": "columns inside footprint, outside the L0 enclosure (7)",
+   "status": "PASS",
+   "detail": "all"
+  },
+  {
+   "section": "11 exterior detail",
+   "check": "railings inside footprint, in the loggia (outside storey enclosure) (2)",
+   "status": "PASS",
+   "detail": "all"
+  },
+  {
+   "section": "11 exterior detail",
+   "check": "every meshed building element present in IFC with geometry that builds",
+   "status": "PASS",
+   "detail": "400 elements"
+  },
+  {
+   "section": "11 exterior detail",
+   "check": "IfcColumn count = model column count",
+   "status": "PASS",
+   "detail": "7 vs 7"
+  },
+  {
+   "section": "11 exterior detail",
+   "check": "IfcRailing count = model railing count",
+   "status": "PASS",
+   "detail": "2 vs 2"
+  },
+  {
+   "section": "11 exterior detail",
+   "check": "IfcMember count = model frame+bracket count",
+   "status": "PASS",
+   "detail": "56 vs 56"
+  },
+  {
+   "section": "11 exterior detail",
+   "check": "site paving in IFC",
+   "status": "WARN",
+   "detail": "['GR-PAVING-00', 'GR-PAVING-10']"
+  },
+  {
+   "section": "11 exterior detail",
+   "check": "EnergyPlus zones fully enclosed",
+   "status": "PASS",
+   "detail": "yes"
+  },
+  {
+   "section": "11 exterior detail",
+   "check": "roof volumes stand on the roof slab, inside the L2 outline (3)",
+   "status": "PASS",
+   "detail": "['RF-VOLUME 12.30-13.70 m', 'RF-OVERRUN-0 12.30-14.70 m', 'RF-OVERRUN-1 12.30-14.70 m']"
+  },
+  {
+   "section": "11 exterior detail",
+   "check": "infill panels consistent with nw_opaque=0.0 and in their host wall plane (0)",
+   "status": "PASS",
+   "detail": "all"
+  },
+  {
+   "section": "11 exterior detail",
+   "check": "infill panels only on NW facade",
+   "status": "PASS",
+   "detail": "[]"
+  },
+  {
+   "section": "11 exterior detail",
+   "check": "glazed_fraction in (0,1] where declared (none expected when nw_opaque=0)",
+   "status": "PASS",
+   "detail": "none declared"
+  },
+  {
+   "section": "11 exterior detail",
+   "check": "IfcPlate count = model infill_panel count",
+   "status": "PASS",
+   "detail": "0 vs 0"
+  },
+  {
+   "section": "11 exterior detail",
+   "check": "IfcBuildingElementProxy count = model roof_volume count",
+   "status": "PASS",
+   "detail": "3 vs 3"
+  }
+ ],
+ "energyplus_warning_categories": [
+  [
+   "Site:GroundTemperature:BuildingSurface: Some values fall outside the r",
+   4
+  ]
+ ],
+ "discrepancies": [
+  {
+   "id": "D1",
+   "topic": "Footprint OSM vs Microsoft ML",
+   "evidence": "IoU 0.64, Hausdorff 6.9 m, centroid 6.2 m, area +0.8 %",
+   "handling": "OSM used (human-traced, 14 vertices); MS kept as FP-MS layer. Survey 3+ corners on site."
+  },
+  {
+   "id": "D2",
+   "topic": "Storey count: JSP 2023 '2-story' vs 3 levels",
+   "evidence": "CIU photo shows ground+2; FIBAA EH1xx/2xx/3xx; 8286/(footprint) = 2.97",
+   "handling": "3 storeys modelled; JSP wording likely '2 upper storeys'. Confirm on site."
+  },
+  {
+   "id": "D3",
+   "topic": "Floor area: JSP 8286 m2 vs model",
+   "evidence": "3x outline 8221 m2 (-0.8 %), inset GFA 7967 m2 (-3.9 %)",
+   "handling": "Consistent within area-definition differences (gross vs net, cantilevers unknown)."
+  },
+  {
+   "id": "D4",
+   "topic": "CIU campus-map polygon position",
+   "evidence": "76 m north of OSM/MS, raw IoU 0.00; shape IoU after shift 0.57",
+   "handling": "Map is schematic (other buildings offset 17-76 m); used for identity only."
+  },
+  {
+   "id": "D5",
+   "topic": "User reference coordinate",
+   "evidence": "36.4 m outside footprint; equals CIU-map polygon vertex",
+   "handling": "Reference point inherited the map offset; footprint located by OSM+MS+Yandex+Sentinel-2."
+  },
+  {
+   "id": "D6",
+   "topic": "AMFI4 (353.7 m2, 210 seats)",
+   "evidence": "listed in EH table column 3 of FIBAA; level/inside-EH unconfirmed",
+   "handling": "Kept in room programme as L2? (not located)."
+  },
+  {
+   "id": "D7",
+   "topic": "Upper-floor cantilevers vs footprint",
+   "evidence": "photo shows floors stepping out; aerial footprints give roof outline only",
+   "handling": "Vertical walls at roof outline; ground-floor setback unknown."
+  },
+  {
+   "id": "D8",
+   "topic": "Glazing on second long facade",
+   "evidence": "only one long facade photographed",
+   "handling": "Same ribbon glazing assumed on both long facades (estimated)."
+  },
+  {
+   "id": "D9",
+   "topic": "Roof U-value pre/post ECM",
+   "evidence": "1.867 (as audited) vs 0.335 (recommended; ECM listed as implemented)",
+   "handling": "Both kept as scenarios S0/S1."
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "S0_baseline_as_audited": {
+  "returncode": 0,
+  "severe": 0,
+  "fatal": 0,
+  "warnings": 1,
+  "annual_meters_kWh": {
+   "DistrictCooling:Facility": 625509.2580828907,
+   "DistrictHeatingWater:Facility": 23543.728810406374,
+   "Electricity:Facility": 113247.86821612177,
+   "InteriorEquipment:Electricity": 74590.67960376723,
+   "InteriorLights:Electricity": 38657.188612351645
+  },
+  "scenario": {
+   "roof_U": 1.867,
+   "wall_U": 1.5,
+   "win_U": 3.0,
+   "SHGC": 0.6,
+   "lamp_W": 18.0,
+   "COP_postproc": 2.0,
+   "note": "roof U and chiller COP from Akhgar 2023; wall/glass/lamp W assumed"
+  }
+ },
+ "S1_post_ECM": {
+  "returncode": 0,
+  "severe": 0,
+  "fatal": 0,
+  "warnings": 1,
+  "annual_meters_kWh": {
+   "DistrictCooling:Facility": 592764.9691186587,
+   "DistrictHeatingWater:Facility": 9894.999620602319,
+   "Electricity:Facility": 93919.27390994095,
+   "InteriorEquipment:Electricity": 74590.67960376723,
+   "InteriorLights:Electricity": 19328.594306175823
+  },
+  "scenario": {
+   "roof_U": 0.335,
+   "wall_U": 1.5,
+   "win_U": 3.0,
+   "SHGC": 0.6,
+   "lamp_W": 9.0,
+   "COP_postproc": 4.0,
+   "note": "roof U, LED switch and VRF COP>4 from Akhgar 2023; others as S0"
+  }
+ },
+ "S2_envelope_low": {
+  "returncode": 0,
+  "severe": 0,
+  "fatal": 0,
+  "warnings": 1,
+  "annual_meters_kWh": {
+   "DistrictCooling:Facility": 482516.0437871742,
+   "DistrictHeatingWater:Facility": 9189.452039223284,
+   "Electricity:Facility": 93919.27390994095,
+   "InteriorEquipment:Electricity": 74590.67960376723,
+   "InteriorLights:Electricity": 19328.594306175823
+  },
+  "scenario": {
+   "roof_U": 0.335,
+   "wall_U": 0.6,
+   "win_U": 1.8,
+   "SHGC": 0.4,
+   "lamp_W": 9.0,
+   "COP_postproc": 4.0,
+   "note": "sensitivity: better-than-assumed walls/glass"
+  }
+ },
+ "S3_envelope_high": {
+  "returncode": 0,
+  "severe": 0,
+  "fatal": 0,
+  "warnings": 1,
+  "annual_meters_kWh": {
+   "DistrictCooling:Facility": 697393.8622141164,
+   "DistrictHeatingWater:Facility": 15719.399745510973,
+   "Electricity:Facility": 93919.27390994095,
+   "InteriorEquipment:Electricity": 74590.67960376723,
+   "InteriorLights:Electricity": 19328.594306175823
+  },
+  "scenario": {
+   "roof_U": 0.335,
+   "wall_U": 2.2,
+   "win_U": 5.7,
+   "SHGC": 0.8,
+   "lamp_W": 9.0,
+   "COP_postproc": 4.0,
+   "note": "sensitivity: uninsulated walls, single glazing"
+  }
+ }
+}

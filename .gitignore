@@ -1,0 +1,45 @@
+# environment / build
+.venv/
+__pycache__/
+scripts/env.sh
+*.blend1
+reports/*_log.txt
+renders/screenshots/
+energy/weather/*.zip
+energy/model/runs/**/eplusout.sql
+energy/model/runs/**/eplusout.eso
+energy/model/runs/**/eplusout.mtr
+energy/model/runs/**/eplusout.audit
+energy/model/runs/**/eplusout.shd
+energy/model/runs/**/eplusout.bnd
+energy/model/runs/**/eplusout.eio
+energy/model/runs/**/eplusout.rdd
+energy/model/runs/**/eplusout.mdd
+energy/model/runs/**/eplusout.end
+energy/model/runs/**/eplusout.dxf
+energy/model/runs/**/expanded.idf
+energy/model/runs/**/*.expidf
+energy/model/runs/**/sqlite.err
+
+# NOT redistributable (re-fetch with scripts/discover_sources.py)
+data/raw/web/ciu_photos/
+data/raw/web/ciu_map_assets/
+data/raw/web/ciu_map.html
+data/raw/web/ciu_map_building_polygons.json
+data/raw/web/fibaa/
+data/raw/web/jsp2023/*.pdf
+data/raw/web/jsp2023/*.txt
+data/raw/web/jsp2023/landing.html
+data/raw/web/commons/
+data/raw/msbuildings/cyprus_q122103131.csv.gz
+data/raw/msbuildings/dataset-links.csv
+energy/weather/onebuilding_cyp_index.html
+data/geodata/*.state
+data/raw/web/ciu_site_photos/
+data/raw/web/openverse/*.jpg
+data/raw/ciu_tour/
+data/processed/metrology_overlays/
+
+# third-party documents: cited by URL, not redistributed
+data/raw/web/ciu_sustainability/
+data/raw/web/energy_lit/

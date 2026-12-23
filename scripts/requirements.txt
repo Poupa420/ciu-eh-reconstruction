@@ -1,0 +1,9 @@
+numpy
+shapely>=2
+pyproj
+ifcopenshell
+open3d
+trimesh
+rasterio
+matplotlib
+overturemaps

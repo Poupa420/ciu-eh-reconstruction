@@ -1,0 +1,205 @@
+{
+ "photo1_nominal": {
+  "f_px": 405.5342557092849,
+  "parapet_top": 14.62919041342786,
+  "roof_fascia_bottom": 13.358291860703655,
+  "L2_tray_bottom": 8.68229810768835,
+  "L2_tray_top": 10.040991462631489,
+  "L1_tray_top": 5.645827120231245,
+  "undercroft_soffit": 3.837952472901848,
+  "ratio_roof_fascia_bottom": 0.9131258451897878,
+  "ratio_L2_tray_top": 0.6863668582381053,
+  "ratio_L2_tray_bottom": 0.5934913595573293,
+  "ratio_L1_tray_top": 0.3859288833269301,
+  "ratio_undercroft_soffit": 0.26234893144729754,
+  "undercroft_depth_SE": 5.3568095732202,
+  "ratio_undercroft_depth_SE": 0.3661726604025391
+ },
+ "photo1_mc_p5_p50_p95": {
+  "f_px": [
+   385.3725620936823,
+   404.05900983497247,
+   422.2537089514919
+  ],
+  "parapet_top": [
+   13.56639646892709,
+   14.608253752146044,
+   15.74504553386002
+  ],
+  "roof_fascia_bottom": [
+   12.405602015166714,
+   13.330451510430251,
+   14.325480933117596
+  ],
+  "L2_tray_bottom": [
+   8.117935482282707,
+   8.675034495335613,
+   9.269158597623937
+  ],
+  "L2_tray_top": [
+   9.367864718408674,
+   10.039083208307137,
+   10.731342526907264
+  ],
+  "L1_tray_top": [
+   5.2496290930592675,
+   5.634003204785978,
+   6.039950065434313
+  ],
+  "undercroft_soffit": [
+   3.5524534922675852,
+   3.8273666238674178,
+   4.148825859870692
+  ],
+  "ratio_roof_fascia_bottom": [
+   0.9014317097563798,
+   0.9132916943223289,
+   0.9244750211471553
+  ],
+  "ratio_L2_tray_top": [
+   0.668248084455034,
+   0.6866151291934717,
+   0.7039827437881855
+  ],
+  "ratio_L2_tray_bottom": [
+   0.5745859379940434,
+   0.5934908600118276,
+   0.6128472214486945
+  ],
+  "ratio_L1_tray_top": [
+   0.3671421093353873,
+   0.3859423294652912,
+   0.40564670524523727
+  ],
+  "ratio_undercroft_soffit": [
+   0.24593040419158882,
+   0.26233658750768174,
+   0.2799018547995824
+  ],
+  "undercroft_depth_SE": [
+   4.692372654117527,
+   5.376909555967899,
+   6.111944988290416
+  ],
+  "ratio_undercroft_depth_SE": [
+   0.33395090345597994,
+   0.3669888081214141,
+   0.4017344024959318
+  ]
+ },
+ "photo1111_nominal": {
+  "px_per_m": 19.560804091207025,
+  "parapet_top": 13.143631458155221,
+  "L1_soffit(right opening top)": 3.374094423330395,
+  "loggia_pitch": 4.268740671940727,
+  "loggia_open_h": 2.632816103053263,
+  "loggia_width": 4.958896349440126
+ },
+ "photo1111_mc_p5_p50_p95": {
+  "px_per_m": [
+   19.326960859842103,
+   19.55696328486387,
+   19.794236758134502
+  ],
+  "parapet_top": [
+   12.918884039924958,
+   13.144694171059687,
+   13.385903886625487
+  ],
+  "L1_soffit(right opening top)": [
+   3.1928022633716697,
+   3.373965343971743,
+   3.564579302294484
+  ],
+  "loggia_pitch": [
+   4.132799057270385,
+   4.269303400538023,
+   4.401633421977095
+  ],
+  "loggia_open_h": [
+   2.5098140310900274,
+   2.6357311100199006,
+   2.762861214463839
+  ],
+  "loggia_width": [
+   4.771181491422664,
+   4.959431652928311,
+   5.147874091751472
+  ]
+ },
+ "combined_estimates_lo_best_hi_m": {
+  "note": "Above outside grade at the NE (ENE) corner. Absolute scale from photo 1111 (NE end width 14.93 m, OSM); photo-1 ratios applied to it. Ranges include point-picking MC + photo disagreement + ~3% OSM width.",
+  "parapet_top": [
+   12.9,
+   13.2,
+   14.0
+  ],
+  "roof_slab_top_est": [
+   11.9,
+   12.3,
+   12.6
+  ],
+  "floor_to_floor_upper": [
+   3.95,
+   4.2,
+   4.4
+  ],
+  "L1_ffl_above_grade": [
+   3.6,
+   3.9,
+   4.2
+  ],
+  "L2_ffl_above_grade": [
+   7.7,
+   8.1,
+   8.4
+  ],
+  "undercroft_soffit": [
+   3.2,
+   3.4,
+   3.9
+  ],
+  "SE_glazing_L1": [
+   2.5,
+   2.7,
+   2.9
+  ],
+  "SE_glazing_L2": [
+   2.7,
+   2.95,
+   3.2
+  ],
+  "solid_upstand_above_ffl": [
+   0.9,
+   1.1,
+   1.3
+  ],
+  "loggia_width": [
+   4.8,
+   5.0,
+   5.2
+  ],
+  "loggia_opening_h": [
+   2.5,
+   2.65,
+   2.8
+  ],
+  "undercroft_depth_along_SE": [
+   4.5,
+   5.0,
+   6.1
+  ],
+  "NE_terrace_intermediate_pier_from_SE_corner": [
+   9.3,
+   9.6,
+   9.9
+  ],
+  "SE_corner_stack_scaled": {
+   "roof_fascia_bottom": 12.0,
+   "L2_tray_top": 9.02,
+   "L2_tray_bottom": 7.8,
+   "L1_tray_top": 5.07,
+   "undercroft_soffit": 3.45
+  }
+ }
+}

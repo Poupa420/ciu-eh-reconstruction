@@ -1,0 +1,340 @@
+{
+ "expected": {
+  "len": 119.95298194468158,
+  "wid": 31.83976520645107,
+  "axis_true": 50.01609169240745,
+  "top": 14.700000000000001
+ },
+ "checks": [
+  {
+   "check": "EH_DigitalTwin.blend opens, has meshes",
+   "status": "PASS",
+   "detail": "425 mesh objects, 11968 verts, 18009 faces"
+  },
+  {
+   "check": "EH_DigitalTwin.blend units metres",
+   "status": "PASS",
+   "detail": "METERS"
+  },
+  {
+   "check": "EH_DigitalTwin.blend envelope dims along 50\u00b0 axis",
+   "status": "PASS",
+   "detail": "119.95 x 31.84 x 14.70 m (expected 119.95 x 31.84 x 14.70)"
+  },
+  {
+   "check": "EH_Exterior.blend opens, has meshes",
+   "status": "PASS",
+   "detail": "259 mesh objects, 10252 verts, 15238 faces"
+  },
+  {
+   "check": "EH_Exterior.blend units metres",
+   "status": "PASS",
+   "detail": "METERS"
+  },
+  {
+   "check": "EH_Exterior.blend envelope dims along 50\u00b0 axis",
+   "status": "PASS",
+   "detail": "119.95 x 31.84 x 14.70 m (expected 119.95 x 31.84 x 14.70)"
+  },
+  {
+   "check": "EH_Exterior.glb reopens non-empty, dims",
+   "status": "PASS",
+   "detail": "233 nodes, 119.95 x 31.84 x 14.70 m"
+  },
+  {
+   "check": "EH_Exterior.obj reopens non-empty, dims",
+   "status": "PASS",
+   "detail": "14 nodes, 119.95 x 31.84 x 14.70 m"
+  },
+  {
+   "check": "EH_DigitalTwin.glb reopens non-empty, dims",
+   "status": "PASS",
+   "detail": "402 nodes, 119.95 x 31.84 x 14.70 m"
+  },
+  {
+   "check": "EH_DigitalTwin.ifc opens (IfcOpenShell)",
+   "status": "PASS",
+   "detail": "IFC4; {'IfcWall': 111, 'IfcWindow': 40, 'IfcDoor': 48, 'IfcSlab': 5, 'IfcRoof': 1, 'IfcSpace': 69, 'IfcStair': 6, 'IfcShadingDevice': 19, 'IfcOpeningElement': 40, 'IfcBuildingStorey': 4}"
+  },
+  {
+   "check": "EH_DigitalTwin.ifc storey elevations match model",
+   "status": "PASS",
+   "detail": "[('First Floor', 3.9), ('Ground Floor', 0.45), ('Roof', 12.3), ('Second Floor', 8.1)]"
+  },
+  {
+   "check": "EH_DigitalTwin.ifc opens in FreeCAD (independent importer)",
+   "status": "PASS",
+   "detail": "410 objects, 334 solids, bbox 109.6 x 89.5 m, z 0.00..14.70 m"
+  },
+  {
+   "check": "render exterior_front",
+   "status": "PASS",
+   "detail": "1600x1090 px, pixel std 0.194 (non-blank)"
+  },
+  {
+   "check": "render exterior_rear",
+   "status": "PASS",
+   "detail": "1600x1090 px, pixel std 0.294 (non-blank)"
+  },
+  {
+   "check": "render exterior_left",
+   "status": "PASS",
+   "detail": "1600x1090 px, pixel std 0.257 (non-blank)"
+  },
+  {
+   "check": "render exterior_right",
+   "status": "PASS",
+   "detail": "1600x1090 px, pixel std 0.259 (non-blank)"
+  },
+  {
+   "check": "render roof_view",
+   "status": "PASS",
+   "detail": "1600x1090 px, pixel std 0.188 (non-blank)"
+  },
+  {
+   "check": "render three_floor_exploded",
+   "status": "PASS",
+   "detail": "1600x1090 px, pixel std 0.212 (non-blank)"
+  },
+  {
+   "check": "render interior_view",
+   "status": "PASS",
+   "detail": "1600x1090 px, pixel std 0.194 (non-blank)"
+  },
+  {
+   "check": "render exterior_front_v2",
+   "status": "PASS",
+   "detail": "1920x1290 px, pixel std 0.122 (non-blank)"
+  },
+  {
+   "check": "render exterior_rear_v2",
+   "status": "PASS",
+   "detail": "1920x1290 px, pixel std 0.196 (non-blank)"
+  },
+  {
+   "check": "render exterior_left_v2",
+   "status": "PASS",
+   "detail": "1920x1290 px, pixel std 0.101 (non-blank)"
+  },
+  {
+   "check": "render exterior_right_v2",
+   "status": "PASS",
+   "detail": "1920x1290 px, pixel std 0.107 (non-blank)"
+  },
+  {
+   "check": "render roof_v2",
+   "status": "PASS",
+   "detail": "1920x1290 px, pixel std 0.102 (non-blank)"
+  },
+  {
+   "check": "render facade_detail_v2",
+   "status": "PASS",
+   "detail": "1920x1290 px, pixel std 0.197 (non-blank)"
+  },
+  {
+   "check": "render entrance_detail_v2",
+   "status": "PASS",
+   "detail": "1920x1290 px, pixel std 0.103 (non-blank)"
+  }
+ ],
+ "EH_DigitalTwin.blend": {
+  "mesh_objects": 425,
+  "verts": 11968,
+  "faces": 18009,
+  "collections": {
+   "00_Context": 18,
+   "01_Verified_Geometry": 2,
+   "02_Image_Derived": 170,
+   "03_Estimated_and_Provisional": 234,
+   "04_Missing_or_Inaccessible": 0,
+   "05_Structural": 123,
+   "06_Windows_Doors": 128,
+   "07_Roof": 30,
+   "08_Interior_Spaces": 3,
+   "09_Reference_Markers": 5,
+   "10_Estimated_Interior_Layout": 166
+  },
+  "types": {
+   "bracket": 16,
+   "cladding": 21,
+   "column": 7,
+   "coping": 13,
+   "context": 15,
+   "door": 48,
+   "landing": 2,
+   "step": 2,
+   "footprint": 3,
+   "frame": 40,
+   "window": 40,
+   "paving": 2,
+   "ground": 1,
+   "louver": 16,
+   "lightwell": 3,
+   "marker": 4,
+   "parapet": 13,
+   "partition": 49,
+   "roof_volume": 3,
+   "roof": 1,
+   "railing": 2,
+   "room": 46,
+   "slab": 3,
+   "space": 3,
+   "stair": 6,
+   "shading": 3,
+   "unallocated": 11,
+   "wall": 49,
+   "toilet": 3
+  },
+  "unit": "METERS",
+  "envelope_len_m": 119.95,
+  "envelope_wid_m": 31.84,
+  "envelope_height_m": 14.7
+ },
+ "EH_Exterior.blend": {
+  "mesh_objects": 259,
+  "verts": 10252,
+  "faces": 15238,
+  "collections": {
+   "00_Context": 19,
+   "01_Verified_Geometry": 2,
+   "02_Image_Derived": 170,
+   "03_Estimated_and_Provisional": 67,
+   "04_Missing_or_Inaccessible": 0,
+   "05_Structural": 123,
+   "06_Windows_Doors": 82,
+   "07_Roof": 30,
+   "09_Reference_Markers": 5
+  },
+  "types": {
+   "bracket": 16,
+   "cladding": 21,
+   "column": 7,
+   "coping": 13,
+   "context": 15,
+   "door": 2,
+   "landing": 2,
+   "step": 2,
+   "footprint": 3,
+   "frame": 40,
+   "window": 40,
+   "paving": 2,
+   "grass": 1,
+   "ground": 1,
+   "louver": 16,
+   "marker": 4,
+   "parapet": 13,
+   "roof_volume": 3,
+   "roof": 1,
+   "railing": 2,
+   "slab": 3,
+   "shading": 3,
+   "wall": 49
+  },
+  "unit": "METERS",
+  "envelope_len_m": 119.95,
+  "envelope_wid_m": 31.84,
+  "envelope_height_m": 14.7
+ },
+ "EH_Exterior.glb": {
+  "nodes": 233,
+  "bounds": [
+   [
+    -55.013,
+    -0.0,
+    -42.05
+   ],
+   [
+    54.552,
+    14.7,
+    47.412
+   ]
+  ],
+  "len": 119.95,
+  "wid": 31.84,
+  "height": 14.7
+ },
+ "EH_Exterior.obj": {
+  "nodes": 14,
+  "bounds": [
+   [
+    -55.013,
+    -47.412,
+    0.0
+   ],
+   [
+    54.552,
+    42.05,
+    14.7
+   ]
+  ],
+  "len": 119.95,
+  "wid": 31.84,
+  "height": 14.7
+ },
+ "EH_DigitalTwin.glb": {
+  "nodes": 402,
+  "bounds": [
+   [
+    -55.013,
+    -0.03,
+    -42.05
+   ],
+   [
+    59.243,
+    14.7,
+    52.089
+   ]
+  ],
+  "len": 119.95,
+  "wid": 31.84,
+  "height": 14.7
+ },
+ "EH_DigitalTwin.ifc": {
+  "schema": "IFC4",
+  "classes": {
+   "IfcWall": 111,
+   "IfcWindow": 40,
+   "IfcDoor": 48,
+   "IfcSlab": 5,
+   "IfcRoof": 1,
+   "IfcSpace": 69,
+   "IfcStair": 6,
+   "IfcShadingDevice": 19,
+   "IfcOpeningElement": 40,
+   "IfcBuildingStorey": 4
+  },
+  "storeys": [
+   [
+    "First Floor",
+    3.9
+   ],
+   [
+    "Ground Floor",
+    0.45
+   ],
+   [
+    "Roof",
+    12.3
+   ],
+   [
+    "Second Floor",
+    8.1
+   ]
+  ],
+  "bytes": 1269805
+ },
+ "freecad_import": {
+  "objects": 410,
+  "solids": 334,
+  "bbox_m": [
+   109.56541323225073,
+   89.4616482080195,
+   0.0,
+   14.7
+  ]
+ },
+ "summary": {
+  "PASS": 26,
+  "FAIL": 0
+ }
+}

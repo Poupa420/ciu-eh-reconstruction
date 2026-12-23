@@ -1,0 +1,38 @@
+parameter,value_used,low,high,confidence,basis
+storeys,3,3,3,image-derived,CIU photo 1 shows ground + 2 upper floors; FIBAA room numbers EH1xx/EH2xx/EH3xx; JSP 2023 text says '2-story' (logged as discrepancy D2)
+ffl_ground,0.45,0.15,0.75,estimated,raised entrance with steps visible in CIU photo 1; not measured
+ffl_levels,"(0.45, 3.9, 8.1)","(0.15, 3.6, 7.8)","(0.75, 4.2, 8.5)",image-derived,"single-view metrology of user photos 1111 + 1, scale = OSM NE end width 14.93 m (reports/height_metrology.md); not surveyed; ground FFL 0.45 from entrance steps"
+roof_slab_top,12.3,12.0,12.8,image-derived,"single-view metrology of user photos 1111 + 1, scale = OSM NE end width 14.93 m (reports/height_metrology.md); not surveyed"
+floor_to_floor,4.2,3.95,4.4,image-derived,"upper storeys; single-view metrology of user photos 1111 + 1, scale = OSM NE end width 14.93 m (reports/height_metrology.md); not surveyed"
+ceiling_clear,3.0,2.7,3.5,estimated,typical classroom clear height; not measured
+slab_t,0.3,0.2,0.4,estimated,typical RC slab incl. finishes; not measured
+wall_t,0.3,0.2,0.4,estimated,typical RC frame + infill + render; not measured
+parapet_h,0.9,0.6,1.2,image-derived,"parapet top 13.2 m (12.9-14.0) single-view metrology of user photos 1111 + 1, scale = OSM NE end width 14.93 m (reports/height_metrology.md); not surveyed"
+win_sill,1.0,0.8,1.2,image-derived,"upper storeys: solid upstand ~1.1 m (trays/louvers) below the glazing; single-view metrology of user photos 1111 + 1, scale = OSM NE end width 14.93 m (reports/height_metrology.md); not surveyed"
+win_h_long,2.8,2.6,3.0,image-derived,"upper glazing 2.7-2.95 m; single-view metrology of user photos 1111 + 1, scale = OSM NE end width 14.93 m (reports/height_metrology.md); not surveyed"
+win_l0,"(0.5, 2.5)","(0.3, 2.2)","(0.7, 2.8)",estimated,ground-floor ribbon (storey 3.45 m); proportions from user photos 2/111
+mullion_spacing,1.3,1.1,1.6,image-derived,glazing panel width ~ half its height in photo 1 zoom; spacing not measured
+tray_proj,"(0.6, 0.8, 1.0)","(0.4, 0.5, 0.6)","(0.9, 1.2, 1.5)",image-derived,"white slab-edge trays at L1 / L2 / roof stepping OUT with height (photo 1, 2008 aerial); depths estimated; thermal envelope kept on the footprint line so floor area still matches the reported 8,286 m2"
+tray_t,0.6,0.4,0.8,estimated,thick white tray band in photo 1; thickness not measured
+louver,"(0.55, 0.85)","(0.4, 0.6)","(0.8, 1.1)",image-derived,"inclined glass louvers on brackets at each upper tray (photo 1 zoom); (lean, rise) in m estimated"
+undercroft,5.0,4.5,6.1,image-derived,"open covered terrace under the NE end bay on columns, wrapping onto the SE facade (user photos 1/11/111/1111); depth estimated"
+loggia,"(5.0, 3.0)","(4.0, 2.0)","(6.0, 4.0)",image-derived,"stacked open loggias at the NW corner of the NE end (L1, L2) with white frames protruding past the NW facade (user photos 1/11/111/1111); (width, depth) estimated"
+se_bay,3.0,2.0,4.5,image-derived,"recessed ground-floor bay with columns at the SE facade's central bend (CIU 3DVista tour drone panoramas (start12, CIU Arena; used under CIU permission stated by the user) + 2008 aerial); depth estimated"
+roof_volume,"(6.0, 1.4)","(4.0, 1.0)","(8.0, 2.0)",image-derived,"raised longitudinal central roof volume along the middle third (CIU 3DVista tour drone panoramas (start12, CIU Arena; used under CIU permission stated by the user)); function unknown; (width, height) estimated"
+nw_opaque,0.0,0.0,0.45,image-derived,"user photo 2 (ground level, close range) shows CONTINUOUS ribbon glazing on the NW facade; the ~40-50 % 'solid white panels' seen in the 330 m drone pano are interpreted as internal blinds -> no opaque infill modelled"
+transom_low,1.0,0.7,1.3,image-derived,"two-tier glazing: lower row of panes below tall upper panes on both long facades (user photos 2, 111)"
+entrance,"(5.2, 4.0, 3.9)","(4.0, 3.0, 3.4)","(7.0, 6.0, 4.1)",image-derived,"open corner cut-out (porch) at the SW-end / SE-facade junction, open on both faces, 2 steps + landing (CIU photo 1, 2008 aerial, metrology: no corner pier); (width, depth, height) estimated"
+end_win_h,1.2,0.8,1.8,estimated,end-wall window height
+end_win_sill,1.2,0.9,1.5,estimated,end-wall window sill
+corridor_w,3.0,2.4,3.6,provisional,"double-loaded corridor with light well seen in CIU photo 2; position/width unknown, placed on the footprint mid-line as a framework only"
+footprint_position,0,-6.85,6.85,verified,max outline disagreement OSM vs Microsoft (Hausdorff); neither surveyed
+upper_floor_cantilever_depth,unknown,0,2.0,missing,photo shows floors stepping out; footprint = roof outline; ground-floor setback unknown
+interior_layout,unknown,,,missing,no floor plans found; FIBAA gives room list + net areas only
+stairs_lifts_toilets_locations,unknown,,,missing,not in any accessible source
+light_well_position,unknown,,,missing,seen in CIU photo 2; location unknown
+exterior_door_positions,unknown,,,missing,recessed entrance seen near an end wall in photo 1; which end/facade unconfirmed
+wall_construction_U,scenario 0.6/1.5/2.2,0.6,2.2,estimated,not reported; scenarios only
+glazing_U_SHGC,scenario,1.8/0.40,5.7/0.80,estimated,not reported; scenarios only
+roof_U_pre_ECM,1.867,,,reported,Akhgar et al. 2023 Table 1
+roof_U_post_ECM,0.335,,,reported,Akhgar et al. 2023 Table 1 (recommended; ECM listed as implemented)
+site_ground_elevation,129.3,,,estimated,Copernicus GLO-30 DSM median >30 m from footprint

@@ -53,3 +53,11 @@ inputs/**/*
 !inputs/**/
 !inputs/**/.gitkeep
 .playwright-mcp/
+
+# local agent tooling (removed from the public history on 2026-12-23; keep local only)
+.mcp.json
+.claude/
+.serena/
+scripts/mcp_call.py
+reports/mcp_verification/
+reports/qa_megaswarm.md

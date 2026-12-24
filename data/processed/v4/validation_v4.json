@@ -1,0 +1,1047 @@
+{
+ "generated_by": "scripts/v4/validate_v4.py",
+ "scope": "all files",
+ "elements": 2021,
+ "checks": 116,
+ "failed_high_or_medium": 0,
+ "results": [
+  {
+   "question": "FILES",
+   "check": "geometry_freeze.sha256 (6 files) still matches",
+   "ok": true,
+   "severity": "high",
+   "detail": "0"
+  },
+  {
+   "question": "FILES",
+   "check": "five model files exist",
+   "ok": true,
+   "severity": "high",
+   "detail": "0"
+  },
+  {
+   "question": "FILES",
+   "check": "models newer than the frozen geometry",
+   "ok": true,
+   "severity": "low",
+   "detail": "0"
+  },
+  {
+   "question": "FILES",
+   "check": "every IFC product has geometry and an element id",
+   "ok": true,
+   "severity": "high",
+   "detail": "0"
+  },
+  {
+   "question": "FILES",
+   "check": "IFC and element JSON hold the same ids (otherwise rebuild the models)",
+   "ok": true,
+   "severity": "high",
+   "detail": "0"
+  },
+  {
+   "question": "Q3",
+   "check": "IFC: 94 IfcShadingDevice, none with glass or transparency",
+   "ok": true,
+   "severity": "high",
+   "detail": "0"
+  },
+  {
+   "question": "Q3",
+   "check": "IFC: every shelf, sill, ledge and eave is an IfcShadingDevice",
+   "ok": true,
+   "severity": "high",
+   "detail": "0"
+  },
+  {
+   "question": "Q3",
+   "check": "IFC: glass only on glazing elements (443)",
+   "ok": true,
+   "severity": "high",
+   "detail": "0"
+  },
+  {
+   "question": "Q3",
+   "check": "IFC: open sashes are IfcWindow, never shading",
+   "ok": true,
+   "severity": "high",
+   "detail": "0"
+  },
+  {
+   "question": "Q3",
+   "check": "EngineeringBIM.glb: every IfcShadingDevice opaque",
+   "ok": true,
+   "severity": "high",
+   "detail": "0"
+  },
+  {
+   "question": "Q3",
+   "check": "EngineeringBIM.glb: see-through material only on glazing",
+   "ok": true,
+   "severity": "medium",
+   "detail": "0"
+  },
+  {
+   "question": "Q3",
+   "check": "EngineeringBIM.blend: every IfcShadingDevice opaque",
+   "ok": true,
+   "severity": "high",
+   "detail": "0"
+  },
+  {
+   "question": "Q3",
+   "check": "EngineeringBIM.blend: see-through material only on glazing",
+   "ok": true,
+   "severity": "medium",
+   "detail": "0"
+  },
+  {
+   "question": "Q3",
+   "check": "VisualTwin.glb: every IfcShadingDevice opaque",
+   "ok": true,
+   "severity": "high",
+   "detail": "0"
+  },
+  {
+   "question": "Q3",
+   "check": "VisualTwin.glb: see-through material only on glazing",
+   "ok": true,
+   "severity": "high",
+   "detail": "0"
+  },
+  {
+   "question": "Q3",
+   "check": "VisualTwin.glb: all glazing see-through",
+   "ok": true,
+   "severity": "high",
+   "detail": "0"
+  },
+  {
+   "question": "Q3",
+   "check": "VisualTwin.blend: every IfcShadingDevice opaque",
+   "ok": true,
+   "severity": "high",
+   "detail": "0"
+  },
+  {
+   "question": "Q3",
+   "check": "VisualTwin.blend: see-through material only on glazing",
+   "ok": true,
+   "severity": "high",
+   "detail": "0"
+  },
+  {
+   "question": "Q3",
+   "check": "VisualTwin.blend: all glazing see-through",
+   "ok": true,
+   "severity": "high",
+   "detail": "0"
+  },
+  {
+   "question": "Q5",
+   "check": "storey elevation and placement = levels.json",
+   "ok": true,
+   "severity": "high",
+   "detail": "0"
+  },
+  {
+   "question": "Q5",
+   "check": "storey heights add up",
+   "ok": true,
+   "severity": "high",
+   "detail": "0"
+  },
+  {
+   "question": "Q5",
+   "check": "element container = its level",
+   "ok": true,
+   "severity": "high",
+   "detail": "0"
+  },
+  {
+   "question": "Q5",
+   "check": "floor slab tops = FFL",
+   "ok": true,
+   "severity": "high",
+   "detail": "0"
+  },
+  {
+   "question": "Q5",
+   "check": "roof slab top",
+   "ok": true,
+   "severity": "high",
+   "detail": 12.08
+  },
+  {
+   "question": "Q5",
+   "check": "highest facade edge = parapet_top 13.0 (+-0.06)",
+   "ok": true,
+   "severity": "low",
+   "detail": {
+    "highest": 13.05,
+    "parapet_elements": [
+     12.57,
+     12.603,
+     12.71,
+     12.752,
+     12.802,
+     12.837,
+     12.92,
+     13.0
+    ]
+   }
+  },
+  {
+   "question": "Q5",
+   "check": "ceilings at a scanned clear height and below the slab",
+   "ok": true,
+   "severity": "high",
+   "detail": "0"
+  },
+  {
+   "question": "Q5",
+   "check": "6 stairs join L0-L1-L2, flights meet landing and floors",
+   "ok": true,
+   "severity": "high",
+   "detail": "0"
+  },
+  {
+   "question": "Q5",
+   "check": "riser 0.15-0.18 m",
+   "ok": true,
+   "severity": "high",
+   "detail": [
+    0.1755
+   ]
+  },
+  {
+   "question": "Q5",
+   "check": "no floating element (contact graph, 3 cm)",
+   "ok": true,
+   "severity": "high",
+   "detail": "0"
+  },
+  {
+   "question": "Q5",
+   "check": "no element buried in another (more than half of its skin inside)",
+   "ok": true,
+   "severity": "medium",
+   "detail": "0"
+  },
+  {
+   "question": "Q5",
+   "check": "outside the outline only: projections, steps, site items (limits per kind)",
+   "ok": true,
+   "severity": "high",
+   "detail": "0"
+  },
+  {
+   "question": "Q6",
+   "check": "117 spaces: no 3-D overlap",
+   "ok": true,
+   "severity": "high",
+   "detail": "0"
+  },
+  {
+   "question": "Q6",
+   "check": "spaces inside the outline",
+   "ok": true,
+   "severity": "high",
+   "detail": "0"
+  },
+  {
+   "question": "Q6",
+   "check": "spaces do not run through walls (plan and height)",
+   "ok": true,
+   "severity": "medium",
+   "detail": "0"
+  },
+  {
+   "question": "Q6",
+   "check": "net area property = plan area of the solid (1 %)",
+   "ok": true,
+   "severity": "medium",
+   "detail": "0"
+  },
+  {
+   "question": "Q6",
+   "check": "90 interior doors each join two spaces",
+   "ok": true,
+   "severity": "high",
+   "detail": "0"
+  },
+  {
+   "question": "Q6",
+   "check": "each closet door under a landing lies in exactly one space, the stair it names",
+   "ok": true,
+   "severity": "high",
+   "detail": "0"
+  },
+  {
+   "question": "Q6",
+   "check": "lift doors stand in an opening of their wall",
+   "ok": true,
+   "severity": "low",
+   "detail": "0"
+  },
+  {
+   "question": "Q6",
+   "check": "door joins the two spaces it names",
+   "ok": true,
+   "severity": "medium",
+   "detail": "0"
+  },
+  {
+   "question": "Q6",
+   "check": "every room reaches the corridor through doors",
+   "ok": true,
+   "severity": "high",
+   "detail": "0"
+  },
+  {
+   "question": "Q6",
+   "check": "rooms whose only door leads through another room",
+   "ok": false,
+   "severity": "low",
+   "detail": {
+    "count": 1,
+    "items": [
+     [
+      "INT-L0-SPACE-EH122",
+      [
+       "INT-L0-SPACE-EH121"
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "question": "Q6",
+   "check": "stairs, lobby, seating and recess open to the corridor (0.9 m)",
+   "ok": true,
+   "severity": "medium",
+   "detail": "0"
+  },
+  {
+   "question": "Q7",
+   "check": "three voids nest L1 > L2 > skylight, slabs and roof open",
+   "ok": true,
+   "severity": "high",
+   "detail": "0"
+  },
+  {
+   "question": "Q7",
+   "check": "L1 slab open over the flights below",
+   "ok": true,
+   "severity": "high",
+   "detail": "0"
+  },
+  {
+   "question": "Q7",
+   "check": "L2 slab open over the flights below",
+   "ok": true,
+   "severity": "high",
+   "detail": "0"
+  },
+  {
+   "question": "Q7",
+   "check": "stair count = register",
+   "ok": true,
+   "severity": "high",
+   "detail": {
+    "model": [
+     "NW1",
+     "NW2",
+     "SE1",
+     "SE2",
+     "SE3",
+     "W1"
+    ],
+    "register": "6",
+    "register_class": "IMAGE-DERIVED",
+    "conflict": "Team counted 4; upper flights not seen",
+    "evidence": {
+     "L0 NW1": "IMAGE-DERIVED",
+     "L0 NW2": "INFERRED",
+     "L0 SE1": "IMAGE-DERIVED",
+     "L0 SE2": "IMAGE-DERIVED",
+     "L0 SE3": "IMAGE-DERIVED",
+     "L0 W1": "INFERRED",
+     "L1 NW1": "ESTIMATED",
+     "L1 NW2": "ESTIMATED",
+     "L1 SE1": "ESTIMATED",
+     "L1 SE2": "ESTIMATED",
+     "L1 SE3": "ESTIMATED",
+     "L1 W1": "ESTIMATED"
+    }
+   }
+  },
+  {
+   "question": "Q9",
+   "check": "every element has confidence, sources, method, uncertainty (JSON and IFC)",
+   "ok": true,
+   "severity": "high",
+   "detail": "0"
+  },
+  {
+   "question": "Q9",
+   "check": "IFC evidence = JSON evidence",
+   "ok": true,
+   "severity": "high",
+   "detail": "0"
+  },
+  {
+   "question": "Q9",
+   "check": "every source id resolves in source_register.json",
+   "ok": true,
+   "severity": "high",
+   "detail": "0"
+  },
+  {
+   "question": "Q9",
+   "check": "no element cites an empty or unusable source",
+   "ok": true,
+   "severity": "high",
+   "detail": "0"
+  },
+  {
+   "question": "Q9",
+   "check": "no VERIFIED element without a measurement source",
+   "ok": true,
+   "severity": "high",
+   "detail": "0"
+  },
+  {
+   "question": "Q9",
+   "check": "upper-floor rooms, partitions, doors, stairs not above ESTIMATED",
+   "ok": true,
+   "severity": "high",
+   "detail": "0"
+  },
+  {
+   "question": "Q9",
+   "check": "other upper-floor interior elements above ESTIMATED (review by hand)",
+   "ok": false,
+   "severity": "info",
+   "detail": {
+    "count": 18,
+    "items": [
+     [
+      "INT-L1-EDGE",
+      "INFERRED"
+     ],
+     [
+      "INT-L1-CEIL-Seating",
+      "IMAGE-DERIVED"
+     ],
+     [
+      "INT-L1-BAL-0",
+      "IMAGE-DERIVED"
+     ],
+     [
+      "INT-L1-BALCAP-0",
+      "IMAGE-DERIVED"
+     ],
+     [
+      "INT-L1-BAL-1",
+      "IMAGE-DERIVED"
+     ],
+     [
+      "INT-L1-BALCAP-1",
+      "IMAGE-DERIVED"
+     ],
+     [
+      "INT-L1-BAL-2",
+      "IMAGE-DERIVED"
+     ],
+     [
+      "INT-L1-BALCAP-2",
+      "IMAGE-DERIVED"
+     ],
+     [
+      "INT-L1-BAL-Ledge",
+      "INFERRED"
+     ],
+     [
+      "INT-L1-SPACE-Void_0",
+      "IMAGE-DERIVED"
+     ],
+     [
+      "INT-RF-SKYKERB-0",
+      "INFERRED"
+     ],
+     [
+      "INT-RF-SKYFRAME-0",
+      "INFERRED"
+     ],
+     [
+      "INT-L1-SPACE-Void_1",
+      "IMAGE-DERIVED"
+     ],
+     [
+      "INT-RF-SKYKERB-1",
+      "INFERRED"
+     ],
+     [
+      "INT-RF-SKYFRAME-1",
+      "INFERRED"
+     ],
+     [
+      "INT-L1-SPACE-Void_2",
+      "IMAGE-DERIVED"
+     ],
+     [
+      "INT-RF-SKYKERB-2",
+      "INFERRED"
+     ],
+     [
+      "INT-RF-SKYFRAME-2",
+      "INFERRED"
+     ]
+    ]
+   }
+  },
+  {
+   "question": "Q9",
+   "check": "IMAGE-DERIVED or VERIFIED elements do not call themselves assumed or not visible",
+   "ok": true,
+   "severity": "low",
+   "detail": "0"
+  },
+  {
+   "question": "Q9",
+   "check": "wall position uncertainty not smaller than the outline vertex it stands on",
+   "ok": true,
+   "severity": "medium",
+   "detail": "0"
+  },
+  {
+   "question": "Q10",
+   "check": "EngineeringBIM.glb: same element ids as the IFC (2021)",
+   "ok": true,
+   "severity": "high",
+   "detail": "0"
+  },
+  {
+   "question": "Q10",
+   "check": "EngineeringBIM.glb: bounding boxes within 1 cm of the IFC",
+   "ok": true,
+   "severity": "medium",
+   "detail": "0"
+  },
+  {
+   "question": "Q10",
+   "check": "EngineeringBIM.glb: volumes within 1 %",
+   "ok": true,
+   "severity": "medium",
+   "detail": "0"
+  },
+  {
+   "question": "Q10",
+   "check": "VisualTwin.glb: same element ids as the IFC (1904)",
+   "ok": true,
+   "severity": "high",
+   "detail": "0"
+  },
+  {
+   "question": "Q10",
+   "check": "VisualTwin.glb: bounding boxes within 1 cm of the IFC",
+   "ok": true,
+   "severity": "medium",
+   "detail": "0"
+  },
+  {
+   "question": "Q10",
+   "check": "VisualTwin.glb: volumes within 1 %",
+   "ok": true,
+   "severity": "medium",
+   "detail": "0"
+  },
+  {
+   "question": "Q10",
+   "check": "EngineeringBIM.blend: same element ids as the IFC (2021)",
+   "ok": true,
+   "severity": "high",
+   "detail": "0"
+  },
+  {
+   "question": "Q10",
+   "check": "EngineeringBIM.blend: bounding boxes within 1 cm of the IFC",
+   "ok": true,
+   "severity": "medium",
+   "detail": "0"
+  },
+  {
+   "question": "Q10",
+   "check": "EngineeringBIM.blend: volumes within 1 %",
+   "ok": true,
+   "severity": "medium",
+   "detail": "0"
+  },
+  {
+   "question": "Q10",
+   "check": "VisualTwin.blend: same element ids as the IFC (1904)",
+   "ok": true,
+   "severity": "high",
+   "detail": "0"
+  },
+  {
+   "question": "Q10",
+   "check": "VisualTwin.blend: bounding boxes within 1 cm of the IFC",
+   "ok": true,
+   "severity": "medium",
+   "detail": "0"
+  },
+  {
+   "question": "Q10",
+   "check": "VisualTwin.blend: volumes within 1 %",
+   "ok": true,
+   "severity": "medium",
+   "detail": "0"
+  },
+  {
+   "question": "Q10",
+   "check": "exterior/interior.json: same element ids as the IFC (2021)",
+   "ok": true,
+   "severity": "high",
+   "detail": "0"
+  },
+  {
+   "question": "Q10",
+   "check": "exterior/interior.json: bounding boxes within 1 cm of the IFC",
+   "ok": true,
+   "severity": "medium",
+   "detail": "0"
+  },
+  {
+   "question": "Q10",
+   "check": "exterior/interior.json: volumes within 1 %",
+   "ok": true,
+   "severity": "medium",
+   "detail": "0"
+  },
+  {
+   "question": "Q10",
+   "check": "fills: every hosted window or door part sits in an opening of its host",
+   "ok": true,
+   "severity": "medium",
+   "detail": "0"
+  },
+  {
+   "question": "Q10",
+   "check": "panes of a glazed frame stay inside the box of that frame (5 cm)",
+   "ok": true,
+   "severity": "medium",
+   "detail": "0"
+  },
+  {
+   "question": "Q10",
+   "check": "IfcMapConversion and CRS",
+   "ok": true,
+   "severity": "high",
+   "detail": {
+    "E": 538041.0,
+    "N": 3897717.0,
+    "H": 0.0,
+    "crs": "EPSG:32636"
+   }
+  },
+  {
+   "question": "Q10",
+   "check": "outline corner -> lon/lat = OSM way 690488226 (1 cm, except the declared moved kink)",
+   "ok": true,
+   "severity": "high",
+   "detail": "0"
+  },
+  {
+   "question": "Q10",
+   "check": "IFC first-floor walls and SW cladding reach every outline corner (0.26 m: the SW white field is recessed 0.25 m)",
+   "ok": true,
+   "severity": "medium",
+   "detail": 0.25
+  },
+  {
+   "question": "Q10",
+   "check": "TrueNorth = grid convergence (0.05 deg)",
+   "ok": true,
+   "severity": "medium",
+   "detail": {
+    "model": [
+     -0.00421,
+     0.99999
+    ],
+    "computed": [
+     -0.00421,
+     0.99999
+    ]
+   }
+  },
+  {
+   "question": "Q10",
+   "check": "IFC: EXPRESS rules hold (67973 entity and file rule calls; value-type rules not run)",
+   "ok": true,
+   "severity": "high",
+   "detail": "0"
+  },
+  {
+   "question": "Q10",
+   "check": "IFC: valid against the schema",
+   "ok": true,
+   "severity": "high",
+   "detail": "0"
+  },
+  {
+   "question": "Q11",
+   "check": "energy results were calculated on the current geometry files",
+   "ok": true,
+   "severity": "medium",
+   "detail": "0"
+  },
+  {
+   "question": "Q11",
+   "check": "23 runs without severe or fatal errors",
+   "ok": true,
+   "severity": "high",
+   "detail": "0"
+  },
+  {
+   "question": "Q11",
+   "check": "run A_as_audited: roof U 1.867, wall U 1.41, window U 3.34 recomputed from the layers",
+   "ok": true,
+   "severity": "high",
+   "detail": {
+    "EXT_WALL": 1.410001583984385,
+    "ROOF": 1.8668599415782654,
+    "INT_FLOOR": 2.141057934508816,
+    "INT_CEIL": 2.141057934508816,
+    "PARTITION": 2.127659574468085,
+    "GROUND_FLOOR": 1.2239020878329732,
+    "window": [
+     "GLAZ",
+     "3.34",
+     "0.6",
+     "0.70"
+    ]
+   }
+  },
+  {
+   "question": "Q11",
+   "check": "run A_as_audited: outdoor surfaces use the matching construction, soil contact the ground floor",
+   "ok": true,
+   "severity": "high",
+   "detail": "0"
+  },
+  {
+   "question": "Q11",
+   "check": "run A_as_audited: at least one unconditioned zone on every storey, without heating, cooling or people",
+   "ok": true,
+   "severity": "high",
+   "detail": [
+    "L0_U0",
+    "L1_U0",
+    "L1_U1",
+    "L2_U0",
+    "L2_U1"
+   ]
+  },
+  {
+   "question": "Q11",
+   "check": "run A_as_audited: shading surfaces are opaque (no transmittance schedule)",
+   "ok": true,
+   "severity": "high",
+   "detail": "0"
+  },
+  {
+   "question": "Q11",
+   "check": "run A_as_audited: every shelf, ledge, eave and parapet shades the model",
+   "ok": true,
+   "severity": "medium",
+   "detail": "0"
+  },
+  {
+   "question": "Q11",
+   "check": "run A_as_audited: soil temperature under the slab within 15-25 C (EnergyPlus guidance)",
+   "ok": false,
+   "severity": "low",
+   "detail": [
+    19.21,
+    15.02,
+    12.46,
+    11.67,
+    13.21,
+    16.7,
+    21.02,
+    25.25,
+    28.09,
+    28.75,
+    27.11,
+    23.69
+   ]
+  },
+  {
+   "question": "Q11",
+   "check": "run B_measures_claimed_2023: roof U 0.335, wall U 1.41, window U 3.34 recomputed from the layers",
+   "ok": true,
+   "severity": "high",
+   "detail": {
+    "EXT_WALL": 1.410001583984385,
+    "ROOF": 0.33500177353880106,
+    "INT_FLOOR": 2.141057934508816,
+    "INT_CEIL": 2.141057934508816,
+    "PARTITION": 2.127659574468085,
+    "GROUND_FLOOR": 1.2239020878329732,
+    "window": [
+     "GLAZ",
+     "3.34",
+     "0.6",
+     "0.70"
+    ]
+   }
+  },
+  {
+   "question": "Q11",
+   "check": "run B_measures_claimed_2023: outdoor surfaces use the matching construction, soil contact the ground floor",
+   "ok": true,
+   "severity": "high",
+   "detail": "0"
+  },
+  {
+   "question": "Q11",
+   "check": "run B_measures_claimed_2023: at least one unconditioned zone on every storey, without heating, cooling or people",
+   "ok": true,
+   "severity": "high",
+   "detail": [
+    "L0_U0",
+    "L1_U0",
+    "L1_U1",
+    "L2_U0",
+    "L2_U1"
+   ]
+  },
+  {
+   "question": "Q11",
+   "check": "run B_measures_claimed_2023: shading surfaces are opaque (no transmittance schedule)",
+   "ok": true,
+   "severity": "high",
+   "detail": "0"
+  },
+  {
+   "question": "Q11",
+   "check": "run B_measures_claimed_2023: every shelf, ledge, eave and parapet shades the model",
+   "ok": true,
+   "severity": "medium",
+   "detail": "0"
+  },
+  {
+   "question": "Q11",
+   "check": "run B_measures_claimed_2023: soil temperature under the slab within 15-25 C (EnergyPlus guidance)",
+   "ok": false,
+   "severity": "low",
+   "detail": [
+    19.21,
+    15.02,
+    12.46,
+    11.67,
+    13.21,
+    16.7,
+    21.02,
+    25.25,
+    28.09,
+    28.75,
+    27.11,
+    23.69
+   ]
+  },
+  {
+   "question": "Q11",
+   "check": "zones add up to the storey outline",
+   "ok": true,
+   "severity": "high",
+   "detail": "0"
+  },
+  {
+   "question": "Q11",
+   "check": "unconditioned zone area agrees with the interior spaces (10 %; L1 also holds the double-height seating, which has no space there)",
+   "ok": false,
+   "severity": "low",
+   "detail": {
+    "count": 1,
+    "items": [
+     [
+      "L1",
+      1091.2,
+      928
+     ]
+    ]
+   }
+  },
+  {
+   "question": "Q11",
+   "check": "heat flow is attached to elements of the right class",
+   "ok": true,
+   "severity": "high",
+   "detail": "0"
+  },
+  {
+   "question": "Q11",
+   "check": "electricity = load / COP",
+   "ok": true,
+   "severity": "high",
+   "detail": "0"
+  },
+  {
+   "question": "Q11",
+   "check": "energy report has no empty tables or unfilled markers",
+   "ok": true,
+   "severity": "high",
+   "detail": "0"
+  },
+  {
+   "question": "Q11",
+   "check": "the cooling range quoted in the report covers every run, actual weather years included",
+   "ok": false,
+   "severity": "low",
+   "detail": {
+    "quoted": [
+     354764.0,
+     536249.0
+    ],
+    "runs": [
+     354763.5,
+     605128.4
+    ]
+   }
+  },
+  {
+   "question": "Q11",
+   "check": "report says it is not calibrated",
+   "ok": true,
+   "severity": "high",
+   "detail": ""
+  },
+  {
+   "question": "Q12",
+   "check": "audit paper: roof U current 1.867, recommended 0.335; 500 kW chiller COP 2, 600 kW VRF COP > 4; 1148 CFL",
+   "ok": true,
+   "severity": "high",
+   "detail": "0"
+  },
+  {
+   "question": "Q12",
+   "check": "wall 1.41, window 3.34 and roof 0.335 follow from the load table",
+   "ok": true,
+   "severity": "high",
+   "detail": [
+    1.4088397975931788,
+    3.3394540517680324,
+    0.3354217459318186
+   ]
+  },
+  {
+   "question": "Q12",
+   "check": "evidence matrix keeps existing and recommended states apart",
+   "ok": true,
+   "severity": "high",
+   "detail": "0"
+  },
+  {
+   "question": "Q10",
+   "check": "element JSON: prism and mesh describe the same solid (1 cm)",
+   "ok": true,
+   "severity": "medium",
+   "detail": "0"
+  },
+  {
+   "question": "Q10",
+   "check": "element JSON: prism outlines are valid polygons",
+   "ok": true,
+   "severity": "low",
+   "detail": "0"
+  },
+  {
+   "question": "Q10",
+   "check": "external walls are mitred, not overlapping, at the corners (m2)",
+   "ok": true,
+   "severity": "low",
+   "detail": "0"
+  },
+  {
+   "question": "REG",
+   "check": "dimension register = JSON / model (24 values)",
+   "ok": true,
+   "severity": "medium",
+   "detail": "0"
+  },
+  {
+   "question": "REG",
+   "check": "published copy of the dimension register = data copy",
+   "ok": true,
+   "severity": "medium",
+   "detail": "0"
+  },
+  {
+   "question": "REG",
+   "check": "source register .md = .json (32)",
+   "ok": true,
+   "severity": "medium",
+   "detail": "0"
+  },
+  {
+   "question": "REG",
+   "check": "registers cite known source ids",
+   "ok": true,
+   "severity": "medium",
+   "detail": "0"
+  },
+  {
+   "question": "REG",
+   "check": "uncertainty register = current model",
+   "ok": true,
+   "severity": "medium",
+   "detail": "0"
+  },
+  {
+   "question": "PRIV",
+   "check": "no private strings in 94 new or changed files (text, IFC, GLB, unpacked .blend)",
+   "ok": true,
+   "severity": "medium",
+   "detail": "0"
+  },
+  {
+   "question": "REG",
+   "check": "links in the new or changed reports lead to a file",
+   "ok": true,
+   "severity": "medium",
+   "detail": "0"
+  },
+  {
+   "question": "PRIV",
+   "check": "no raw EnergyPlus output would be added",
+   "ok": true,
+   "severity": "low",
+   "detail": "0"
+  },
+  {
+   "question": "PRIV",
+   "check": "nothing from inputs/ or data/raw would be added",
+   "ok": true,
+   "severity": "high",
+   "detail": "0"
+  },
+  {
+   "question": "PRIV",
+   "check": "embedded images are only generated textures; no external files, texts, libraries",
+   "ok": true,
+   "severity": "high",
+   "detail": "0"
+  },
+  {
+   "question": "PRIV",
+   "check": "IFC header names no author",
+   "ok": true,
+   "severity": "medium",
+   "detail": "FILE_NAME('EH_EngineeringBIM_V4.ifc','2026-12-24T01:58:23-05:00',(''),(''),'IfcOpenShell 0.9.0.post1','IfcOpenShell 0.9.0.post1','Nobody');"
+  }
+ ]
+}

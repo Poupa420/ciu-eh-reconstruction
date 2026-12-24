@@ -1,0 +1,54 @@
+element,value,unit,source_ids,class,uncertainty,conflicts
+"Footprint area, OSM",2793.9,m2,OSM-EH,IMAGE-DERIVED,about +/-3 %,Microsoft 2816.9 m2; V3 called this verified
+"Footprint area, V4 adopted",2816.8,m2,OSM-EH;TOUR-PLAN,INFERRED,about +/-3 %,"22.9 m2 more than OSM, from two moved corners"
+"First SE kink, V4","(-19.70, -29.80)","m (x, y)",TOUR-PLAN;OSM-EH;CIU-PHOTOS,INFERRED,1.0 m,"OSM (-22.09, -30.42), moved 2.47 m; photo solve x about -18, +/-2.5 m; withdrawn v2 value (-18.00, -30.91)"
+"SE corner v4, V4","(3.30, -16.15)","m (x, y)",CIU-PHOTOS;OSM-EH,INFERRED,1.0 m,"OSM (3.06, -15.93); photo 1 direction 46.6-47.2 deg against 50.4 deg in OSM"
+Other outline vertices,see footprint.json,"m (x, y)",OSM-EH;MS-EH,IMAGE-DERIVED,1.0-2.3 m per vertex,Distance to aligned Microsoft outline
+Absolute position,"0, 0",m offset,OSM-EH,IMAGE-DERIVED,6 m,"Microsoft needs (5.7, -1.54) m to reach OSM"
+Tour registration,-1.28,deg,TOUR-PLAN;OSM-EH,INFERRED,rms 1.08 m,"Version 1 used +0.28 deg: wrong, SW wall ends were left out"
+Tour plan scale,10.92,px/m,TOUR-PLAN,IMAGE-DERIVED,0.5 %,Two EH labels 10.920; nine campus labels 10.927
+Overall length,119.3,m,OSM-EH,IMAGE-DERIVED,3 m,Microsoft 122.4 m
+Bounding width,30.7,m,OSM-EH,IMAGE-DERIVED,1 m,Microsoft 30.5 m
+SW end length,28.49,m,OSM-EH;TOUR-PLAN,IMAGE-DERIVED,1 m,Tour plan 27.8 m supports OSM; photo camera solve 24.8 m does not
+NE end width,14.93,m,OSM-EH,IMAGE-DERIVED,2.3 m,Microsoft 12.66 m
+Facade kink spacing (one module),42.1-42.4,m,TOUR-PLAN,IMAGE-DERIVED,0.4 m,"OSM 44.2-44.4 m, about 5 % longer"
+Storey height,3.86,m,SCAN-A;SCAN-B;CIU-PHOTOS;TOUR-PLAN,INFERRED,0.15 m,V3 3.45 m ground and 4.20 m upper; not measured directly
+FFL L0 / L1 / L2,0.50 / 4.36 / 8.22,m,SCAN-B;CIU-PHOTOS,INFERRED,"L0 0.1 m, storey 0.15 m",V3 0.45 / 3.90 / 8.10
+Roof slab top,12.08,m,SCAN-B;CIU-PHOTOS,INFERRED,0.3 m,V3 12.30 m
+Parapet top,13.0,m,SCAN-B;CIU-PHOTOS,INFERRED,0.4 m,V3 13.20 m
+Hall void ceiling above lower hall ceiling,3.85,m,SCAN-B,VERIFIED,0.05 m,Equals the storey height only if both ceilings hang equally below their slabs
+"Classroom clear height, room A",3.48,m,SCAN-A,VERIFIED,0.05 m,V3 assumed 3.00 m; rules out a 3.45 m storey
+"Classroom clear height, room B",3.44,m,SCAN-B,VERIFIED,0.05 m,As above
+Corridor clear height,2.72,m,SCAN-B,VERIFIED,0.03 m,V3 assumed 3.00 m
+"Entrance hall clear height, lower ceiling",2.73,m,SCAN-B,VERIFIED,0.03 m,none
+"Window sill above floor, room A",1.04,m,SCAN-A,VERIFIED,0.03 m,V3 0.50 m on the ground floor
+"Window sill above floor, room B",0.97,m,SCAN-B,VERIFIED,0.03 m,As above
+"Window head above floor, room A",3.42,m,SCAN-A,VERIFIED,0.04 m,V3 2.50 m on the ground floor
+"Window head above floor, room B",3.28,m,SCAN-B,VERIFIED,0.06 m,As above; rooms A and B differ by 0.14 m
+"Window transom, room A, bottom",1.98,m,SCAN-A,VERIFIED,0.04 m,none
+"Window transom, room B, bottom",2.02,m,SCAN-B,VERIFIED,0.04 m,none
+"Sill depth, room A",0.32,m,SCAN-A,VERIFIED,0.03 m,"Parapet face to window frame, not the full wall; team wall 0.32 m"
+"Door height, over frame",2.15,m,SCAN-B,VERIFIED,0.03 m,none
+"Door width, over frame",0.97,m,SCAN-B,VERIFIED,0.03 m,none
+Angle between side walls and window wall,about 80,deg,SCAN-A;SCAN-B,VERIFIED,2 deg,V3 used right angles; one recess measured 88 deg
+"Room A, depth x width",7.36 x 5.02,m,SCAN-A,ESTIMATED,0.15 x 0.17 m,37.5 m2 as reported by the scan; no published ground-floor classroom is below 49.1 m2
+"Room B, depth x width",7.40 x 4.89,m,SCAN-B,ESTIMATED,0.30 x 0.07 m,"36.8 m2 as reported by the scan; as above, cause unknown, nothing adjusted"
+Corridor length,110.8,m,TOUR-PLAN,IMAGE-DERIVED,1 m,Team 110 +/- 2 m: agrees; an earlier reading of the tour gave about 112 m
+"Corridor area, ground floor",689.8,m2,TOUR-PLAN,IMAGE-DERIVED,15 m2,Team plan estimate 698 m2; interior model 708.2 m2; excludes stairs
+Corridor widest section,9.19,m,TOUR-MEAS,VERIFIED,0.2 m,Traced plan 9.5 m
+Corridor narrow sections,3.4-3.5,m,TOUR-PLAN,IMAGE-DERIVED,0.3 m,Team sketch 3.8-4.4 m (estimates); V3 model parameter 3.6 m
+Corridor SE wall sections,"21, 21, 19",m,TEAM-SURVEY,VERIFIED,1 m,"Traced plan 18.4-21 m, section match not confirmed"
+Ground-floor stairs,6,count,TOUR-PLAN,IMAGE-DERIVED,0,Team counted 4; upper flights not seen
+"Ground-floor stair area, model",191.6,m2,TOUR-PLAN,INFERRED,30 m2,"Team 180 m2 for four stairs (50, 50, 50, 30), entry included"
+Lower stair flights,10-11,risers,TOUR-PLAN,IMAGE-DERIVED,1,"22 risers per storey is a fit to the storey height, not a count"
+EH114 net area,28.4,m2,FIBAA,INFERRED,published value,Traced 27.7 m2: agrees
+EH111 net area,98.1,m2,FIBAA,INFERRED,published value,"Traced 84.4 m2, model 91.0 m2: does not fit"
+EH101-103 net area,49.1 each,m2,FIBAA,INFERRED,published value,About 18 m2 short each in the model between stair SE2 and the porch
+Exterior wall thickness,0.32,m,TEAM-SURVEY,VERIFIED,0.02 m,V3 used 0.30 m
+Window frame depth,0.05,m,TEAM-SURVEY,VERIFIED,0.01 m,none
+Slab thickness,0.30,m,none,ESTIMATED,0.2-0.4 m,none
+NE terrace depth,5.0,m,USER-PHOTOS,IMAGE-DERIVED,4.5-6.1 m,"Exterior model 6 m (5.0-6.9), from the drone view"
+Loggia width,5.0,m,USER-PHOTOS,IMAGE-DERIVED,4.8-5.2 m,Depth 3.0 m is ESTIMATED
+Storeys,3,count,CIU-PHOTOS;FIBAA,IMAGE-DERIVED,0,JSP2023 says 2
+Reported floor area,8286,m2,JSP2023,INFERRED,method unknown,"3 x V4 outline = 8,450 m2; 3 x OSM outline = 8,382 m2; both before cut-outs"
+"Listed room area, 46 rooms",3203.3,m2,FIBAA,INFERRED,published value,Level of AMFI4 (353.7 m2) unconfirmed

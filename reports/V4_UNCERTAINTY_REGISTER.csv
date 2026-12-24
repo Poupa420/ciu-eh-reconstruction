@@ -1,0 +1,18 @@
+rank,item,range,geometry_effect,energy_effect,class,how_to_close
+1,"Wall and glazing U-values, SHGC","wall 0.6-2.2, glazing 1.8-5.7 W/m2K; team: no insulation",none,HIGH: heating and cooling loads,ESTIMATED,Window label or frame photo; wall build-up at an opening
+2,"Conditioned area: corridor, stairs, lobby","unconditioned 853-1045 m2 on the ground floor, without or with stairs",none,HIGH: conditioned area and intensity,INFERRED,"Confirm which stairs, lobbies and upper corridors have no conditioning"
+3,Upper-floor layout,unknown,HIGH: interior,MEDIUM: zoning and gains,ESTIMATED,Walk both upper floors with a plan; the second floor is not surveyed
+4,Room sizes against the published list,scanned rooms about 24 % below 49.1 m2; EH101-103 short by 18 m2 each,HIGH: ground-floor partitions,MEDIUM: room areas and loads,ESTIMATED,Read the numbers of the two scanned rooms; tape one 49.1 m2 room
+5,Window sizes away from the two scanned rooms,sill and head +/-0.2 m; upper floors not scanned,MEDIUM: facades,HIGH: solar gain,IMAGE-DERIVED,Tape one window bay per facade and storey
+6,Storey height,"0.15 m per storey; roof 0.3 m, parapet 0.4 m",HIGH: all levels,"MEDIUM: volume, facade area",INFERRED,Laser one floor-to-floor height in a stair
+7,"Ground-floor setbacks (terrace, porch, SE bay)",depths +/-1-1.5 m; 2.2 m2 of traced corridor falls outside the walls,MEDIUM,MEDIUM: exposed floors,IMAGE-DERIVED,Tape the depths
+8,Stair count,"6 in the tour, 4 in the team survey",MEDIUM: cores and landings,LOW: 33 m2 of unconditioned area,IMAGE-DERIVED,Count on site
+9,OSM kink spacing 5 % longer than the tour,2 m per module,MEDIUM: position of stairs and bays,LOW,IMAGE-DERIVED,Tape two kinks on the SE facade
+10,Shading depth on the SE facade,0.4-1.5 m,LOW,MEDIUM: solar gain,IMAGE-DERIVED,Tape one shelf per level
+11,SW end length,24.8-28.5 m,MEDIUM,LOW,IMAGE-DERIVED,Tape measure
+12,NE end width,12.7-14.9 m,MEDIUM,LOW,IMAGE-DERIVED,Tape measure
+13,First SE kink,1.0 m; 22.9 m2 per floor against OSM,LOW,LOW: under 1 % of floor area,INFERRED,Tape SW corner to first kink
+14,Other outline vertices,1.0-2.3 m,LOW,LOW,IMAGE-DERIVED,Facade tape
+15,Slab build-up,0.2-0.4 m,LOW,LOW,ESTIMATED,Measure at a stair opening
+16,Exterior wall thickness,0.02 m,LOW,LOW,VERIFIED,Closed
+17,Absolute position,6 m,none on shape,none,IMAGE-DERIVED,One GNSS fix on a building corner

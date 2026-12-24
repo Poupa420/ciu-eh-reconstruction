@@ -20,6 +20,13 @@ energy/model/runs/**/eplusout.dxf
 energy/model/runs/**/expanded.idf
 energy/model/runs/**/*.expidf
 energy/model/runs/**/sqlite.err
+# V4 runs: keep the IDF and .err files only
+energy/model/v4/**
+!energy/model/v4/**/
+!energy/model/v4/**/*.idf
+!energy/model/v4/**/*.err
+energy/model/v4/**/sqlite.err
+energy/model/v4/**/expanded.idf
 
 # NOT redistributable (re-fetch with scripts/discover_sources.py)
 data/raw/web/ciu_photos/

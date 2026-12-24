@@ -1,0 +1,671 @@
+{
+ "version": 4,
+ "frame": "EPSG:32636 minus (538041, 3897717), m",
+ "note": "Shape uncertainty is per vertex. Absolute position is separate: see position.",
+ "supersedes": "v1 and v2 moved the first SE kink to (-18.00, -30.91) because of a tour registration rotated by 1.6 deg; withdrawn.",
+ "osm": {
+  "outline": [
+   [
+    -54.916,
+    -25.529
+   ],
+   [
+    -35.199,
+    -46.097
+   ],
+   [
+    -22.087,
+    -30.415
+   ],
+   [
+    -0.543,
+    -20.277
+   ],
+   [
+    3.061,
+    -15.925
+   ],
+   [
+    9.804,
+    -7.247
+   ],
+   [
+    13.13,
+    -3.75
+   ],
+   [
+    30.478,
+    6.537
+   ],
+   [
+    35.665,
+    10.818
+   ],
+   [
+    53.924,
+    29.648
+   ],
+   [
+    44.628,
+    41.332
+   ],
+   [
+    -2.941,
+    17.686
+   ],
+   [
+    -32.527,
+    -15.099
+   ]
+  ],
+  "area_m2": 2793.9,
+  "role": "reference and georeference",
+  "licence": "ODbL 1.0"
+ },
+ "microsoft": {
+  "outline": [
+   [
+    -5.282,
+    22.091
+   ],
+   [
+    40.708,
+    41.745
+   ],
+   [
+    49.858,
+    32.991
+   ],
+   [
+    45.067,
+    28.027
+   ],
+   [
+    45.258,
+    28.109
+   ],
+   [
+    24.857,
+    6.976
+   ],
+   [
+    18.65,
+    4.323
+   ],
+   [
+    16.65,
+    2.251
+   ],
+   [
+    8.788,
+    -1.109
+   ],
+   [
+    -4.013,
+    -14.369
+   ],
+   [
+    -4.84,
+    -14.723
+   ],
+   [
+    -8.041,
+    -18.038
+   ],
+   [
+    -19.813,
+    -23.069
+   ],
+   [
+    -25.183,
+    -28.632
+   ],
+   [
+    -31.713,
+    -31.423
+   ],
+   [
+    -30.529,
+    -34.17
+   ],
+   [
+    -39.411,
+    -43.372
+   ],
+   [
+    -41.795,
+    -44.391
+   ],
+   [
+    -54.659,
+    -32.085
+   ],
+   [
+    -58.813,
+    -22.451
+   ],
+   [
+    -40.884,
+    -14.789
+   ]
+  ],
+  "area_m2": 2816.9,
+  "role": "reference only",
+  "licence": "ODbL 1.0"
+ },
+ "v4_adopted": {
+  "outline": [
+   [
+    -54.916,
+    -25.529
+   ],
+   [
+    -35.199,
+    -46.097
+   ],
+   [
+    -19.7,
+    -29.8
+   ],
+   [
+    -0.543,
+    -20.277
+   ],
+   [
+    3.3,
+    -16.15
+   ],
+   [
+    9.804,
+    -7.247
+   ],
+   [
+    13.13,
+    -3.75
+   ],
+   [
+    30.478,
+    6.537
+   ],
+   [
+    35.665,
+    10.818
+   ],
+   [
+    53.924,
+    29.648
+   ],
+   [
+    44.628,
+    41.332
+   ],
+   [
+    -2.941,
+    17.686
+   ],
+   [
+    -32.527,
+    -15.099
+   ]
+  ],
+  "area_m2": 2816.8,
+  "perimeter_m": 283.9,
+  "vertices": [
+   {
+    "index": 0,
+    "xy": [
+     -54.916,
+     -25.529
+    ],
+    "osm_xy": [
+     -54.916,
+     -25.529
+    ],
+    "moved_m": 0.0,
+    "confidence": "IMAGE-DERIVED",
+    "sources": [
+     "OSM-EH",
+     "MS-EH"
+    ],
+    "aligned_ms_distance_m": 2.26,
+    "uncertainty_m": 2.3
+   },
+   {
+    "index": 1,
+    "xy": [
+     -35.199,
+     -46.097
+    ],
+    "osm_xy": [
+     -35.199,
+     -46.097
+    ],
+    "moved_m": 0.0,
+    "confidence": "IMAGE-DERIVED",
+    "sources": [
+     "OSM-EH",
+     "MS-EH"
+    ],
+    "aligned_ms_distance_m": 0.51,
+    "uncertainty_m": 1.0
+   },
+   {
+    "index": 2,
+    "xy": [
+     -19.7,
+     -29.8
+    ],
+    "osm_xy": [
+     -22.087,
+     -30.415
+    ],
+    "moved_m": 2.47,
+    "confidence": "INFERRED",
+    "sources": [
+     "OSM-EH",
+     "MS-EH",
+     "TOUR-PLAN",
+     "CIU-PHOTOS"
+    ],
+    "aligned_ms_distance_m": 0.8,
+    "uncertainty_m": 1.0,
+    "adopted_to_aligned_ms_m": 0.41,
+    "reason": "Three signs put this kink about 2.5 m NE of the OSM one. (a) The far wall of stair SE2 runs at 44 deg in the registered tour plan, like the SW facade segment (50 deg) and unlike the next one (25 deg), so the kink is at or beyond the wall's NE end, outer face (-19.98, -29.53). (b) The corridor kink plus the mean corridor-to-facade offset at the other three kinks gives (-19.2, -29.6), SD (0.9, 1.4) m. (c) The aligned Microsoft outline passes 0.4 m from the adopted point. The exterior photo solve is weaker (+/-2.5 m) and falls slightly further E."
+   },
+   {
+    "index": 3,
+    "xy": [
+     -0.543,
+     -20.277
+    ],
+    "osm_xy": [
+     -0.543,
+     -20.277
+    ],
+    "moved_m": 0.0,
+    "confidence": "IMAGE-DERIVED",
+    "sources": [
+     "OSM-EH",
+     "MS-EH"
+    ],
+    "aligned_ms_distance_m": 1.78,
+    "uncertainty_m": 1.8
+   },
+   {
+    "index": 4,
+    "xy": [
+     3.3,
+     -16.15
+    ],
+    "osm_xy": [
+     3.061,
+     -15.925
+    ],
+    "moved_m": 0.33,
+    "confidence": "INFERRED",
+    "sources": [
+     "OSM-EH",
+     "MS-EH",
+     "CIU-PHOTOS"
+    ],
+    "aligned_ms_distance_m": 1.0,
+    "uncertainty_m": 1.0,
+    "adopted_to_aligned_ms_m": 1.33,
+    "reason": "Photo 1 shows the wall between v3 and v4 running at 46.6-47.2 deg; the OSM vertices give 50.4 deg. Moving v4 by 0.33 m gives 47.0 deg. Only the direction is evidence; the split between v3 and v4 is a choice."
+   },
+   {
+    "index": 5,
+    "xy": [
+     9.804,
+     -7.247
+    ],
+    "osm_xy": [
+     9.804,
+     -7.247
+    ],
+    "moved_m": 0.0,
+    "confidence": "IMAGE-DERIVED",
+    "sources": [
+     "OSM-EH",
+     "MS-EH"
+    ],
+    "aligned_ms_distance_m": 0.17,
+    "uncertainty_m": 1.0
+   },
+   {
+    "index": 6,
+    "xy": [
+     13.13,
+     -3.75
+    ],
+    "osm_xy": [
+     13.13,
+     -3.75
+    ],
+    "moved_m": 0.0,
+    "confidence": "IMAGE-DERIVED",
+    "sources": [
+     "OSM-EH",
+     "MS-EH"
+    ],
+    "aligned_ms_distance_m": 0.21,
+    "uncertainty_m": 1.0
+   },
+   {
+    "index": 7,
+    "xy": [
+     30.478,
+     6.537
+    ],
+    "osm_xy": [
+     30.478,
+     6.537
+    ],
+    "moved_m": 0.0,
+    "confidence": "IMAGE-DERIVED",
+    "sources": [
+     "OSM-EH",
+     "MS-EH"
+    ],
+    "aligned_ms_distance_m": 0.82,
+    "uncertainty_m": 1.0
+   },
+   {
+    "index": 8,
+    "xy": [
+     35.665,
+     10.818
+    ],
+    "osm_xy": [
+     35.665,
+     10.818
+    ],
+    "moved_m": 0.0,
+    "confidence": "IMAGE-DERIVED",
+    "sources": [
+     "OSM-EH",
+     "MS-EH"
+    ],
+    "aligned_ms_distance_m": 0.06,
+    "uncertainty_m": 1.0
+   },
+   {
+    "index": 9,
+    "xy": [
+     53.924,
+     29.648
+    ],
+    "osm_xy": [
+     53.924,
+     29.648
+    ],
+    "moved_m": 0.0,
+    "confidence": "IMAGE-DERIVED",
+    "sources": [
+     "OSM-EH",
+     "MS-EH"
+    ],
+    "aligned_ms_distance_m": 0.08,
+    "uncertainty_m": 1.0
+   },
+   {
+    "index": 10,
+    "xy": [
+     44.628,
+     41.332
+    ],
+    "osm_xy": [
+     44.628,
+     41.332
+    ],
+    "moved_m": 0.0,
+    "confidence": "IMAGE-DERIVED",
+    "sources": [
+     "OSM-EH",
+     "MS-EH"
+    ],
+    "aligned_ms_distance_m": 1.73,
+    "uncertainty_m": 1.7
+   },
+   {
+    "index": 11,
+    "xy": [
+     -2.941,
+     17.686
+    ],
+    "osm_xy": [
+     -2.941,
+     17.686
+    ],
+    "moved_m": 0.0,
+    "confidence": "IMAGE-DERIVED",
+    "sources": [
+     "OSM-EH",
+     "MS-EH"
+    ],
+    "aligned_ms_distance_m": 0.42,
+    "uncertainty_m": 1.0
+   },
+   {
+    "index": 12,
+    "xy": [
+     -32.527,
+     -15.099
+    ],
+    "osm_xy": [
+     -32.527,
+     -15.099
+    ],
+    "moved_m": 0.0,
+    "confidence": "IMAGE-DERIVED",
+    "sources": [
+     "OSM-EH",
+     "MS-EH"
+    ],
+    "aligned_ms_distance_m": 1.06,
+    "uncertainty_m": 1.1
+   }
+  ]
+ },
+ "osm_vs_microsoft": {
+  "raw_iou": 0.641,
+  "raw_hausdorff_m": 6.85,
+  "best_shift_ms_to_osm_m": [
+   5.7,
+   -1.54
+  ],
+  "iou_after_shift": 0.937,
+  "hausdorff_after_shift_m": 2.4
+ },
+ "position": {
+  "decision": "Frame stays on OSM. Nothing is moved. Absolute position uncertainty 6 m (E and N), independent of the per-vertex shape uncertainty.",
+  "campus_ms_to_osm": {
+   "columns": [
+    "osm_way",
+    "dx",
+    "dy",
+    "iou_after"
+   ],
+   "rows": [
+    [
+     435606487,
+     3.91,
+     -0.47,
+     0.9
+    ],
+    [
+     486566625,
+     7.28,
+     2.18,
+     0.921
+    ],
+    [
+     486566627,
+     9.98,
+     3.82,
+     0.814
+    ],
+    [
+     486566628,
+     4.38,
+     1.25,
+     0.908
+    ],
+    [
+     486566631,
+     5.53,
+     -0.86,
+     0.925
+    ],
+    [
+     690005567,
+     3.21,
+     -2.45,
+     0.935
+    ],
+    [
+     690488208,
+     2.57,
+     1.84,
+     0.808
+    ],
+    [
+     690488226,
+     5.7,
+     -1.54,
+     0.937
+    ],
+    [
+     690825822,
+     7.11,
+     4.42,
+     0.827
+    ],
+    [
+     692647652,
+     6.99,
+     2.04,
+     0.883
+    ],
+    [
+     692647653,
+     5.33,
+     0.31,
+     0.852
+    ],
+    [
+     692647654,
+     3.94,
+     0.59,
+     0.886
+    ],
+    [
+     692647655,
+     4.44,
+     2.24,
+     0.832
+    ],
+    [
+     692647662,
+     4.76,
+     2.79,
+     0.841
+    ]
+   ],
+   "mean": [
+    5.37,
+    1.15
+   ],
+   "sd": [
+    1.95,
+    2.0
+   ]
+  },
+  "sentinel2_shift_needed_m": {
+   "osm": [
+    -0.0,
+    -4.1
+   ],
+   "microsoft": [
+    5.5,
+    -5.5
+   ]
+  },
+  "tour_gps_to_osm_m": [
+   2.67,
+   -3.75
+  ],
+  "datum_shift_if_mislabelled_m": {
+   "ED50": [
+    -26.3,
+    -119.2
+   ],
+   "CGRS93": [
+    -3.8,
+    -0.1
+   ],
+   "WGS72": [
+    14.0,
+    3.9
+   ]
+  },
+  "tour_refit_without_kink": {
+   "predicted": [
+    -19.27,
+    -30.03
+   ],
+   "distance_to_adopted_m": 0.49,
+   "rms_m": 0.95
+  },
+  "first_se_kink": {
+   "stair_wall_deg": 43.9,
+   "osm_segment_deg": [
+    50.1,
+    25.2
+   ],
+   "stair_wall_outer_ne_end": [
+    -19.97,
+    -29.53
+   ],
+   "from_corridor_offset": [
+    -19.16,
+    -29.64
+   ],
+   "offset_sd": [
+    0.94,
+    1.38
+   ],
+   "sw_wall_length_tour_m": 27.8,
+   "sw_wall_length_osm_m": 28.49
+  },
+  "hypotheses": [
+   {
+    "h": "Different building or building part",
+    "predicts": "shapes disagree after any shift",
+    "verdict": "REJECTED: IoU 0.64 -> 0.94 after a pure translation"
+   },
+   {
+    "h": "Datum or projection error (ED50, WGS72, grid convergence)",
+    "predicts": "one constant, known shift for all buildings",
+    "verdict": "REJECTED for ED50 (117 m), WGS72 (14 m) and convergence (0.25 m at 60 m). CGRS93 mislabelling (3.8 m E-W) has the right size and sign but not the building-to-building scatter; not excluded as a part of the offset"
+   },
+   {
+    "h": "Imagery georeferencing offset between the two sources, plus roof lean",
+    "predicts": "same direction on all buildings, metres of scatter",
+    "verdict": "SUPPORTED: Microsoft lies west of OSM on every matched building"
+   },
+   {
+    "h": "Digitising error",
+    "predicts": "local residuals after the shift",
+    "verdict": "SUPPORTED locally: up to 2.4 m Hausdorff after the shift, and the first SE kink"
+   }
+  ],
+  "unresolved": [
+   "Which source has the right absolute position. Sentinel-2 (10 m pixels, saturated roof) sits closer to OSM; the tour's GPS-level georeference sits on the other side, towards Microsoft, and is itself metres off elsewhere on campus. One GNSS corner fix settles it.",
+   "DLS cannot help: orthophoto is empty at the site, EH is absent from the buildings layer, parcels are legacy plans.",
+   "Panorama and Yandex points do not separate the two: they fall on the same side of both outlines.",
+   "NE end width: OSM 14.9 m, Microsoft 12.7 m. V3 photo heights used the OSM value; V4 levels no longer depend on it.",
+   "SW end length: OSM 28.49 m and tour plan 27.8 m agree; the photo camera solve asks for 24.8 m."
+  ]
+ }
+}

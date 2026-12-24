@@ -1,0 +1,723 @@
+{
+ "meta": {
+  "sources": {
+   "A": "scan_A_115440",
+   "B": "scan_B_114526"
+  },
+  "units": "m",
+  "value": "median over frames; sd_m = spread between frames; u_total_m adds the systematic part",
+  "intrinsics": {
+   "model": "pinhole, 640x480 depth",
+   "fx=fy": 440.0,
+   "cx": 321.0,
+   "cy": 241.0,
+   "sd_px": 3,
+   "method": "301 wall/floor and wall/ceiling plane pairs forced to 90 deg (439.3 +- 1.5); scan A alone 443, scan B alone 436"
+  },
+  "room_numbers": "unidentified in both scans",
+  "storey": {
+   "B": "ground storey: the walk starts inside the glazed entrance doors and reaches the classroom with no stair or level change seen in the frames",
+   "A": "INFERRED ground storey: tree and road bases outside lie only 1.5-4.5 deg below the camera horizon; see report"
+  },
+  "not_measured": [
+   "stair riser and tread (stair only seen beyond the 5 m depth limit)",
+   "corridor and hall width (no frame shows both side walls)",
+   "glazed entrance doors",
+   "window opening of the hall"
+  ],
+  "floor_to_floor": "not measured directly; no frame shows two floors. See void_rise_B and the bounds in the report",
+  "corner_angle_deg": {
+   "A1": {
+    "median": 80.2,
+    "sd": 1.2,
+    "n": 4,
+    "frames": 4
+   },
+   "A2": {
+    "median": 79.5,
+    "sd": 2.4,
+    "n": 4,
+    "frames": 3
+   },
+   "A3": {
+    "median": 79.8,
+    "sd": 1.3,
+    "n": 11,
+    "frames": 7
+   },
+   "A4": {
+    "median": 79.1,
+    "sd": 1.3,
+    "n": 5,
+    "frames": 5
+   },
+   "B1": {
+    "median": 80.0,
+    "sd": 0.4,
+    "n": 4,
+    "frames": 4
+   },
+   "B3": {
+    "median": 87.8,
+    "sd": 0.1,
+    "n": 5,
+    "frames": 5
+   },
+   "B4": {
+    "median": 81.3,
+    "sd": 0.3,
+    "n": 3,
+    "frames": 3
+   },
+   "B5": {
+    "median": 79.9,
+    "sd": 2.9,
+    "n": 15,
+    "frames": 11
+   },
+   "B6": {
+    "median": 73.5,
+    "sd": 1.3,
+    "n": 2,
+    "frames": 2
+   }
+  },
+  "area_m2": {
+   "A": 37.5,
+   "B": 36.8
+  }
+ },
+ "measurements": [
+  {
+   "id": "ceil_room_A",
+   "quantity": "classroom clear height floor to ceiling",
+   "value_m": 3.48,
+   "sd_m": 0.031,
+   "n": 3,
+   "u_total_m": 0.052,
+   "method": "single frames showing floor and ceiling, parallel-plane fit",
+   "class": "VERIFIED",
+   "scan": "A",
+   "frames": [
+    89,
+    90,
+    128
+   ],
+   "note": ""
+  },
+  {
+   "id": "ceil_room_B",
+   "quantity": "classroom clear height floor to ceiling",
+   "value_m": 3.441,
+   "sd_m": 0.026,
+   "n": 7,
+   "u_total_m": 0.049,
+   "method": "single frames showing floor and ceiling, parallel-plane fit",
+   "class": "VERIFIED",
+   "scan": "B",
+   "frames": [
+    104,
+    105,
+    106,
+    107,
+    153,
+    155,
+    184
+   ],
+   "note": ""
+  },
+  {
+   "id": "ceil_hall_B",
+   "quantity": "entrance hall clear height under the lower ceiling",
+   "value_m": 2.731,
+   "sd_m": 0.008,
+   "n": 8,
+   "u_total_m": 0.034,
+   "method": "single frames showing floor and ceiling, parallel-plane fit",
+   "class": "VERIFIED",
+   "scan": "B",
+   "frames": [
+    6,
+    7,
+    8,
+    9,
+    18,
+    19,
+    20,
+    31
+   ],
+   "note": ""
+  },
+  {
+   "id": "ceil_corridor_B",
+   "quantity": "corridor clear height",
+   "value_m": 2.716,
+   "sd_m": 0.01,
+   "n": 25,
+   "u_total_m": 0.034,
+   "method": "single frames showing floor and ceiling, parallel-plane fit",
+   "class": "VERIFIED",
+   "scan": "B",
+   "frames": [
+    32,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    69,
+    70,
+    74,
+    75,
+    76,
+    77,
+    95,
+    96
+   ],
+   "note": ""
+  },
+  {
+   "id": "void_rise_B",
+   "quantity": "void ceiling above the lower hall ceiling",
+   "value_m": 3.855,
+   "sd_m": 0.014,
+   "n": 4,
+   "u_total_m": 0.048,
+   "method": "single frames showing both ceilings, parallel-plane fit",
+   "class": "VERIFIED",
+   "scan": "B",
+   "frames": [
+    23,
+    24,
+    25,
+    26
+   ],
+   "note": "equals the storey height ONLY IF both ceilings hang at the same height above their floors; upper ceiling at 4.3-4.6 m range, near the 5 m sensor limit"
+  },
+  {
+   "id": "void_top_B",
+   "quantity": "void ceiling above the hall floor",
+   "value_m": 6.586,
+   "sd_m": 0.014,
+   "n": 4,
+   "u_total_m": 0.08,
+   "method": "ceil_hall_B + void_rise_B",
+   "class": "INFERRED",
+   "scan": "B",
+   "frames": [
+    23,
+    24,
+    25,
+    26
+   ],
+   "note": ""
+  },
+  {
+   "id": "win_sill_A",
+   "quantity": "window sill: top of parapet / underside of sill slab edge above floor",
+   "value_m": 1.039,
+   "sd_m": 0.022,
+   "n": 16,
+   "u_total_m": 0.026,
+   "method": "edge on frames rectified to the window plane, height from the floor (or ceiling) plane of the same frame",
+   "class": "VERIFIED",
+   "scan": "A",
+   "frames": [
+    2,
+    3,
+    13,
+    15,
+    88,
+    89,
+    93,
+    103,
+    104,
+    105,
+    106,
+    115,
+    116,
+    117,
+    118,
+    119
+   ],
+   "note": ""
+  },
+  {
+   "id": "win_transom_bottom_A",
+   "quantity": "thick transom, bottom above floor",
+   "value_m": 1.981,
+   "sd_m": 0.033,
+   "n": 10,
+   "u_total_m": 0.04,
+   "method": "edge on frames rectified to the window plane, height from the floor (or ceiling) plane of the same frame",
+   "class": "VERIFIED",
+   "scan": "A",
+   "frames": [
+    3,
+    13,
+    15,
+    21,
+    88,
+    89,
+    103,
+    104,
+    105,
+    106
+   ],
+   "note": ""
+  },
+  {
+   "id": "win_transom_top_A",
+   "quantity": "thick transom, top above floor",
+   "value_m": 2.237,
+   "sd_m": 0.029,
+   "n": 8,
+   "u_total_m": 0.04,
+   "method": "edge on frames rectified to the window plane, height from the floor (or ceiling) plane of the same frame",
+   "class": "VERIFIED",
+   "scan": "A",
+   "frames": [
+    13,
+    15,
+    21,
+    88,
+    89,
+    103,
+    104,
+    105
+   ],
+   "note": ""
+  },
+  {
+   "id": "win_head_A",
+   "quantity": "top of upper glazing above floor",
+   "value_m": 3.421,
+   "sd_m": 0.014,
+   "n": 3,
+   "u_total_m": 0.044,
+   "method": "edge on frames rectified to the window plane, height from the floor (or ceiling) plane of the same frame",
+   "class": "VERIFIED",
+   "scan": "A",
+   "frames": [
+    13,
+    88,
+    89
+   ],
+   "note": ""
+  },
+  {
+   "id": "win_depth_A",
+   "quantity": "sill depth, parapet face to window frame face",
+   "value_m": 0.323,
+   "sd_m": 0.024,
+   "n": 7,
+   "u_total_m": 0.025,
+   "method": "two parallel planes in one frame",
+   "class": "VERIFIED",
+   "scan": "A",
+   "frames": [
+    4,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+   ],
+   "note": ""
+  },
+  {
+   "id": "win_sill_B",
+   "quantity": "window sill: top of parapet / underside of sill slab edge above floor",
+   "value_m": 0.974,
+   "sd_m": 0.03,
+   "n": 12,
+   "u_total_m": 0.032,
+   "method": "edge on frames rectified to the window plane, height from the floor (or ceiling) plane of the same frame",
+   "class": "VERIFIED",
+   "scan": "B",
+   "frames": [
+    179,
+    181,
+    182,
+    183,
+    184,
+    192,
+    193,
+    194,
+    196,
+    197,
+    198,
+    199
+   ],
+   "note": ""
+  },
+  {
+   "id": "win_transom_bottom_B",
+   "quantity": "thick transom, bottom above floor",
+   "value_m": 2.015,
+   "sd_m": 0.027,
+   "n": 11,
+   "u_total_m": 0.036,
+   "method": "edge on frames rectified to the window plane, height from the floor (or ceiling) plane of the same frame",
+   "class": "VERIFIED",
+   "scan": "B",
+   "frames": [
+    179,
+    181,
+    182,
+    183,
+    184,
+    192,
+    193,
+    194,
+    196,
+    197,
+    198
+   ],
+   "note": ""
+  },
+  {
+   "id": "win_transom_top_B",
+   "quantity": "thick transom, top above floor",
+   "value_m": 2.149,
+   "sd_m": 0.032,
+   "n": 11,
+   "u_total_m": 0.041,
+   "method": "edge on frames rectified to the window plane, height from the floor (or ceiling) plane of the same frame",
+   "class": "VERIFIED",
+   "scan": "B",
+   "frames": [
+    179,
+    181,
+    182,
+    183,
+    184,
+    192,
+    193,
+    194,
+    196,
+    197,
+    198
+   ],
+   "note": ""
+  },
+  {
+   "id": "win_head_B",
+   "quantity": "top of upper glazing above floor",
+   "value_m": 3.283,
+   "sd_m": 0.045,
+   "n": 8,
+   "u_total_m": 0.06,
+   "method": "edge on frames rectified to the window plane, height from the floor (or ceiling) plane of the same frame",
+   "class": "VERIFIED",
+   "scan": "B",
+   "frames": [
+    179,
+    181,
+    182,
+    183,
+    184,
+    194,
+    196,
+    197
+   ],
+   "note": ""
+  },
+  {
+   "id": "win_depth_B",
+   "quantity": "sill depth, parapet face to window frame face",
+   "value_m": 0.38,
+   "sd_m": 0.056,
+   "n": 11,
+   "u_total_m": 0.056,
+   "method": "two parallel planes in one frame",
+   "class": "ESTIMATED",
+   "scan": "B",
+   "frames": [
+    181,
+    182,
+    183,
+    184,
+    192,
+    193,
+    194,
+    195,
+    196,
+    197,
+    198
+   ],
+   "note": ""
+  },
+  {
+   "id": "pane_lower_side_B",
+   "quantity": "lower tier, side pane, room wall to mullion centre",
+   "value_m": 1.505,
+   "sd_m": 0.077,
+   "n": 3,
+   "u_total_m": 0.079,
+   "method": "read on frames rectified to the wall or window plane",
+   "class": "ESTIMATED",
+   "scan": "B",
+   "frames": [
+    183,
+    194,
+    182
+   ],
+   "note": ""
+  },
+  {
+   "id": "pane_lower_middle_B",
+   "quantity": "lower tier, middle pane, mullion centre to centre",
+   "value_m": 1.98,
+   "sd_m": 0.021,
+   "n": 3,
+   "u_total_m": 0.032,
+   "method": "read on frames rectified to the wall or window plane",
+   "class": "VERIFIED",
+   "scan": "B",
+   "frames": [
+    183,
+    182,
+    196
+   ],
+   "note": ""
+  },
+  {
+   "id": "door_height_B",
+   "quantity": "corridor/classroom door, top of frame above floor",
+   "value_m": 2.15,
+   "sd_m": 0.014,
+   "n": 7,
+   "u_total_m": 0.029,
+   "method": "read on frames rectified to the wall or window plane",
+   "class": "VERIFIED",
+   "scan": "B",
+   "frames": [
+    43,
+    45,
+    52,
+    58,
+    59,
+    171,
+    172
+   ],
+   "note": ""
+  },
+  {
+   "id": "door_frame_width_B",
+   "quantity": "corridor door, over the frame",
+   "value_m": 0.975,
+   "sd_m": 0.022,
+   "n": 4,
+   "u_total_m": 0.025,
+   "method": "read on frames rectified to the wall or window plane",
+   "class": "VERIFIED",
+   "scan": "B",
+   "frames": [
+    43,
+    45,
+    58,
+    59
+   ],
+   "note": ""
+  },
+  {
+   "id": "door_leaf_width_B",
+   "quantity": "corridor door, between frame faces",
+   "value_m": 0.836,
+   "sd_m": 0.027,
+   "n": 4,
+   "u_total_m": 0.028,
+   "method": "read on frames rectified to the wall or window plane",
+   "class": "ESTIMATED",
+   "scan": "B",
+   "frames": [
+    43,
+    45,
+    58,
+    59
+   ],
+   "note": ""
+  },
+  {
+   "id": "dado_height_B",
+   "quantity": "corridor painted dado, top above floor",
+   "value_m": 1.0,
+   "sd_m": 0.0,
+   "n": 3,
+   "u_total_m": 0.012,
+   "method": "read on frames rectified to the wall or window plane",
+   "class": "VERIFIED",
+   "scan": "B",
+   "frames": [
+    58,
+    59,
+    72
+   ],
+   "note": ""
+  },
+  {
+   "id": "pane_lower_side_A",
+   "quantity": "lower tier, side pane, room wall to mullion centre (two of these)",
+   "value_m": 1.633,
+   "sd_m": 0.063,
+   "n": 8,
+   "u_total_m": 0.066,
+   "method": "read on frames rectified to the window plane",
+   "class": "ESTIMATED",
+   "scan": "A",
+   "frames": [
+    103,
+    104,
+    105,
+    106,
+    88,
+    89,
+    13,
+    15
+   ],
+   "note": ""
+  },
+  {
+   "id": "pane_lower_middle_A",
+   "quantity": "lower tier, middle pane, mullion centre to centre",
+   "value_m": 1.92,
+   "sd_m": 0.039,
+   "n": 3,
+   "u_total_m": 0.045,
+   "method": "read on frames rectified to the window plane",
+   "class": "ESTIMATED",
+   "scan": "A",
+   "frames": [
+    104,
+    105,
+    16
+   ],
+   "note": ""
+  },
+  {
+   "id": "pane_upper_A",
+   "quantity": "upper tier, pane, room wall to mullion centre (two equal panes, mullion centred)",
+   "value_m": 2.595,
+   "sd_m": 0.118,
+   "n": 4,
+   "u_total_m": 0.122,
+   "method": "read on frames rectified to the window plane",
+   "class": "ESTIMATED",
+   "scan": "A",
+   "frames": [
+    104,
+    22,
+    88,
+    15
+   ],
+   "note": ""
+  },
+  {
+   "id": "mullion_width_A",
+   "quantity": "mullion face width",
+   "value_m": 0.092,
+   "sd_m": 0.003,
+   "n": 4,
+   "u_total_m": 0.003,
+   "method": "read on frames rectified to the window plane",
+   "class": "ESTIMATED",
+   "scan": "A",
+   "frames": [
+    17,
+    16,
+    105,
+    104
+   ],
+   "note": ""
+  },
+  {
+   "id": "room_depth_A_chain",
+   "quantity": "classroom depth, parapet face to door wall, perpendicular",
+   "value_m": 7.358,
+   "sd_m": null,
+   "n": 1,
+   "u_total_m": 0.15,
+   "method": "odometry along frames 37-67, no loop closure",
+   "class": "ESTIMATED",
+   "scan": "A",
+   "frames": [
+    37,
+    67
+   ],
+   "note": ""
+  },
+  {
+   "id": "room_depth_A_optical",
+   "quantity": "classroom depth, same",
+   "value_m": 7.236,
+   "sd_m": 0.123,
+   "n": 4,
+   "u_total_m": 0.151,
+   "method": "range of the far wall from its apparent height in single frames, plus camera to window wall",
+   "class": "ESTIMATED",
+   "scan": "A",
+   "frames": [
+    126,
+    128,
+    129,
+    131
+   ],
+   "note": ""
+  },
+  {
+   "id": "room_depth_B_chain",
+   "quantity": "classroom depth, parapet face to door wall, perpendicular",
+   "value_m": 7.401,
+   "sd_m": null,
+   "n": 1,
+   "u_total_m": 0.3,
+   "method": "odometry along frames 164-201; optical check of frames 154/155 gives 7.0-7.6",
+   "class": "ESTIMATED",
+   "scan": "B",
+   "frames": [
+    164,
+    201
+   ],
+   "note": ""
+  },
+  {
+   "id": "room_width_A",
+   "quantity": "classroom width between side walls, perpendicular",
+   "value_m": 5.022,
+   "sd_m": 0.153,
+   "n": 3,
+   "u_total_m": 0.165,
+   "method": "two odometry chains and the sum of the window panes",
+   "class": "ESTIMATED",
+   "scan": "A",
+   "frames": [],
+   "note": ""
+  },
+  {
+   "id": "room_width_B",
+   "quantity": "classroom width between side walls, perpendicular",
+   "value_m": 4.893,
+   "sd_m": 0.03,
+   "n": 2,
+   "u_total_m": 0.066,
+   "method": "one odometry chain and the sum of the window panes",
+   "class": "ESTIMATED",
+   "scan": "B",
+   "frames": [],
+   "note": ""
+  }
+ ]
+}

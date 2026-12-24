@@ -1,0 +1,15 @@
+{
+ "version": 2,
+ "status": "ADOPTED",
+ "ffl": {"L0": 0.50, "L1": 4.36, "L2": 8.22}, "roof_slab_top": 12.08, "parapet_top": 13.00,
+ "storey_height": 3.86, "datum": "0.00 = grade at the SW corner; the ground rises about 0.5 m along the SE facade",
+ "confidence": "INFERRED", "uncertainty_m": {"storey": 0.15, "roof": 0.3, "parapet": 0.4, "ffl_L0": 0.1},
+ "evidence": [
+  "SCAN-B: ground hall ceiling to the ceiling above it 3.855 +-0.014 m (measured); equals the storey height only if both ceilings hang equally below their slabs",
+  "SCAN-A/B: classroom clear height 3.48 / 3.44 m (measured); excludes a 3.45 m storey",
+  "CIU photo 1 camera match: L0/upper storey ratio 1.02 +-0.05 (scale-free); 3.90-3.97 m when scaled on the SE facade, 4.13-4.23 m when scaled on the SW end",
+  "TOUR: 10-11 risers per lower flight at about 0.16-0.175 m; 22 x 0.175 = 3.86 m (upper flights not seen)"
+ ],
+ "supersedes": "V3 levels 0.45 / 3.90 / 8.10 / 12.30 / 13.20",
+ "owner": "lead"
+}

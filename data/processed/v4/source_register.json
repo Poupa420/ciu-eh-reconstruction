@@ -1,0 +1,359 @@
+{
+ "meta": {
+  "generated_by": "scripts/v4/evidence.py"
+ },
+ "sources": [
+  {
+   "id": "OSM-EH",
+   "name": "OpenStreetMap way 690488226",
+   "type": "vector outline",
+   "date": "version 2, 2019-05-22",
+   "licence": "ODbL 1.0",
+   "proves": "Plan shape and georeference of the frame",
+   "does_not_prove": "Not a survey; no height, storeys or roof; trace imagery unknown",
+   "access": "public",
+   "status": "USED"
+  },
+  {
+   "id": "OSM-CTX",
+   "name": "OpenStreetMap extract, 400 m",
+   "type": "vector outlines",
+   "date": "2026-12-21",
+   "licence": "ODbL 1.0",
+   "proves": "Neighbour outlines; campus-wide offset test",
+   "does_not_prove": "Neighbour heights",
+   "access": "public",
+   "status": "USED"
+  },
+  {
+   "id": "MS-EH",
+   "name": "Microsoft Global ML Building Footprints",
+   "type": "vector outline from imagery",
+   "date": "release 2026-02-03",
+   "licence": "ODbL 1.0",
+   "proves": "Independent check of plan shape",
+   "does_not_prove": "Absolute position (about 5 m west of OSM campus-wide); no height",
+   "access": "public",
+   "status": "USED"
+  },
+  {
+   "id": "OVERTURE",
+   "name": "Overture Maps buildings",
+   "type": "vector outline",
+   "date": "release 2026-12-16",
+   "licence": "ODbL 1.0",
+   "proves": "Nothing new: it is a copy of the OSM way",
+   "does_not_prove": "Must not be counted as a second confirmation",
+   "access": "public",
+   "status": "DUPLICATE"
+  },
+  {
+   "id": "CIU-MAP",
+   "name": "CIU campus map polygon build-20",
+   "type": "schematic polygon",
+   "date": "accessed 2026-12-21",
+   "licence": "(c) CIU, not redistributed",
+   "proves": "Building name",
+   "does_not_prove": "Position (76 m off) and size",
+   "access": "public web page",
+   "status": "IDENTITY ONLY"
+  },
+  {
+   "id": "YANDEX",
+   "name": "Yandex organisation point",
+   "type": "point",
+   "date": "accessed 2026-12-21",
+   "licence": "Yandex terms",
+   "proves": "Building name at this location",
+   "does_not_prove": "Position to better than the building width",
+   "access": "public web page",
+   "status": "IDENTITY ONLY"
+  },
+  {
+   "id": "GOOGLE-PANO",
+   "name": "Google panoramas (2)",
+   "type": "point metadata",
+   "date": "2025",
+   "licence": "Google terms",
+   "proves": "Identity check only",
+   "does_not_prove": "Never a modelling source; imagery not downloaded",
+   "access": "public web page",
+   "status": "IDENTITY ONLY"
+  },
+  {
+   "id": "S2",
+   "name": "Sentinel-2 L2A, tile 36SWD",
+   "type": "10 m raster",
+   "date": "2026-08-20",
+   "licence": "Copernicus open licence",
+   "proves": "Coarse roof position",
+   "does_not_prove": "Shape, or position better than a few metres",
+   "access": "public",
+   "status": "USED"
+  },
+  {
+   "id": "COP-DEM",
+   "name": "Copernicus DEM GLO-30",
+   "type": "30 m raster",
+   "date": "2021 release",
+   "licence": "Copernicus DEM licence",
+   "proves": "Site elevation about 129 m",
+   "does_not_prove": "Building height",
+   "access": "public",
+   "status": "USED"
+  },
+  {
+   "id": "DLS",
+   "name": "Cyprus DLS INSPIRE services",
+   "type": "orthophoto, parcels, buildings",
+   "date": "queried 2026-12-21",
+   "licence": "DLS INSPIRE terms",
+   "proves": "That no usable DLS data exists for EH",
+   "does_not_prove": "EH outline or position: orthophoto empty at the site, EH absent, parcels are legacy plans",
+   "access": "public",
+   "status": "NOT USABLE"
+  },
+  {
+   "id": "OAM",
+   "name": "OpenAerialMap",
+   "type": "catalogue query",
+   "date": "2026-12-21",
+   "licence": "CC BY 4.0",
+   "proves": "That it holds 0 scenes here",
+   "does_not_prove": "Anything about EH",
+   "access": "public",
+   "status": "EMPTY"
+  },
+  {
+   "id": "STREET",
+   "name": "Mapillary and KartaView",
+   "type": "catalogue query",
+   "date": "2026-12-21",
+   "licence": "CC BY-SA 4.0",
+   "proves": "KartaView holds 0 photos within 200 m; Mapillary not queried (needs a token)",
+   "does_not_prove": "Anything about EH",
+   "access": "public",
+   "status": "EMPTY"
+  },
+  {
+   "id": "CIU-PHOTOS",
+   "name": "CIU web photos of EH (3)",
+   "type": "photographs",
+   "date": "undated",
+   "licence": "(c) CIU, not redistributed",
+   "proves": "Storeys, finishes, corridor hall, SW end and SE facade",
+   "does_not_prove": "Dimensions, except by single-view metrology",
+   "access": "public web page",
+   "status": "USED"
+  },
+  {
+   "id": "CIU-TOUR360",
+   "name": "CIU 360 tour, drone panoramas",
+   "type": "panoramas",
+   "date": "accessed 2026-12-21",
+   "licence": "(c) CIU, not redistributed",
+   "proves": "Roof volumes, SE facade as a smooth zigzag",
+   "does_not_prove": "Dimensions; ground-level detail",
+   "access": "public web page",
+   "status": "USED"
+  },
+  {
+   "id": "CIU-SDG7",
+   "name": "CIU SDG 7 report with audit images",
+   "type": "RGB and thermal images",
+   "date": "2021 audit",
+   "licence": "(c) CIU, not redistributed",
+   "proves": "NW facade glazing; envelope defects",
+   "does_not_prove": "Geometry; thermal images are never used for it",
+   "access": "public web page",
+   "status": "USED"
+  },
+  {
+   "id": "COMMONS",
+   "name": "Wikimedia Commons and Panoramio",
+   "type": "photographs",
+   "date": "2006-2019",
+   "licence": "per file",
+   "proves": "Campus context; SE facade when new",
+   "does_not_prove": "Dimensions; the 2006 photos predate EH",
+   "access": "public",
+   "status": "CONTEXT"
+  },
+  {
+   "id": "FIBAA",
+   "name": "FIBAA accreditation report, room table",
+   "type": "table",
+   "date": "decision 2024-06-14",
+   "licence": "(c) FIBAA, facts cited",
+   "proves": "46 rooms with net area and seats",
+   "does_not_prove": "Room positions; offices, WC and stairs are not listed",
+   "access": "public",
+   "status": "USED"
+  },
+  {
+   "id": "JSP2023",
+   "name": "Akhgar et al. 2023, doi:10.14710/jsp.2023.20714",
+   "type": "journal paper",
+   "date": "2023",
+   "licence": "CC BY-SA 4.0 per PDF",
+   "proves": "Year 2008, 8,286 m2, roof U, lamp count, HVAC",
+   "does_not_prove": "How the area was measured; its storey count (2) conflicts with photos (3)",
+   "access": "public",
+   "status": "USED"
+  },
+  {
+   "id": "CIU-ENERGY",
+   "name": "CIU sustainability documents",
+   "type": "reports",
+   "date": "various",
+   "licence": "(c) CIU, not redistributed",
+   "proves": "Campus energy figures",
+   "does_not_prove": "EH sub-metered consumption",
+   "access": "public web page",
+   "status": "USED"
+  },
+  {
+   "id": "WEATHER",
+   "name": "OneBuilding TMYx Lefkosa and Ercan",
+   "type": "hourly weather",
+   "date": "2011-2025",
+   "licence": "CC BY 4.0",
+   "proves": "Typical climate near the site",
+   "does_not_prove": "On-site weather",
+   "access": "public",
+   "status": "USED"
+  },
+  {
+   "id": "TOUR-PLAN",
+   "name": "Campus 3D tour, floor-plan view and label coordinates",
+   "type": "scan-derived plan",
+   "date": "2025-07 to 2025-08",
+   "licence": "third party, no open licence",
+   "proves": "Ground-floor corridor, six stairs, SW end wall, EH111 and EH114 in metres",
+   "does_not_prove": "Upper floors, facades, rooms not entered; survey-grade position",
+   "access": "private pixels, derived values public",
+   "status": "USED"
+  },
+  {
+   "id": "TOUR-WALK",
+   "name": "Campus 3D tour, eye-level views of the ground floor",
+   "type": "panorama views",
+   "date": "2025-07 to 2025-08",
+   "licence": "third party, no open licence",
+   "proves": "Finishes, doors, stairs, voids, glazed corridor ends, order of rooms",
+   "does_not_prove": "Dimensions; upper floors except what is seen through the voids",
+   "access": "private pixels, observations public",
+   "status": "USED"
+  },
+  {
+   "id": "TOUR-MEAS",
+   "name": "One width clicked in the tour measure tool",
+   "type": "measurement",
+   "date": "undated",
+   "licence": "as TOUR-PLAN",
+   "proves": "One corridor width, 9.19 m",
+   "does_not_prove": "Its exact end points",
+   "access": "private",
+   "status": "USED"
+  },
+  {
+   "id": "SCAN-A",
+   "name": "Phone LiDAR walk-through A",
+   "type": "depth and colour frames",
+   "date": "not recorded here",
+   "licence": "project team",
+   "proves": "Clear height, windows, size and wall angle of one classroom",
+   "does_not_prove": "Room number; whole-building geometry; storey height",
+   "access": "private",
+   "status": "USED"
+  },
+  {
+   "id": "SCAN-B",
+   "name": "Phone LiDAR walk-through B",
+   "type": "depth and colour frames",
+   "date": "not recorded here",
+   "licence": "project team",
+   "proves": "Hall, corridor and one classroom: clear heights, door, windows, wall angle",
+   "does_not_prove": "Room number; corridor width; stairs; a direct floor-to-floor height",
+   "access": "private",
+   "status": "USED"
+  },
+  {
+   "id": "TEAM-SURVEY",
+   "name": "Audit-team site measurements and room counts",
+   "type": "notes and tables",
+   "date": "undated",
+   "licence": "project team",
+   "proves": "Wall 0.32 m, corridor 110 +/- 2 m, wall sections 21/21/19 m, first-floor room states",
+   "does_not_prove": "Second floor (not surveyed); stair areas are rounded; stair count (4) conflicts with the tour (6)",
+   "access": "private",
+   "status": "USED"
+  },
+  {
+   "id": "TEAM-SKETCH",
+   "name": "Sketch and plan drawn from it",
+   "type": "sketch",
+   "date": "undated",
+   "licence": "project team",
+   "proves": "Order of spaces along the corridor",
+   "does_not_prove": "Scale; values marked ~ are estimates",
+   "access": "private",
+   "status": "CONTEXT"
+  },
+  {
+   "id": "TEAM-PHOTOS",
+   "name": "Corridor walk photos (11)",
+   "type": "photographs",
+   "date": "undated",
+   "licence": "project team, tour images",
+   "proves": "Finishes, skylight void, seating area",
+   "does_not_prove": "Dimensions",
+   "access": "private",
+   "status": "USED"
+  },
+  {
+   "id": "USER-PHOTOS",
+   "name": "Exterior corner photos used for V3",
+   "type": "photographs",
+   "date": "undated",
+   "licence": "owner, not stored in the repo",
+   "proves": "NE end, loggias, SE and NW facades, heights by metrology",
+   "does_not_prove": "Files are absent, so the V3 metrology cannot be re-run here",
+   "access": "private",
+   "status": "USED IN V3"
+  },
+  {
+   "id": "CHAT-EXPORT",
+   "name": "inputs/whatsapp",
+   "type": "chat archive",
+   "date": "-",
+   "licence": "-",
+   "proves": "Nothing: the folder is empty",
+   "does_not_prove": "Everything it was expected to hold",
+   "access": "private",
+   "status": "MISSING"
+  },
+  {
+   "id": "SITE-INPUTS",
+   "name": "inputs/exterior, inputs/interior, inputs/paper_notes",
+   "type": "photographs and notes",
+   "date": "-",
+   "licence": "-",
+   "proves": "Nothing: the folders are empty",
+   "does_not_prove": "Everything they were expected to hold",
+   "access": "private",
+   "status": "MISSING"
+  },
+  {
+   "id": "AUDIT-SHEET",
+   "name": "Online audit spreadsheet named in the team package",
+   "type": "spreadsheet",
+   "date": "-",
+   "licence": "project team",
+   "proves": "Nothing here: not opened in this work",
+   "does_not_prove": "Its contents",
+   "access": "private",
+   "status": "NOT PROCESSED"
+  }
+ ]
+}

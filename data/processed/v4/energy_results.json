@@ -1,0 +1,4527 @@
+{
+ "meta": {
+  "status": "NOT CALIBRATED: no metered consumption of EH is public",
+  "geometry": "V4: exterior.json, interior.json, levels.json",
+  "input_sha256": {
+   "exterior.json": "1940af2ff6282aff2e27321642f16eaa21bcebfbdb2efbf2b9751ca898bed74a",
+   "interior.json": "5fed46ce1ad30201895b8c2407c3ca6aa1278cbd59e7880fdf5a56499b75c8cd",
+   "levels.json": "10d0191c1ee23ea2f5284ac0f195eb5f3fa54da02efed7354cac50ef4e14a124",
+   "footprint.json": "f5ea80748b1ed4d81aca9caf6d7cde0fcac80a0d2bb26f8a177a01fbc803d975"
+  },
+  "levels": {
+   "version": 2,
+   "status": "ADOPTED",
+   "ffl": {
+    "L0": 0.5,
+    "L1": 4.36,
+    "L2": 8.22
+   },
+   "roof_slab_top": 12.08,
+   "parapet_top": 13.0,
+   "storey_height": 3.86,
+   "datum": "0.00 = grade at the SW corner; the ground rises about 0.5 m along the SE facade",
+   "confidence": "INFERRED",
+   "uncertainty_m": {
+    "storey": 0.15,
+    "roof": 0.3,
+    "parapet": 0.4,
+    "ffl_L0": 0.1
+   },
+   "evidence": [
+    "SCAN-B: ground hall ceiling to the ceiling above it 3.855 +-0.014 m (measured); equals the storey height only if both ceilings hang equally below their slabs",
+    "SCAN-A/B: classroom clear height 3.48 / 3.44 m (measured); excludes a 3.45 m storey",
+    "CIU photo 1 camera match: L0/upper storey ratio 1.02 +-0.05 (scale-free); 3.90-3.97 m when scaled on the SE facade, 4.13-4.23 m when scaled on the SW end",
+    "TOUR: 10-11 risers per lower flight at about 0.16-0.175 m; 22 x 0.175 = 3.86 m (upper flights not seen)"
+   ],
+   "supersedes": "V3 levels 0.45 / 3.90 / 8.10 / 12.30 / 13.20",
+   "owner": "lead"
+  },
+  "energyplus": "26.2.0",
+  "weather": "TMYx 2011-2025, Lefkosa 175150 (typical year); AMY 2023-2025 = Open-Meteo ERA5 actual years, sensitivity only",
+  "base_inputs": {
+   "roofU": 1.867,
+   "wallU": 1.41,
+   "winU": 3.34,
+   "shgc": 0.6,
+   "lampW": 18.0,
+   "ach": 0.5,
+   "cool": 24.0,
+   "heat": 22.0,
+   "cop": 2.0,
+   "stairs_cond": false,
+   "corr_cond": "none",
+   "louver_tau": 0.0,
+   "wx": "TMYx"
+  },
+  "base_state": "A: as audited (about 2020)"
+ },
+ "runs": {
+  "A_as_audited": {
+   "inputs": {
+    "roofU": 1.867,
+    "wallU": 1.41,
+    "winU": 3.34,
+    "shgc": 0.6,
+    "lampW": 18.0,
+    "ach": 0.5,
+    "cool": 24.0,
+    "heat": 22.0,
+    "cop": 2.0,
+    "stairs_cond": false,
+    "corr_cond": "none",
+    "louver_tau": 0.0,
+    "wx": "TMYx"
+   },
+   "area": {
+    "zones": {
+     "L0_U0": {
+      "conditioned": false,
+      "area_m2": 1104.3
+     },
+     "L0_C1": {
+      "conditioned": true,
+      "area_m2": 318.8
+     },
+     "L0_C2": {
+      "conditioned": true,
+      "area_m2": 403.5
+     },
+     "L0_C3": {
+      "conditioned": true,
+      "area_m2": 157.1
+     },
+     "L0_C4": {
+      "conditioned": true,
+      "area_m2": 334.1
+     },
+     "L0_C5": {
+      "conditioned": true,
+      "area_m2": 190.8
+     },
+     "L0_C6": {
+      "conditioned": true,
+      "area_m2": 121.7
+     },
+     "L1_U0": {
+      "conditioned": false,
+      "area_m2": 1082.6
+     },
+     "L1_U1": {
+      "conditioned": false,
+      "area_m2": 8.7
+     },
+     "L1_C2": {
+      "conditioned": true,
+      "area_m2": 334.1
+     },
+     "L1_C3": {
+      "conditioned": true,
+      "area_m2": 190.1
+     },
+     "L1_C4": {
+      "conditioned": true,
+      "area_m2": 163.6
+     },
+     "L1_C5": {
+      "conditioned": true,
+      "area_m2": 318.2
+     },
+     "L1_C6": {
+      "conditioned": true,
+      "area_m2": 444.7
+     },
+     "L1_C7": {
+      "conditioned": true,
+      "area_m2": 175.4
+     },
+     "L1_C8": {
+      "conditioned": true,
+      "area_m2": 83.8
+     },
+     "L2_U0": {
+      "conditioned": false,
+      "area_m2": 942.5
+     },
+     "L2_U1": {
+      "conditioned": false,
+      "area_m2": 8.6
+     },
+     "L2_C2": {
+      "conditioned": true,
+      "area_m2": 334.1
+     },
+     "L2_C3": {
+      "conditioned": true,
+      "area_m2": 330.2
+     },
+     "L2_C4": {
+      "conditioned": true,
+      "area_m2": 163.7
+     },
+     "L2_C5": {
+      "conditioned": true,
+      "area_m2": 318.2
+     },
+     "L2_C6": {
+      "conditioned": true,
+      "area_m2": 444.7
+     },
+     "L2_C7": {
+      "conditioned": true,
+      "area_m2": 175.6
+     },
+     "L2_C8": {
+      "conditioned": true,
+      "area_m2": 83.6
+     }
+    },
+    "outline_m2": {
+     "L0": 2630.4,
+     "L1": 2801.3,
+     "L2": 2801.2
+    },
+    "conditioned_m2": 5086.2,
+    "unconditioned_m2": 3146.7,
+    "by_level": {
+     "L0": {
+      "conditioned": 1526.0,
+      "unconditioned": 1104.3
+     },
+     "L1": {
+      "conditioned": 1710.0,
+      "unconditioned": 1091.2
+     },
+     "L2": {
+      "conditioned": 1850.1,
+      "unconditioned": 951.1
+     }
+    },
+    "stairs_m2": 574.2,
+    "voids_m2": {
+     "L0": 0.0,
+     "L1": 231.5,
+     "L2": 67.1
+    },
+    "glazed_m2": 1639.9,
+    "skylight_m2": 73.8,
+    "spaces_outside_envelope_m2": {
+     "L0": 0.0,
+     "L1": 0.0,
+     "L2": 0.0
+    },
+    "glazed_input_m2": 1643.8,
+    "n_shading": 86,
+    "levels_version": 2
+   },
+   "returncode": 0,
+   "severe": 0,
+   "fatal": 0,
+   "warnings": 3,
+   "warning_types": {
+    "Site:GroundTemperature:BuildingSurface: Some values fall outside the range of #C#": 1,
+    "Entered Zone Volumes differ from calculated zone volume(s)#": 1,
+    "CalculateZoneVolume: # zones are not fully enclosed# For more details use:  Output:Diagnostics,DisplayExtrawar": 1
+   },
+   "results": {
+    "cooling_load_kWh": 452108.5,
+    "heating_load_kWh": 62990.4,
+    "cooling_kWh_m2_cond": 88.9,
+    "heating_kWh_m2_cond": 12.4,
+    "peak_cooling_kW": 430.7,
+    "peak_heating_kW": 346.4,
+    "may_peak_cooling_kW": 347.2,
+    "lighting_kWh": 37452.8,
+    "equipment_kWh": 72282.3,
+    "cooling_elec_kWh_COP2": 226054.3,
+    "cooling_elec_kWh_COP3": 150702.8,
+    "cooling_elec_kWh_COP4": 113027.1
+   },
+   "unconditioned_air_C": {
+    "L0_U0": {
+     "min": 13.8,
+     "mean": 23.7,
+     "max": 34.0
+    },
+    "L1_U0": {
+     "min": 13.3,
+     "mean": 23.8,
+     "max": 34.4
+    },
+    "L1_U1": {
+     "min": 14.9,
+     "mean": 24.5,
+     "max": 31.8
+    },
+    "L2_U0": {
+     "min": 13.0,
+     "mean": 23.8,
+     "max": 34.9
+    },
+    "L2_U1": {
+     "min": 13.8,
+     "mean": 24.3,
+     "max": 32.5
+    }
+   }
+  },
+  "A_stairs_conditioned": {
+   "inputs": {
+    "roofU": 1.867,
+    "wallU": 1.41,
+    "winU": 3.34,
+    "shgc": 0.6,
+    "lampW": 18.0,
+    "ach": 0.5,
+    "cool": 24.0,
+    "heat": 22.0,
+    "cop": 2.0,
+    "stairs_cond": true,
+    "corr_cond": "none",
+    "louver_tau": 0.0,
+    "wx": "TMYx"
+   },
+   "area": {
+    "zones": {
+     "L0_U0": {
+      "conditioned": false,
+      "area_m2": 889.5
+     },
+     "L0_C1": {
+      "conditioned": true,
+      "area_m2": 983.5
+     },
+     "L0_C2": {
+      "conditioned": true,
+      "area_m2": 401.3
+     },
+     "L0_C3": {
+      "conditioned": true,
+      "area_m2": 356.1
+     },
+     "L1_U0": {
+      "conditioned": false,
+      "area_m2": 874.9
+     },
+     "L1_C1": {
+      "conditioned": true,
+      "area_m2": 480.9
+     },
+     "L1_C2": {
+      "conditioned": true,
+      "area_m2": 1043.0
+     },
+     "L1_C3": {
+      "conditioned": true,
+      "area_m2": 402.4
+     },
+     "L2_U0": {
+      "conditioned": false,
+      "area_m2": 734.0
+     },
+     "L2_C1": {
+      "conditioned": true,
+      "area_m2": 1024.7
+     },
+     "L2_C2": {
+      "conditioned": true,
+      "area_m2": 1042.5
+     }
+    },
+    "outline_m2": {
+     "L0": 2630.3,
+     "L1": 2801.1,
+     "L2": 2801.2
+    },
+    "conditioned_m2": 5734.2,
+    "unconditioned_m2": 2498.5,
+    "by_level": {
+     "L0": {
+      "conditioned": 1740.8,
+      "unconditioned": 889.5
+     },
+     "L1": {
+      "conditioned": 1926.3,
+      "unconditioned": 874.9
+     },
+     "L2": {
+      "conditioned": 2067.1,
+      "unconditioned": 734.0
+     }
+    },
+    "stairs_m2": 574.2,
+    "voids_m2": {
+     "L0": 0.0,
+     "L1": 231.5,
+     "L2": 67.1
+    },
+    "glazed_m2": 1641.8,
+    "skylight_m2": 73.8,
+    "spaces_outside_envelope_m2": {
+     "L0": 0.0,
+     "L1": 0.0,
+     "L2": 0.0
+    },
+    "glazed_input_m2": 1643.8,
+    "n_shading": 86,
+    "levels_version": 2
+   },
+   "returncode": 0,
+   "severe": 0,
+   "fatal": 0,
+   "warnings": 3,
+   "warning_types": {
+    "Site:GroundTemperature:BuildingSurface: Some values fall outside the range of #C#": 1,
+    "Entered Zone Volumes differ from calculated zone volume(s)#": 1,
+    "CalculateZoneVolume: # zones are not fully enclosed# For more details use:  Output:Diagnostics,DisplayExtrawar": 1
+   },
+   "results": {
+    "cooling_load_kWh": 471459.7,
+    "heating_load_kWh": 67768.9,
+    "cooling_kWh_m2_cond": 82.2,
+    "heating_kWh_m2_cond": 11.8,
+    "peak_cooling_kW": 448.5,
+    "peak_heating_kW": 369.1,
+    "may_peak_cooling_kW": 367.0,
+    "lighting_kWh": 37452.1,
+    "equipment_kWh": 72277.5,
+    "cooling_elec_kWh_COP2": 235729.8,
+    "cooling_elec_kWh_COP3": 157153.2,
+    "cooling_elec_kWh_COP4": 117864.9
+   },
+   "unconditioned_air_C": {
+    "L0_U0": {
+     "min": 13.9,
+     "mean": 23.5,
+     "max": 33.5
+    },
+    "L1_U0": {
+     "min": 13.4,
+     "mean": 23.6,
+     "max": 34.0
+    },
+    "L2_U0": {
+     "min": 13.1,
+     "mean": 23.6,
+     "max": 34.5
+    }
+   }
+  },
+  "A_upper_corridors_conditioned": {
+   "inputs": {
+    "roofU": 1.867,
+    "wallU": 1.41,
+    "winU": 3.34,
+    "shgc": 0.6,
+    "lampW": 18.0,
+    "ach": 0.5,
+    "cool": 24.0,
+    "heat": 22.0,
+    "cop": 2.0,
+    "stairs_cond": false,
+    "corr_cond": "upper",
+    "louver_tau": 0.0,
+    "wx": "TMYx"
+   },
+   "area": {
+    "zones": {
+     "L0_U0": {
+      "conditioned": false,
+      "area_m2": 1104.3
+     },
+     "L0_C1": {
+      "conditioned": true,
+      "area_m2": 318.8
+     },
+     "L0_C2": {
+      "conditioned": true,
+      "area_m2": 403.5
+     },
+     "L0_C3": {
+      "conditioned": true,
+      "area_m2": 157.1
+     },
+     "L0_C4": {
+      "conditioned": true,
+      "area_m2": 334.1
+     },
+     "L0_C5": {
+      "conditioned": true,
+      "area_m2": 190.8
+     },
+     "L0_C6": {
+      "conditioned": true,
+      "area_m2": 121.7
+     },
+     "L1_U0": {
+      "conditioned": false,
+      "area_m2": 23.7
+     },
+     "L1_U1": {
+      "conditioned": false,
+      "area_m2": 47.9
+     },
+     "L1_U2": {
+      "conditioned": false,
+      "area_m2": 30.1
+     },
+     "L1_U3": {
+      "conditioned": false,
+      "area_m2": 181.7
+     },
+     "L1_U4": {
+      "conditioned": false,
+      "area_m2": 54.3
+     },
+     "L1_U5": {
+      "conditioned": false,
+      "area_m2": 44.8
+     },
+     "L1_U6": {
+      "conditioned": false,
+      "area_m2": 43.5
+     },
+     "L1_U7": {
+      "conditioned": false,
+      "area_m2": 39.3
+     },
+     "L1_U8": {
+      "conditioned": false,
+      "area_m2": 26.0
+     },
+     "L1_C9": {
+      "conditioned": true,
+      "area_m2": 2309.9
+     },
+     "L2_U0": {
+      "conditioned": false,
+      "area_m2": 23.7
+     },
+     "L2_U1": {
+      "conditioned": false,
+      "area_m2": 23.5
+     },
+     "L2_U2": {
+      "conditioned": false,
+      "area_m2": 30.0
+     },
+     "L2_U3": {
+      "conditioned": false,
+      "area_m2": 40.4
+     },
+     "L2_U4": {
+      "conditioned": false,
+      "area_m2": 27.6
+     },
+     "L2_U5": {
+      "conditioned": false,
+      "area_m2": 44.8
+     },
+     "L2_U6": {
+      "conditioned": false,
+      "area_m2": 43.5
+     },
+     "L2_U7": {
+      "conditioned": false,
+      "area_m2": 23.4
+     },
+     "L2_U8": {
+      "conditioned": false,
+      "area_m2": 26.0
+     },
+     "L2_C9": {
+      "conditioned": true,
+      "area_m2": 1725.1
+     },
+     "L2_C10": {
+      "conditioned": true,
+      "area_m2": 793.1
+     }
+    },
+    "outline_m2": {
+     "L0": 2630.4,
+     "L1": 2801.2,
+     "L2": 2801.2
+    },
+    "conditioned_m2": 6354.1,
+    "unconditioned_m2": 1878.6,
+    "by_level": {
+     "L0": {
+      "conditioned": 1526.0,
+      "unconditioned": 1104.3
+     },
+     "L1": {
+      "conditioned": 2309.9,
+      "unconditioned": 491.3
+     },
+     "L2": {
+      "conditioned": 2518.2,
+      "unconditioned": 283.0
+     }
+    },
+    "stairs_m2": 574.2,
+    "voids_m2": {
+     "L0": 0.0,
+     "L1": 231.5,
+     "L2": 67.1
+    },
+    "glazed_m2": 1639.7,
+    "skylight_m2": 73.8,
+    "spaces_outside_envelope_m2": {
+     "L0": 0.0,
+     "L1": 0.0,
+     "L2": 0.0
+    },
+    "glazed_input_m2": 1643.8,
+    "n_shading": 86,
+    "levels_version": 2
+   },
+   "returncode": 0,
+   "severe": 0,
+   "fatal": 0,
+   "warnings": 3,
+   "warning_types": {
+    "Site:GroundTemperature:BuildingSurface: Some values fall outside the range of #C#": 1,
+    "Entered Zone Volumes differ from calculated zone volume(s)#": 1,
+    "CalculateZoneVolume: # zones are not fully enclosed# For more details use:  Output:Diagnostics,DisplayExtrawar": 1
+   },
+   "results": {
+    "cooling_load_kWh": 477847.2,
+    "heating_load_kWh": 76208.1,
+    "cooling_kWh_m2_cond": 75.2,
+    "heating_kWh_m2_cond": 12.0,
+    "peak_cooling_kW": 490.1,
+    "peak_heating_kW": 401.7,
+    "may_peak_cooling_kW": 370.3,
+    "lighting_kWh": 37452.7,
+    "equipment_kWh": 72282.3,
+    "cooling_elec_kWh_COP2": 238923.6,
+    "cooling_elec_kWh_COP3": 159282.4,
+    "cooling_elec_kWh_COP4": 119461.8
+   },
+   "unconditioned_air_C": {
+    "L0_U0": {
+     "min": 14.6,
+     "mean": 23.7,
+     "max": 33.1
+    },
+    "L1_U0": {
+     "min": 14.1,
+     "mean": 24.6,
+     "max": 33.6
+    },
+    "L1_U1": {
+     "min": 14.5,
+     "mean": 23.8,
+     "max": 32.7
+    },
+    "L1_U2": {
+     "min": 13.2,
+     "mean": 24.0,
+     "max": 35.8
+    },
+    "L1_U3": {
+     "min": 13.6,
+     "mean": 23.6,
+     "max": 33.7
+    },
+    "L1_U4": {
+     "min": 14.4,
+     "mean": 23.8,
+     "max": 32.7
+    },
+    "L1_U5": {
+     "min": 13.1,
+     "mean": 24.4,
+     "max": 37.9
+    },
+    "L1_U6": {
+     "min": 14.0,
+     "mean": 24.6,
+     "max": 34.3
+    },
+    "L1_U7": {
+     "min": 14.4,
+     "mean": 23.8,
+     "max": 32.8
+    },
+    "L1_U8": {
+     "min": 14.1,
+     "mean": 23.7,
+     "max": 32.0
+    },
+    "L2_U0": {
+     "min": 12.8,
+     "mean": 24.4,
+     "max": 34.8
+    },
+    "L2_U1": {
+     "min": 13.7,
+     "mean": 23.5,
+     "max": 33.3
+    },
+    "L2_U2": {
+     "min": 11.9,
+     "mean": 23.9,
+     "max": 37.3
+    },
+    "L2_U3": {
+     "min": 12.6,
+     "mean": 24.2,
+     "max": 35.3
+    },
+    "L2_U4": {
+     "min": 13.6,
+     "mean": 23.5,
+     "max": 33.3
+    },
+    "L2_U5": {
+     "min": 11.7,
+     "mean": 24.3,
+     "max": 39.6
+    },
+    "L2_U6": {
+     "min": 12.5,
+     "mean": 24.4,
+     "max": 35.7
+    },
+    "L2_U7": {
+     "min": 13.5,
+     "mean": 23.4,
+     "max": 33.4
+    },
+    "L2_U8": {
+     "min": 12.5,
+     "mean": 23.6,
+     "max": 33.8
+    }
+   }
+  },
+  "B_measures_claimed_2023": {
+   "inputs": {
+    "roofU": 0.335,
+    "wallU": 1.41,
+    "winU": 3.34,
+    "shgc": 0.6,
+    "lampW": 9.0,
+    "ach": 0.5,
+    "cool": 24.0,
+    "heat": 22.0,
+    "cop": 4.0,
+    "stairs_cond": false,
+    "corr_cond": "none",
+    "louver_tau": 0.0,
+    "wx": "TMYx"
+   },
+   "area": {
+    "zones": {
+     "L0_U0": {
+      "conditioned": false,
+      "area_m2": 1104.3
+     },
+     "L0_C1": {
+      "conditioned": true,
+      "area_m2": 318.8
+     },
+     "L0_C2": {
+      "conditioned": true,
+      "area_m2": 403.5
+     },
+     "L0_C3": {
+      "conditioned": true,
+      "area_m2": 157.1
+     },
+     "L0_C4": {
+      "conditioned": true,
+      "area_m2": 334.1
+     },
+     "L0_C5": {
+      "conditioned": true,
+      "area_m2": 190.8
+     },
+     "L0_C6": {
+      "conditioned": true,
+      "area_m2": 121.7
+     },
+     "L1_U0": {
+      "conditioned": false,
+      "area_m2": 1082.6
+     },
+     "L1_U1": {
+      "conditioned": false,
+      "area_m2": 8.7
+     },
+     "L1_C2": {
+      "conditioned": true,
+      "area_m2": 334.1
+     },
+     "L1_C3": {
+      "conditioned": true,
+      "area_m2": 190.1
+     },
+     "L1_C4": {
+      "conditioned": true,
+      "area_m2": 163.6
+     },
+     "L1_C5": {
+      "conditioned": true,
+      "area_m2": 318.2
+     },
+     "L1_C6": {
+      "conditioned": true,
+      "area_m2": 444.7
+     },
+     "L1_C7": {
+      "conditioned": true,
+      "area_m2": 175.4
+     },
+     "L1_C8": {
+      "conditioned": true,
+      "area_m2": 83.8
+     },
+     "L2_U0": {
+      "conditioned": false,
+      "area_m2": 942.5
+     },
+     "L2_U1": {
+      "conditioned": false,
+      "area_m2": 8.6
+     },
+     "L2_C2": {
+      "conditioned": true,
+      "area_m2": 334.1
+     },
+     "L2_C3": {
+      "conditioned": true,
+      "area_m2": 330.2
+     },
+     "L2_C4": {
+      "conditioned": true,
+      "area_m2": 163.7
+     },
+     "L2_C5": {
+      "conditioned": true,
+      "area_m2": 318.2
+     },
+     "L2_C6": {
+      "conditioned": true,
+      "area_m2": 444.7
+     },
+     "L2_C7": {
+      "conditioned": true,
+      "area_m2": 175.6
+     },
+     "L2_C8": {
+      "conditioned": true,
+      "area_m2": 83.6
+     }
+    },
+    "outline_m2": {
+     "L0": 2630.4,
+     "L1": 2801.3,
+     "L2": 2801.2
+    },
+    "conditioned_m2": 5086.2,
+    "unconditioned_m2": 3146.7,
+    "by_level": {
+     "L0": {
+      "conditioned": 1526.0,
+      "unconditioned": 1104.3
+     },
+     "L1": {
+      "conditioned": 1710.0,
+      "unconditioned": 1091.2
+     },
+     "L2": {
+      "conditioned": 1850.1,
+      "unconditioned": 951.1
+     }
+    },
+    "stairs_m2": 574.2,
+    "voids_m2": {
+     "L0": 0.0,
+     "L1": 231.5,
+     "L2": 67.1
+    },
+    "glazed_m2": 1639.9,
+    "skylight_m2": 73.8,
+    "spaces_outside_envelope_m2": {
+     "L0": 0.0,
+     "L1": 0.0,
+     "L2": 0.0
+    },
+    "glazed_input_m2": 1643.8,
+    "n_shading": 86,
+    "levels_version": 2
+   },
+   "returncode": 0,
+   "severe": 0,
+   "fatal": 0,
+   "warnings": 3,
+   "warning_types": {
+    "Site:GroundTemperature:BuildingSurface: Some values fall outside the range of #C#": 1,
+    "Entered Zone Volumes differ from calculated zone volume(s)#": 1,
+    "CalculateZoneVolume: # zones are not fully enclosed# For more details use:  Output:Diagnostics,DisplayExtrawar": 1
+   },
+   "results": {
+    "cooling_load_kWh": 419876.9,
+    "heating_load_kWh": 44229.4,
+    "cooling_kWh_m2_cond": 82.6,
+    "heating_kWh_m2_cond": 8.7,
+    "peak_cooling_kW": 406.3,
+    "peak_heating_kW": 311.4,
+    "may_peak_cooling_kW": 318.1,
+    "lighting_kWh": 18726.4,
+    "equipment_kWh": 72282.3,
+    "cooling_elec_kWh_COP2": 209938.5,
+    "cooling_elec_kWh_COP3": 139959.0,
+    "cooling_elec_kWh_COP4": 104969.2
+   },
+   "unconditioned_air_C": {
+    "L0_U0": {
+     "min": 14.5,
+     "mean": 23.7,
+     "max": 33.2
+    },
+    "L1_U0": {
+     "min": 14.1,
+     "mean": 23.8,
+     "max": 33.6
+    },
+    "L1_U1": {
+     "min": 15.3,
+     "mean": 24.6,
+     "max": 31.4
+    },
+    "L2_U0": {
+     "min": 14.0,
+     "mean": 23.8,
+     "max": 33.6
+    },
+    "L2_U1": {
+     "min": 15.0,
+     "mean": 24.5,
+     "max": 31.3
+    }
+   }
+  },
+  "S_roofU_0.335": {
+   "inputs": {
+    "roofU": 0.335,
+    "wallU": 1.41,
+    "winU": 3.34,
+    "shgc": 0.6,
+    "lampW": 18.0,
+    "ach": 0.5,
+    "cool": 24.0,
+    "heat": 22.0,
+    "cop": 2.0,
+    "stairs_cond": false,
+    "corr_cond": "none",
+    "louver_tau": 0.0,
+    "wx": "TMYx"
+   },
+   "area": {
+    "zones": {
+     "L0_U0": {
+      "conditioned": false,
+      "area_m2": 1104.3
+     },
+     "L0_C1": {
+      "conditioned": true,
+      "area_m2": 318.8
+     },
+     "L0_C2": {
+      "conditioned": true,
+      "area_m2": 403.5
+     },
+     "L0_C3": {
+      "conditioned": true,
+      "area_m2": 157.1
+     },
+     "L0_C4": {
+      "conditioned": true,
+      "area_m2": 334.1
+     },
+     "L0_C5": {
+      "conditioned": true,
+      "area_m2": 190.8
+     },
+     "L0_C6": {
+      "conditioned": true,
+      "area_m2": 121.7
+     },
+     "L1_U0": {
+      "conditioned": false,
+      "area_m2": 1082.6
+     },
+     "L1_U1": {
+      "conditioned": false,
+      "area_m2": 8.7
+     },
+     "L1_C2": {
+      "conditioned": true,
+      "area_m2": 334.1
+     },
+     "L1_C3": {
+      "conditioned": true,
+      "area_m2": 190.1
+     },
+     "L1_C4": {
+      "conditioned": true,
+      "area_m2": 163.6
+     },
+     "L1_C5": {
+      "conditioned": true,
+      "area_m2": 318.2
+     },
+     "L1_C6": {
+      "conditioned": true,
+      "area_m2": 444.7
+     },
+     "L1_C7": {
+      "conditioned": true,
+      "area_m2": 175.4
+     },
+     "L1_C8": {
+      "conditioned": true,
+      "area_m2": 83.8
+     },
+     "L2_U0": {
+      "conditioned": false,
+      "area_m2": 942.5
+     },
+     "L2_U1": {
+      "conditioned": false,
+      "area_m2": 8.6
+     },
+     "L2_C2": {
+      "conditioned": true,
+      "area_m2": 334.1
+     },
+     "L2_C3": {
+      "conditioned": true,
+      "area_m2": 330.2
+     },
+     "L2_C4": {
+      "conditioned": true,
+      "area_m2": 163.7
+     },
+     "L2_C5": {
+      "conditioned": true,
+      "area_m2": 318.2
+     },
+     "L2_C6": {
+      "conditioned": true,
+      "area_m2": 444.7
+     },
+     "L2_C7": {
+      "conditioned": true,
+      "area_m2": 175.6
+     },
+     "L2_C8": {
+      "conditioned": true,
+      "area_m2": 83.6
+     }
+    },
+    "outline_m2": {
+     "L0": 2630.4,
+     "L1": 2801.3,
+     "L2": 2801.2
+    },
+    "conditioned_m2": 5086.2,
+    "unconditioned_m2": 3146.7,
+    "by_level": {
+     "L0": {
+      "conditioned": 1526.0,
+      "unconditioned": 1104.3
+     },
+     "L1": {
+      "conditioned": 1710.0,
+      "unconditioned": 1091.2
+     },
+     "L2": {
+      "conditioned": 1850.1,
+      "unconditioned": 951.1
+     }
+    },
+    "stairs_m2": 574.2,
+    "voids_m2": {
+     "L0": 0.0,
+     "L1": 231.5,
+     "L2": 67.1
+    },
+    "glazed_m2": 1639.9,
+    "skylight_m2": 73.8,
+    "spaces_outside_envelope_m2": {
+     "L0": 0.0,
+     "L1": 0.0,
+     "L2": 0.0
+    },
+    "glazed_input_m2": 1643.8,
+    "n_shading": 86,
+    "levels_version": 2
+   },
+   "returncode": 0,
+   "severe": 0,
+   "fatal": 0,
+   "warnings": 3,
+   "warning_types": {
+    "Site:GroundTemperature:BuildingSurface: Some values fall outside the range of #C#": 1,
+    "Entered Zone Volumes differ from calculated zone volume(s)#": 1,
+    "CalculateZoneVolume: # zones are not fully enclosed# For more details use:  Output:Diagnostics,DisplayExtrawar": 1
+   },
+   "results": {
+    "cooling_load_kWh": 427284.3,
+    "heating_load_kWh": 41833.6,
+    "cooling_kWh_m2_cond": 84.0,
+    "heating_kWh_m2_cond": 8.2,
+    "peak_cooling_kW": 407.4,
+    "peak_heating_kW": 310.9,
+    "may_peak_cooling_kW": 323.1,
+    "lighting_kWh": 37452.8,
+    "equipment_kWh": 72282.3,
+    "cooling_elec_kWh_COP2": 213642.2,
+    "cooling_elec_kWh_COP3": 142428.1,
+    "cooling_elec_kWh_COP4": 106821.1
+   },
+   "unconditioned_air_C": {
+    "L0_U0": {
+     "min": 14.5,
+     "mean": 23.8,
+     "max": 33.2
+    },
+    "L1_U0": {
+     "min": 14.2,
+     "mean": 23.9,
+     "max": 33.6
+    },
+    "L1_U1": {
+     "min": 15.3,
+     "mean": 24.6,
+     "max": 31.4
+    },
+    "L2_U0": {
+     "min": 14.0,
+     "mean": 23.9,
+     "max": 33.7
+    },
+    "L2_U1": {
+     "min": 15.0,
+     "mean": 24.6,
+     "max": 31.3
+    }
+   }
+  },
+  "S_wallU_1.2": {
+   "inputs": {
+    "roofU": 1.867,
+    "wallU": 1.2,
+    "winU": 3.34,
+    "shgc": 0.6,
+    "lampW": 18.0,
+    "ach": 0.5,
+    "cool": 24.0,
+    "heat": 22.0,
+    "cop": 2.0,
+    "stairs_cond": false,
+    "corr_cond": "none",
+    "louver_tau": 0.0,
+    "wx": "TMYx"
+   },
+   "area": {
+    "zones": {
+     "L0_U0": {
+      "conditioned": false,
+      "area_m2": 1104.3
+     },
+     "L0_C1": {
+      "conditioned": true,
+      "area_m2": 318.8
+     },
+     "L0_C2": {
+      "conditioned": true,
+      "area_m2": 403.5
+     },
+     "L0_C3": {
+      "conditioned": true,
+      "area_m2": 157.1
+     },
+     "L0_C4": {
+      "conditioned": true,
+      "area_m2": 334.1
+     },
+     "L0_C5": {
+      "conditioned": true,
+      "area_m2": 190.8
+     },
+     "L0_C6": {
+      "conditioned": true,
+      "area_m2": 121.7
+     },
+     "L1_U0": {
+      "conditioned": false,
+      "area_m2": 1082.6
+     },
+     "L1_U1": {
+      "conditioned": false,
+      "area_m2": 8.7
+     },
+     "L1_C2": {
+      "conditioned": true,
+      "area_m2": 334.1
+     },
+     "L1_C3": {
+      "conditioned": true,
+      "area_m2": 190.1
+     },
+     "L1_C4": {
+      "conditioned": true,
+      "area_m2": 163.6
+     },
+     "L1_C5": {
+      "conditioned": true,
+      "area_m2": 318.2
+     },
+     "L1_C6": {
+      "conditioned": true,
+      "area_m2": 444.7
+     },
+     "L1_C7": {
+      "conditioned": true,
+      "area_m2": 175.4
+     },
+     "L1_C8": {
+      "conditioned": true,
+      "area_m2": 83.8
+     },
+     "L2_U0": {
+      "conditioned": false,
+      "area_m2": 942.5
+     },
+     "L2_U1": {
+      "conditioned": false,
+      "area_m2": 8.6
+     },
+     "L2_C2": {
+      "conditioned": true,
+      "area_m2": 334.1
+     },
+     "L2_C3": {
+      "conditioned": true,
+      "area_m2": 330.2
+     },
+     "L2_C4": {
+      "conditioned": true,
+      "area_m2": 163.7
+     },
+     "L2_C5": {
+      "conditioned": true,
+      "area_m2": 318.2
+     },
+     "L2_C6": {
+      "conditioned": true,
+      "area_m2": 444.7
+     },
+     "L2_C7": {
+      "conditioned": true,
+      "area_m2": 175.6
+     },
+     "L2_C8": {
+      "conditioned": true,
+      "area_m2": 83.6
+     }
+    },
+    "outline_m2": {
+     "L0": 2630.4,
+     "L1": 2801.3,
+     "L2": 2801.2
+    },
+    "conditioned_m2": 5086.2,
+    "unconditioned_m2": 3146.7,
+    "by_level": {
+     "L0": {
+      "conditioned": 1526.0,
+      "unconditioned": 1104.3
+     },
+     "L1": {
+      "conditioned": 1710.0,
+      "unconditioned": 1091.2
+     },
+     "L2": {
+      "conditioned": 1850.1,
+      "unconditioned": 951.1
+     }
+    },
+    "stairs_m2": 574.2,
+    "voids_m2": {
+     "L0": 0.0,
+     "L1": 231.5,
+     "L2": 67.1
+    },
+    "glazed_m2": 1639.9,
+    "skylight_m2": 73.8,
+    "spaces_outside_envelope_m2": {
+     "L0": 0.0,
+     "L1": 0.0,
+     "L2": 0.0
+    },
+    "glazed_input_m2": 1643.8,
+    "n_shading": 86,
+    "levels_version": 2
+   },
+   "returncode": 0,
+   "severe": 0,
+   "fatal": 0,
+   "warnings": 3,
+   "warning_types": {
+    "Site:GroundTemperature:BuildingSurface: Some values fall outside the range of #C#": 1,
+    "Entered Zone Volumes differ from calculated zone volume(s)#": 1,
+    "CalculateZoneVolume: # zones are not fully enclosed# For more details use:  Output:Diagnostics,DisplayExtrawar": 1
+   },
+   "results": {
+    "cooling_load_kWh": 453130.4,
+    "heating_load_kWh": 60439.1,
+    "cooling_kWh_m2_cond": 89.1,
+    "heating_kWh_m2_cond": 11.9,
+    "peak_cooling_kW": 430.2,
+    "peak_heating_kW": 343.1,
+    "may_peak_cooling_kW": 346.8,
+    "lighting_kWh": 37452.8,
+    "equipment_kWh": 72282.3,
+    "cooling_elec_kWh_COP2": 226565.2,
+    "cooling_elec_kWh_COP3": 151043.5,
+    "cooling_elec_kWh_COP4": 113282.6
+   },
+   "unconditioned_air_C": {
+    "L0_U0": {
+     "min": 13.8,
+     "mean": 23.7,
+     "max": 33.9
+    },
+    "L1_U0": {
+     "min": 13.4,
+     "mean": 23.8,
+     "max": 34.4
+    },
+    "L1_U1": {
+     "min": 15.0,
+     "mean": 24.6,
+     "max": 31.8
+    },
+    "L2_U0": {
+     "min": 13.0,
+     "mean": 23.8,
+     "max": 34.9
+    },
+    "L2_U1": {
+     "min": 13.9,
+     "mean": 24.3,
+     "max": 32.5
+    }
+   }
+  },
+  "S_wallU_2.0": {
+   "inputs": {
+    "roofU": 1.867,
+    "wallU": 2.0,
+    "winU": 3.34,
+    "shgc": 0.6,
+    "lampW": 18.0,
+    "ach": 0.5,
+    "cool": 24.0,
+    "heat": 22.0,
+    "cop": 2.0,
+    "stairs_cond": false,
+    "corr_cond": "none",
+    "louver_tau": 0.0,
+    "wx": "TMYx"
+   },
+   "area": {
+    "zones": {
+     "L0_U0": {
+      "conditioned": false,
+      "area_m2": 1104.3
+     },
+     "L0_C1": {
+      "conditioned": true,
+      "area_m2": 318.8
+     },
+     "L0_C2": {
+      "conditioned": true,
+      "area_m2": 403.5
+     },
+     "L0_C3": {
+      "conditioned": true,
+      "area_m2": 157.1
+     },
+     "L0_C4": {
+      "conditioned": true,
+      "area_m2": 334.1
+     },
+     "L0_C5": {
+      "conditioned": true,
+      "area_m2": 190.8
+     },
+     "L0_C6": {
+      "conditioned": true,
+      "area_m2": 121.7
+     },
+     "L1_U0": {
+      "conditioned": false,
+      "area_m2": 1082.6
+     },
+     "L1_U1": {
+      "conditioned": false,
+      "area_m2": 8.7
+     },
+     "L1_C2": {
+      "conditioned": true,
+      "area_m2": 334.1
+     },
+     "L1_C3": {
+      "conditioned": true,
+      "area_m2": 190.1
+     },
+     "L1_C4": {
+      "conditioned": true,
+      "area_m2": 163.6
+     },
+     "L1_C5": {
+      "conditioned": true,
+      "area_m2": 318.2
+     },
+     "L1_C6": {
+      "conditioned": true,
+      "area_m2": 444.7
+     },
+     "L1_C7": {
+      "conditioned": true,
+      "area_m2": 175.4
+     },
+     "L1_C8": {
+      "conditioned": true,
+      "area_m2": 83.8
+     },
+     "L2_U0": {
+      "conditioned": false,
+      "area_m2": 942.5
+     },
+     "L2_U1": {
+      "conditioned": false,
+      "area_m2": 8.6
+     },
+     "L2_C2": {
+      "conditioned": true,
+      "area_m2": 334.1
+     },
+     "L2_C3": {
+      "conditioned": true,
+      "area_m2": 330.2
+     },
+     "L2_C4": {
+      "conditioned": true,
+      "area_m2": 163.7
+     },
+     "L2_C5": {
+      "conditioned": true,
+      "area_m2": 318.2
+     },
+     "L2_C6": {
+      "conditioned": true,
+      "area_m2": 444.7
+     },
+     "L2_C7": {
+      "conditioned": true,
+      "area_m2": 175.6
+     },
+     "L2_C8": {
+      "conditioned": true,
+      "area_m2": 83.6
+     }
+    },
+    "outline_m2": {
+     "L0": 2630.4,
+     "L1": 2801.3,
+     "L2": 2801.2
+    },
+    "conditioned_m2": 5086.2,
+    "unconditioned_m2": 3146.7,
+    "by_level": {
+     "L0": {
+      "conditioned": 1526.0,
+      "unconditioned": 1104.3
+     },
+     "L1": {
+      "conditioned": 1710.0,
+      "unconditioned": 1091.2
+     },
+     "L2": {
+      "conditioned": 1850.1,
+      "unconditioned": 951.1
+     }
+    },
+    "stairs_m2": 574.2,
+    "voids_m2": {
+     "L0": 0.0,
+     "L1": 231.5,
+     "L2": 67.1
+    },
+    "glazed_m2": 1639.9,
+    "skylight_m2": 73.8,
+    "spaces_outside_envelope_m2": {
+     "L0": 0.0,
+     "L1": 0.0,
+     "L2": 0.0
+    },
+    "glazed_input_m2": 1643.8,
+    "n_shading": 86,
+    "levels_version": 2
+   },
+   "returncode": 0,
+   "severe": 0,
+   "fatal": 0,
+   "warnings": 3,
+   "warning_types": {
+    "Site:GroundTemperature:BuildingSurface: Some values fall outside the range of #C#": 1,
+    "Entered Zone Volumes differ from calculated zone volume(s)#": 1,
+    "CalculateZoneVolume: # zones are not fully enclosed# For more details use:  Output:Diagnostics,DisplayExtrawar": 1
+   },
+   "results": {
+    "cooling_load_kWh": 450156.0,
+    "heating_load_kWh": 69885.6,
+    "cooling_kWh_m2_cond": 88.5,
+    "heating_kWh_m2_cond": 13.7,
+    "peak_cooling_kW": 431.0,
+    "peak_heating_kW": 355.2,
+    "may_peak_cooling_kW": 349.3,
+    "lighting_kWh": 37452.8,
+    "equipment_kWh": 72282.3,
+    "cooling_elec_kWh_COP2": 225078.0,
+    "cooling_elec_kWh_COP3": 150052.0,
+    "cooling_elec_kWh_COP4": 112539.0
+   },
+   "unconditioned_air_C": {
+    "L0_U0": {
+     "min": 13.6,
+     "mean": 23.6,
+     "max": 34.0
+    },
+    "L1_U0": {
+     "min": 13.2,
+     "mean": 23.7,
+     "max": 34.5
+    },
+    "L1_U1": {
+     "min": 14.7,
+     "mean": 24.4,
+     "max": 31.9
+    },
+    "L2_U0": {
+     "min": 12.9,
+     "mean": 23.7,
+     "max": 35.0
+    },
+    "L2_U1": {
+     "min": 13.7,
+     "mean": 24.2,
+     "max": 32.6
+    }
+   }
+  },
+  "S_glass_low": {
+   "inputs": {
+    "roofU": 1.867,
+    "wallU": 1.41,
+    "winU": 2.7,
+    "shgc": 0.4,
+    "lampW": 18.0,
+    "ach": 0.5,
+    "cool": 24.0,
+    "heat": 22.0,
+    "cop": 2.0,
+    "stairs_cond": false,
+    "corr_cond": "none",
+    "louver_tau": 0.0,
+    "wx": "TMYx"
+   },
+   "area": {
+    "zones": {
+     "L0_U0": {
+      "conditioned": false,
+      "area_m2": 1104.3
+     },
+     "L0_C1": {
+      "conditioned": true,
+      "area_m2": 318.8
+     },
+     "L0_C2": {
+      "conditioned": true,
+      "area_m2": 403.5
+     },
+     "L0_C3": {
+      "conditioned": true,
+      "area_m2": 157.1
+     },
+     "L0_C4": {
+      "conditioned": true,
+      "area_m2": 334.1
+     },
+     "L0_C5": {
+      "conditioned": true,
+      "area_m2": 190.8
+     },
+     "L0_C6": {
+      "conditioned": true,
+      "area_m2": 121.7
+     },
+     "L1_U0": {
+      "conditioned": false,
+      "area_m2": 1082.6
+     },
+     "L1_U1": {
+      "conditioned": false,
+      "area_m2": 8.7
+     },
+     "L1_C2": {
+      "conditioned": true,
+      "area_m2": 334.1
+     },
+     "L1_C3": {
+      "conditioned": true,
+      "area_m2": 190.1
+     },
+     "L1_C4": {
+      "conditioned": true,
+      "area_m2": 163.6
+     },
+     "L1_C5": {
+      "conditioned": true,
+      "area_m2": 318.2
+     },
+     "L1_C6": {
+      "conditioned": true,
+      "area_m2": 444.7
+     },
+     "L1_C7": {
+      "conditioned": true,
+      "area_m2": 175.4
+     },
+     "L1_C8": {
+      "conditioned": true,
+      "area_m2": 83.8
+     },
+     "L2_U0": {
+      "conditioned": false,
+      "area_m2": 942.5
+     },
+     "L2_U1": {
+      "conditioned": false,
+      "area_m2": 8.6
+     },
+     "L2_C2": {
+      "conditioned": true,
+      "area_m2": 334.1
+     },
+     "L2_C3": {
+      "conditioned": true,
+      "area_m2": 330.2
+     },
+     "L2_C4": {
+      "conditioned": true,
+      "area_m2": 163.7
+     },
+     "L2_C5": {
+      "conditioned": true,
+      "area_m2": 318.2
+     },
+     "L2_C6": {
+      "conditioned": true,
+      "area_m2": 444.7
+     },
+     "L2_C7": {
+      "conditioned": true,
+      "area_m2": 175.6
+     },
+     "L2_C8": {
+      "conditioned": true,
+      "area_m2": 83.6
+     }
+    },
+    "outline_m2": {
+     "L0": 2630.4,
+     "L1": 2801.3,
+     "L2": 2801.2
+    },
+    "conditioned_m2": 5086.2,
+    "unconditioned_m2": 3146.7,
+    "by_level": {
+     "L0": {
+      "conditioned": 1526.0,
+      "unconditioned": 1104.3
+     },
+     "L1": {
+      "conditioned": 1710.0,
+      "unconditioned": 1091.2
+     },
+     "L2": {
+      "conditioned": 1850.1,
+      "unconditioned": 951.1
+     }
+    },
+    "stairs_m2": 574.2,
+    "voids_m2": {
+     "L0": 0.0,
+     "L1": 231.5,
+     "L2": 67.1
+    },
+    "glazed_m2": 1639.9,
+    "skylight_m2": 73.8,
+    "spaces_outside_envelope_m2": {
+     "L0": 0.0,
+     "L1": 0.0,
+     "L2": 0.0
+    },
+    "glazed_input_m2": 1643.8,
+    "n_shading": 86,
+    "levels_version": 2
+   },
+   "returncode": 0,
+   "severe": 0,
+   "fatal": 0,
+   "warnings": 3,
+   "warning_types": {
+    "Site:GroundTemperature:BuildingSurface: Some values fall outside the range of #C#": 1,
+    "Entered Zone Volumes differ from calculated zone volume(s)#": 1,
+    "CalculateZoneVolume: # zones are not fully enclosed# For more details use:  Output:Diagnostics,DisplayExtrawar": 1
+   },
+   "results": {
+    "cooling_load_kWh": 386436.8,
+    "heating_load_kWh": 75696.3,
+    "cooling_kWh_m2_cond": 76.0,
+    "heating_kWh_m2_cond": 14.9,
+    "peak_cooling_kW": 395.2,
+    "peak_heating_kW": 358.2,
+    "may_peak_cooling_kW": 307.2,
+    "lighting_kWh": 37452.8,
+    "equipment_kWh": 72282.3,
+    "cooling_elec_kWh_COP2": 193218.4,
+    "cooling_elec_kWh_COP3": 128812.3,
+    "cooling_elec_kWh_COP4": 96609.2
+   },
+   "unconditioned_air_C": {
+    "L0_U0": {
+     "min": 13.5,
+     "mean": 23.0,
+     "max": 33.0
+    },
+    "L1_U0": {
+     "min": 13.0,
+     "mean": 23.1,
+     "max": 33.5
+    },
+    "L1_U1": {
+     "min": 14.4,
+     "mean": 23.8,
+     "max": 31.1
+    },
+    "L2_U0": {
+     "min": 12.7,
+     "mean": 23.2,
+     "max": 34.1
+    },
+    "L2_U1": {
+     "min": 13.5,
+     "mean": 23.7,
+     "max": 32.1
+    }
+   }
+  },
+  "S_glass_high": {
+   "inputs": {
+    "roofU": 1.867,
+    "wallU": 1.41,
+    "winU": 5.7,
+    "shgc": 0.75,
+    "lampW": 18.0,
+    "ach": 0.5,
+    "cool": 24.0,
+    "heat": 22.0,
+    "cop": 2.0,
+    "stairs_cond": false,
+    "corr_cond": "none",
+    "louver_tau": 0.0,
+    "wx": "TMYx"
+   },
+   "area": {
+    "zones": {
+     "L0_U0": {
+      "conditioned": false,
+      "area_m2": 1104.3
+     },
+     "L0_C1": {
+      "conditioned": true,
+      "area_m2": 318.8
+     },
+     "L0_C2": {
+      "conditioned": true,
+      "area_m2": 403.5
+     },
+     "L0_C3": {
+      "conditioned": true,
+      "area_m2": 157.1
+     },
+     "L0_C4": {
+      "conditioned": true,
+      "area_m2": 334.1
+     },
+     "L0_C5": {
+      "conditioned": true,
+      "area_m2": 190.8
+     },
+     "L0_C6": {
+      "conditioned": true,
+      "area_m2": 121.7
+     },
+     "L1_U0": {
+      "conditioned": false,
+      "area_m2": 1082.6
+     },
+     "L1_U1": {
+      "conditioned": false,
+      "area_m2": 8.7
+     },
+     "L1_C2": {
+      "conditioned": true,
+      "area_m2": 334.1
+     },
+     "L1_C3": {
+      "conditioned": true,
+      "area_m2": 190.1
+     },
+     "L1_C4": {
+      "conditioned": true,
+      "area_m2": 163.6
+     },
+     "L1_C5": {
+      "conditioned": true,
+      "area_m2": 318.2
+     },
+     "L1_C6": {
+      "conditioned": true,
+      "area_m2": 444.7
+     },
+     "L1_C7": {
+      "conditioned": true,
+      "area_m2": 175.4
+     },
+     "L1_C8": {
+      "conditioned": true,
+      "area_m2": 83.8
+     },
+     "L2_U0": {
+      "conditioned": false,
+      "area_m2": 942.5
+     },
+     "L2_U1": {
+      "conditioned": false,
+      "area_m2": 8.6
+     },
+     "L2_C2": {
+      "conditioned": true,
+      "area_m2": 334.1
+     },
+     "L2_C3": {
+      "conditioned": true,
+      "area_m2": 330.2
+     },
+     "L2_C4": {
+      "conditioned": true,
+      "area_m2": 163.7
+     },
+     "L2_C5": {
+      "conditioned": true,
+      "area_m2": 318.2
+     },
+     "L2_C6": {
+      "conditioned": true,
+      "area_m2": 444.7
+     },
+     "L2_C7": {
+      "conditioned": true,
+      "area_m2": 175.6
+     },
+     "L2_C8": {
+      "conditioned": true,
+      "area_m2": 83.6
+     }
+    },
+    "outline_m2": {
+     "L0": 2630.4,
+     "L1": 2801.3,
+     "L2": 2801.2
+    },
+    "conditioned_m2": 5086.2,
+    "unconditioned_m2": 3146.7,
+    "by_level": {
+     "L0": {
+      "conditioned": 1526.0,
+      "unconditioned": 1104.3
+     },
+     "L1": {
+      "conditioned": 1710.0,
+      "unconditioned": 1091.2
+     },
+     "L2": {
+      "conditioned": 1850.1,
+      "unconditioned": 951.1
+     }
+    },
+    "stairs_m2": 574.2,
+    "voids_m2": {
+     "L0": 0.0,
+     "L1": 231.5,
+     "L2": 67.1
+    },
+    "glazed_m2": 1639.9,
+    "skylight_m2": 73.8,
+    "spaces_outside_envelope_m2": {
+     "L0": 0.0,
+     "L1": 0.0,
+     "L2": 0.0
+    },
+    "glazed_input_m2": 1643.8,
+    "n_shading": 86,
+    "levels_version": 2
+   },
+   "returncode": 0,
+   "severe": 0,
+   "fatal": 0,
+   "warnings": 3,
+   "warning_types": {
+    "Site:GroundTemperature:BuildingSurface: Some values fall outside the range of #C#": 1,
+    "Entered Zone Volumes differ from calculated zone volume(s)#": 1,
+    "CalculateZoneVolume: # zones are not fully enclosed# For more details use:  Output:Diagnostics,DisplayExtrawar": 1
+   },
+   "results": {
+    "cooling_load_kWh": 501350.9,
+    "heating_load_kWh": 69141.1,
+    "cooling_kWh_m2_cond": 98.6,
+    "heating_kWh_m2_cond": 13.6,
+    "peak_cooling_kW": 463.5,
+    "peak_heating_kW": 357.4,
+    "may_peak_cooling_kW": 389.1,
+    "lighting_kWh": 37452.8,
+    "equipment_kWh": 72282.3,
+    "cooling_elec_kWh_COP2": 250675.4,
+    "cooling_elec_kWh_COP3": 167117.0,
+    "cooling_elec_kWh_COP4": 125337.7
+   },
+   "unconditioned_air_C": {
+    "L0_U0": {
+     "min": 13.5,
+     "mean": 23.9,
+     "max": 34.9
+    },
+    "L1_U0": {
+     "min": 13.0,
+     "mean": 24.1,
+     "max": 35.3
+    },
+    "L1_U1": {
+     "min": 14.8,
+     "mean": 24.8,
+     "max": 32.4
+    },
+    "L2_U0": {
+     "min": 12.6,
+     "mean": 24.0,
+     "max": 35.8
+    },
+    "L2_U1": {
+     "min": 13.7,
+     "mean": 24.5,
+     "max": 32.9
+    }
+   }
+  },
+  "S_ach_0.3": {
+   "inputs": {
+    "roofU": 1.867,
+    "wallU": 1.41,
+    "winU": 3.34,
+    "shgc": 0.6,
+    "lampW": 18.0,
+    "ach": 0.3,
+    "cool": 24.0,
+    "heat": 22.0,
+    "cop": 2.0,
+    "stairs_cond": false,
+    "corr_cond": "none",
+    "louver_tau": 0.0,
+    "wx": "TMYx"
+   },
+   "area": {
+    "zones": {
+     "L0_U0": {
+      "conditioned": false,
+      "area_m2": 1104.3
+     },
+     "L0_C1": {
+      "conditioned": true,
+      "area_m2": 318.8
+     },
+     "L0_C2": {
+      "conditioned": true,
+      "area_m2": 403.5
+     },
+     "L0_C3": {
+      "conditioned": true,
+      "area_m2": 157.1
+     },
+     "L0_C4": {
+      "conditioned": true,
+      "area_m2": 334.1
+     },
+     "L0_C5": {
+      "conditioned": true,
+      "area_m2": 190.8
+     },
+     "L0_C6": {
+      "conditioned": true,
+      "area_m2": 121.7
+     },
+     "L1_U0": {
+      "conditioned": false,
+      "area_m2": 1082.6
+     },
+     "L1_U1": {
+      "conditioned": false,
+      "area_m2": 8.7
+     },
+     "L1_C2": {
+      "conditioned": true,
+      "area_m2": 334.1
+     },
+     "L1_C3": {
+      "conditioned": true,
+      "area_m2": 190.1
+     },
+     "L1_C4": {
+      "conditioned": true,
+      "area_m2": 163.6
+     },
+     "L1_C5": {
+      "conditioned": true,
+      "area_m2": 318.2
+     },
+     "L1_C6": {
+      "conditioned": true,
+      "area_m2": 444.7
+     },
+     "L1_C7": {
+      "conditioned": true,
+      "area_m2": 175.4
+     },
+     "L1_C8": {
+      "conditioned": true,
+      "area_m2": 83.8
+     },
+     "L2_U0": {
+      "conditioned": false,
+      "area_m2": 942.5
+     },
+     "L2_U1": {
+      "conditioned": false,
+      "area_m2": 8.6
+     },
+     "L2_C2": {
+      "conditioned": true,
+      "area_m2": 334.1
+     },
+     "L2_C3": {
+      "conditioned": true,
+      "area_m2": 330.2
+     },
+     "L2_C4": {
+      "conditioned": true,
+      "area_m2": 163.7
+     },
+     "L2_C5": {
+      "conditioned": true,
+      "area_m2": 318.2
+     },
+     "L2_C6": {
+      "conditioned": true,
+      "area_m2": 444.7
+     },
+     "L2_C7": {
+      "conditioned": true,
+      "area_m2": 175.6
+     },
+     "L2_C8": {
+      "conditioned": true,
+      "area_m2": 83.6
+     }
+    },
+    "outline_m2": {
+     "L0": 2630.4,
+     "L1": 2801.3,
+     "L2": 2801.2
+    },
+    "conditioned_m2": 5086.2,
+    "unconditioned_m2": 3146.7,
+    "by_level": {
+     "L0": {
+      "conditioned": 1526.0,
+      "unconditioned": 1104.3
+     },
+     "L1": {
+      "conditioned": 1710.0,
+      "unconditioned": 1091.2
+     },
+     "L2": {
+      "conditioned": 1850.1,
+      "unconditioned": 951.1
+     }
+    },
+    "stairs_m2": 574.2,
+    "voids_m2": {
+     "L0": 0.0,
+     "L1": 231.5,
+     "L2": 67.1
+    },
+    "glazed_m2": 1639.9,
+    "skylight_m2": 73.8,
+    "spaces_outside_envelope_m2": {
+     "L0": 0.0,
+     "L1": 0.0,
+     "L2": 0.0
+    },
+    "glazed_input_m2": 1643.8,
+    "n_shading": 86,
+    "levels_version": 2
+   },
+   "returncode": 0,
+   "severe": 0,
+   "fatal": 0,
+   "warnings": 3,
+   "warning_types": {
+    "Site:GroundTemperature:BuildingSurface: Some values fall outside the range of #C#": 1,
+    "Entered Zone Volumes differ from calculated zone volume(s)#": 1,
+    "CalculateZoneVolume: # zones are not fully enclosed# For more details use:  Output:Diagnostics,DisplayExtrawar": 1
+   },
+   "results": {
+    "cooling_load_kWh": 444625.9,
+    "heating_load_kWh": 45488.4,
+    "cooling_kWh_m2_cond": 87.4,
+    "heating_kWh_m2_cond": 8.9,
+    "peak_cooling_kW": 407.9,
+    "peak_heating_kW": 323.0,
+    "may_peak_cooling_kW": 325.7,
+    "lighting_kWh": 37452.8,
+    "equipment_kWh": 72282.3,
+    "cooling_elec_kWh_COP2": 222313.0,
+    "cooling_elec_kWh_COP3": 148208.6,
+    "cooling_elec_kWh_COP4": 111156.5
+   },
+   "unconditioned_air_C": {
+    "L0_U0": {
+     "min": 14.3,
+     "mean": 24.1,
+     "max": 33.5
+    },
+    "L1_U0": {
+     "min": 13.8,
+     "mean": 24.3,
+     "max": 34.0
+    },
+    "L1_U1": {
+     "min": 15.1,
+     "mean": 24.8,
+     "max": 31.7
+    },
+    "L2_U0": {
+     "min": 13.4,
+     "mean": 24.2,
+     "max": 34.5
+    },
+    "L2_U1": {
+     "min": 13.9,
+     "mean": 24.5,
+     "max": 32.5
+    }
+   }
+  },
+  "S_ach_1.5": {
+   "inputs": {
+    "roofU": 1.867,
+    "wallU": 1.41,
+    "winU": 3.34,
+    "shgc": 0.6,
+    "lampW": 18.0,
+    "ach": 1.5,
+    "cool": 24.0,
+    "heat": 22.0,
+    "cop": 2.0,
+    "stairs_cond": false,
+    "corr_cond": "none",
+    "louver_tau": 0.0,
+    "wx": "TMYx"
+   },
+   "area": {
+    "zones": {
+     "L0_U0": {
+      "conditioned": false,
+      "area_m2": 1104.3
+     },
+     "L0_C1": {
+      "conditioned": true,
+      "area_m2": 318.8
+     },
+     "L0_C2": {
+      "conditioned": true,
+      "area_m2": 403.5
+     },
+     "L0_C3": {
+      "conditioned": true,
+      "area_m2": 157.1
+     },
+     "L0_C4": {
+      "conditioned": true,
+      "area_m2": 334.1
+     },
+     "L0_C5": {
+      "conditioned": true,
+      "area_m2": 190.8
+     },
+     "L0_C6": {
+      "conditioned": true,
+      "area_m2": 121.7
+     },
+     "L1_U0": {
+      "conditioned": false,
+      "area_m2": 1082.6
+     },
+     "L1_U1": {
+      "conditioned": false,
+      "area_m2": 8.7
+     },
+     "L1_C2": {
+      "conditioned": true,
+      "area_m2": 334.1
+     },
+     "L1_C3": {
+      "conditioned": true,
+      "area_m2": 190.1
+     },
+     "L1_C4": {
+      "conditioned": true,
+      "area_m2": 163.6
+     },
+     "L1_C5": {
+      "conditioned": true,
+      "area_m2": 318.2
+     },
+     "L1_C6": {
+      "conditioned": true,
+      "area_m2": 444.7
+     },
+     "L1_C7": {
+      "conditioned": true,
+      "area_m2": 175.4
+     },
+     "L1_C8": {
+      "conditioned": true,
+      "area_m2": 83.8
+     },
+     "L2_U0": {
+      "conditioned": false,
+      "area_m2": 942.5
+     },
+     "L2_U1": {
+      "conditioned": false,
+      "area_m2": 8.6
+     },
+     "L2_C2": {
+      "conditioned": true,
+      "area_m2": 334.1
+     },
+     "L2_C3": {
+      "conditioned": true,
+      "area_m2": 330.2
+     },
+     "L2_C4": {
+      "conditioned": true,
+      "area_m2": 163.7
+     },
+     "L2_C5": {
+      "conditioned": true,
+      "area_m2": 318.2
+     },
+     "L2_C6": {
+      "conditioned": true,
+      "area_m2": 444.7
+     },
+     "L2_C7": {
+      "conditioned": true,
+      "area_m2": 175.6
+     },
+     "L2_C8": {
+      "conditioned": true,
+      "area_m2": 83.6
+     }
+    },
+    "outline_m2": {
+     "L0": 2630.4,
+     "L1": 2801.3,
+     "L2": 2801.2
+    },
+    "conditioned_m2": 5086.2,
+    "unconditioned_m2": 3146.7,
+    "by_level": {
+     "L0": {
+      "conditioned": 1526.0,
+      "unconditioned": 1104.3
+     },
+     "L1": {
+      "conditioned": 1710.0,
+      "unconditioned": 1091.2
+     },
+     "L2": {
+      "conditioned": 1850.1,
+      "unconditioned": 951.1
+     }
+    },
+    "stairs_m2": 574.2,
+    "voids_m2": {
+     "L0": 0.0,
+     "L1": 231.5,
+     "L2": 67.1
+    },
+    "glazed_m2": 1639.9,
+    "skylight_m2": 73.8,
+    "spaces_outside_envelope_m2": {
+     "L0": 0.0,
+     "L1": 0.0,
+     "L2": 0.0
+    },
+    "glazed_input_m2": 1643.8,
+    "n_shading": 86,
+    "levels_version": 2
+   },
+   "returncode": 0,
+   "severe": 0,
+   "fatal": 0,
+   "warnings": 3,
+   "warning_types": {
+    "Site:GroundTemperature:BuildingSurface: Some values fall outside the range of #C#": 1,
+    "Entered Zone Volumes differ from calculated zone volume(s)#": 1,
+    "CalculateZoneVolume: # zones are not fully enclosed# For more details use:  Output:Diagnostics,DisplayExtrawar": 1
+   },
+   "results": {
+    "cooling_load_kWh": 519191.1,
+    "heating_load_kWh": 162015.3,
+    "cooling_kWh_m2_cond": 102.1,
+    "heating_kWh_m2_cond": 31.9,
+    "peak_cooling_kW": 630.8,
+    "peak_heating_kW": 406.7,
+    "may_peak_cooling_kW": 460.0,
+    "lighting_kWh": 37452.8,
+    "equipment_kWh": 72282.3,
+    "cooling_elec_kWh_COP2": 259595.6,
+    "cooling_elec_kWh_COP3": 173063.7,
+    "cooling_elec_kWh_COP4": 129797.8
+   },
+   "unconditioned_air_C": {
+    "L0_U0": {
+     "min": 12.3,
+     "mean": 22.4,
+     "max": 35.6
+    },
+    "L1_U0": {
+     "min": 11.8,
+     "mean": 22.5,
+     "max": 36.0
+    },
+    "L1_U1": {
+     "min": 14.3,
+     "mean": 23.5,
+     "max": 32.1
+    },
+    "L2_U0": {
+     "min": 11.5,
+     "mean": 22.5,
+     "max": 36.5
+    },
+    "L2_U1": {
+     "min": 13.3,
+     "mean": 23.4,
+     "max": 32.8
+    }
+   }
+  },
+  "S_cool_22.5": {
+   "inputs": {
+    "roofU": 1.867,
+    "wallU": 1.41,
+    "winU": 3.34,
+    "shgc": 0.6,
+    "lampW": 18.0,
+    "ach": 0.5,
+    "cool": 22.5,
+    "heat": 22.0,
+    "cop": 2.0,
+    "stairs_cond": false,
+    "corr_cond": "none",
+    "louver_tau": 0.0,
+    "wx": "TMYx"
+   },
+   "area": {
+    "zones": {
+     "L0_U0": {
+      "conditioned": false,
+      "area_m2": 1104.3
+     },
+     "L0_C1": {
+      "conditioned": true,
+      "area_m2": 318.8
+     },
+     "L0_C2": {
+      "conditioned": true,
+      "area_m2": 403.5
+     },
+     "L0_C3": {
+      "conditioned": true,
+      "area_m2": 157.1
+     },
+     "L0_C4": {
+      "conditioned": true,
+      "area_m2": 334.1
+     },
+     "L0_C5": {
+      "conditioned": true,
+      "area_m2": 190.8
+     },
+     "L0_C6": {
+      "conditioned": true,
+      "area_m2": 121.7
+     },
+     "L1_U0": {
+      "conditioned": false,
+      "area_m2": 1082.6
+     },
+     "L1_U1": {
+      "conditioned": false,
+      "area_m2": 8.7
+     },
+     "L1_C2": {
+      "conditioned": true,
+      "area_m2": 334.1
+     },
+     "L1_C3": {
+      "conditioned": true,
+      "area_m2": 190.1
+     },
+     "L1_C4": {
+      "conditioned": true,
+      "area_m2": 163.6
+     },
+     "L1_C5": {
+      "conditioned": true,
+      "area_m2": 318.2
+     },
+     "L1_C6": {
+      "conditioned": true,
+      "area_m2": 444.7
+     },
+     "L1_C7": {
+      "conditioned": true,
+      "area_m2": 175.4
+     },
+     "L1_C8": {
+      "conditioned": true,
+      "area_m2": 83.8
+     },
+     "L2_U0": {
+      "conditioned": false,
+      "area_m2": 942.5
+     },
+     "L2_U1": {
+      "conditioned": false,
+      "area_m2": 8.6
+     },
+     "L2_C2": {
+      "conditioned": true,
+      "area_m2": 334.1
+     },
+     "L2_C3": {
+      "conditioned": true,
+      "area_m2": 330.2
+     },
+     "L2_C4": {
+      "conditioned": true,
+      "area_m2": 163.7
+     },
+     "L2_C5": {
+      "conditioned": true,
+      "area_m2": 318.2
+     },
+     "L2_C6": {
+      "conditioned": true,
+      "area_m2": 444.7
+     },
+     "L2_C7": {
+      "conditioned": true,
+      "area_m2": 175.6
+     },
+     "L2_C8": {
+      "conditioned": true,
+      "area_m2": 83.6
+     }
+    },
+    "outline_m2": {
+     "L0": 2630.4,
+     "L1": 2801.3,
+     "L2": 2801.2
+    },
+    "conditioned_m2": 5086.2,
+    "unconditioned_m2": 3146.7,
+    "by_level": {
+     "L0": {
+      "conditioned": 1526.0,
+      "unconditioned": 1104.3
+     },
+     "L1": {
+      "conditioned": 1710.0,
+      "unconditioned": 1091.2
+     },
+     "L2": {
+      "conditioned": 1850.1,
+      "unconditioned": 951.1
+     }
+    },
+    "stairs_m2": 574.2,
+    "voids_m2": {
+     "L0": 0.0,
+     "L1": 231.5,
+     "L2": 67.1
+    },
+    "glazed_m2": 1639.9,
+    "skylight_m2": 73.8,
+    "spaces_outside_envelope_m2": {
+     "L0": 0.0,
+     "L1": 0.0,
+     "L2": 0.0
+    },
+    "glazed_input_m2": 1643.8,
+    "n_shading": 86,
+    "levels_version": 2
+   },
+   "returncode": 0,
+   "severe": 0,
+   "fatal": 0,
+   "warnings": 3,
+   "warning_types": {
+    "Site:GroundTemperature:BuildingSurface: Some values fall outside the range of #C#": 1,
+    "Entered Zone Volumes differ from calculated zone volume(s)#": 1,
+    "CalculateZoneVolume: # zones are not fully enclosed# For more details use:  Output:Diagnostics,DisplayExtrawar": 1
+   },
+   "results": {
+    "cooling_load_kWh": 536249.1,
+    "heating_load_kWh": 65744.0,
+    "cooling_kWh_m2_cond": 105.4,
+    "heating_kWh_m2_cond": 12.9,
+    "peak_cooling_kW": 472.1,
+    "peak_heating_kW": 318.8,
+    "may_peak_cooling_kW": 382.3,
+    "lighting_kWh": 37452.8,
+    "equipment_kWh": 72282.3,
+    "cooling_elec_kWh_COP2": 268124.6,
+    "cooling_elec_kWh_COP3": 178749.7,
+    "cooling_elec_kWh_COP4": 134062.3
+   },
+   "unconditioned_air_C": {
+    "L0_U0": {
+     "min": 13.8,
+     "mean": 23.4,
+     "max": 33.6
+    },
+    "L1_U0": {
+     "min": 13.3,
+     "mean": 23.6,
+     "max": 34.1
+    },
+    "L1_U1": {
+     "min": 14.9,
+     "mean": 24.1,
+     "max": 31.5
+    },
+    "L2_U0": {
+     "min": 13.0,
+     "mean": 23.6,
+     "max": 34.5
+    },
+    "L2_U1": {
+     "min": 13.8,
+     "mean": 23.9,
+     "max": 32.3
+    }
+   }
+  },
+  "S_cool_26": {
+   "inputs": {
+    "roofU": 1.867,
+    "wallU": 1.41,
+    "winU": 3.34,
+    "shgc": 0.6,
+    "lampW": 18.0,
+    "ach": 0.5,
+    "cool": 26.0,
+    "heat": 22.0,
+    "cop": 2.0,
+    "stairs_cond": false,
+    "corr_cond": "none",
+    "louver_tau": 0.0,
+    "wx": "TMYx"
+   },
+   "area": {
+    "zones": {
+     "L0_U0": {
+      "conditioned": false,
+      "area_m2": 1104.3
+     },
+     "L0_C1": {
+      "conditioned": true,
+      "area_m2": 318.8
+     },
+     "L0_C2": {
+      "conditioned": true,
+      "area_m2": 403.5
+     },
+     "L0_C3": {
+      "conditioned": true,
+      "area_m2": 157.1
+     },
+     "L0_C4": {
+      "conditioned": true,
+      "area_m2": 334.1
+     },
+     "L0_C5": {
+      "conditioned": true,
+      "area_m2": 190.8
+     },
+     "L0_C6": {
+      "conditioned": true,
+      "area_m2": 121.7
+     },
+     "L1_U0": {
+      "conditioned": false,
+      "area_m2": 1082.6
+     },
+     "L1_U1": {
+      "conditioned": false,
+      "area_m2": 8.7
+     },
+     "L1_C2": {
+      "conditioned": true,
+      "area_m2": 334.1
+     },
+     "L1_C3": {
+      "conditioned": true,
+      "area_m2": 190.1
+     },
+     "L1_C4": {
+      "conditioned": true,
+      "area_m2": 163.6
+     },
+     "L1_C5": {
+      "conditioned": true,
+      "area_m2": 318.2
+     },
+     "L1_C6": {
+      "conditioned": true,
+      "area_m2": 444.7
+     },
+     "L1_C7": {
+      "conditioned": true,
+      "area_m2": 175.4
+     },
+     "L1_C8": {
+      "conditioned": true,
+      "area_m2": 83.8
+     },
+     "L2_U0": {
+      "conditioned": false,
+      "area_m2": 942.5
+     },
+     "L2_U1": {
+      "conditioned": false,
+      "area_m2": 8.6
+     },
+     "L2_C2": {
+      "conditioned": true,
+      "area_m2": 334.1
+     },
+     "L2_C3": {
+      "conditioned": true,
+      "area_m2": 330.2
+     },
+     "L2_C4": {
+      "conditioned": true,
+      "area_m2": 163.7
+     },
+     "L2_C5": {
+      "conditioned": true,
+      "area_m2": 318.2
+     },
+     "L2_C6": {
+      "conditioned": true,
+      "area_m2": 444.7
+     },
+     "L2_C7": {
+      "conditioned": true,
+      "area_m2": 175.6
+     },
+     "L2_C8": {
+      "conditioned": true,
+      "area_m2": 83.6
+     }
+    },
+    "outline_m2": {
+     "L0": 2630.4,
+     "L1": 2801.3,
+     "L2": 2801.2
+    },
+    "conditioned_m2": 5086.2,
+    "unconditioned_m2": 3146.7,
+    "by_level": {
+     "L0": {
+      "conditioned": 1526.0,
+      "unconditioned": 1104.3
+     },
+     "L1": {
+      "conditioned": 1710.0,
+      "unconditioned": 1091.2
+     },
+     "L2": {
+      "conditioned": 1850.1,
+      "unconditioned": 951.1
+     }
+    },
+    "stairs_m2": 574.2,
+    "voids_m2": {
+     "L0": 0.0,
+     "L1": 231.5,
+     "L2": 67.1
+    },
+    "glazed_m2": 1639.9,
+    "skylight_m2": 73.8,
+    "spaces_outside_envelope_m2": {
+     "L0": 0.0,
+     "L1": 0.0,
+     "L2": 0.0
+    },
+    "glazed_input_m2": 1643.8,
+    "n_shading": 86,
+    "levels_version": 2
+   },
+   "returncode": 0,
+   "severe": 0,
+   "fatal": 0,
+   "warnings": 3,
+   "warning_types": {
+    "Site:GroundTemperature:BuildingSurface: Some values fall outside the range of #C#": 1,
+    "Entered Zone Volumes differ from calculated zone volume(s)#": 1,
+    "CalculateZoneVolume: # zones are not fully enclosed# For more details use:  Output:Diagnostics,DisplayExtrawar": 1
+   },
+   "results": {
+    "cooling_load_kWh": 354763.5,
+    "heating_load_kWh": 62259.9,
+    "cooling_kWh_m2_cond": 69.8,
+    "heating_kWh_m2_cond": 12.2,
+    "peak_cooling_kW": 355.4,
+    "peak_heating_kW": 342.9,
+    "may_peak_cooling_kW": 299.7,
+    "lighting_kWh": 37452.8,
+    "equipment_kWh": 72282.3,
+    "cooling_elec_kWh_COP2": 177381.7,
+    "cooling_elec_kWh_COP3": 118254.5,
+    "cooling_elec_kWh_COP4": 88690.9
+   },
+   "unconditioned_air_C": {
+    "L0_U0": {
+     "min": 13.8,
+     "mean": 23.9,
+     "max": 34.4
+    },
+    "L1_U0": {
+     "min": 13.3,
+     "mean": 24.0,
+     "max": 34.9
+    },
+    "L1_U1": {
+     "min": 14.9,
+     "mean": 25.0,
+     "max": 32.2
+    },
+    "L2_U0": {
+     "min": 13.0,
+     "mean": 24.0,
+     "max": 35.4
+    },
+    "L2_U1": {
+     "min": 13.8,
+     "mean": 24.7,
+     "max": 32.8
+    }
+   }
+  },
+  "S_heat_20": {
+   "inputs": {
+    "roofU": 1.867,
+    "wallU": 1.41,
+    "winU": 3.34,
+    "shgc": 0.6,
+    "lampW": 18.0,
+    "ach": 0.5,
+    "cool": 24.0,
+    "heat": 20.0,
+    "cop": 2.0,
+    "stairs_cond": false,
+    "corr_cond": "none",
+    "louver_tau": 0.0,
+    "wx": "TMYx"
+   },
+   "area": {
+    "zones": {
+     "L0_U0": {
+      "conditioned": false,
+      "area_m2": 1104.3
+     },
+     "L0_C1": {
+      "conditioned": true,
+      "area_m2": 318.8
+     },
+     "L0_C2": {
+      "conditioned": true,
+      "area_m2": 403.5
+     },
+     "L0_C3": {
+      "conditioned": true,
+      "area_m2": 157.1
+     },
+     "L0_C4": {
+      "conditioned": true,
+      "area_m2": 334.1
+     },
+     "L0_C5": {
+      "conditioned": true,
+      "area_m2": 190.8
+     },
+     "L0_C6": {
+      "conditioned": true,
+      "area_m2": 121.7
+     },
+     "L1_U0": {
+      "conditioned": false,
+      "area_m2": 1082.6
+     },
+     "L1_U1": {
+      "conditioned": false,
+      "area_m2": 8.7
+     },
+     "L1_C2": {
+      "conditioned": true,
+      "area_m2": 334.1
+     },
+     "L1_C3": {
+      "conditioned": true,
+      "area_m2": 190.1
+     },
+     "L1_C4": {
+      "conditioned": true,
+      "area_m2": 163.6
+     },
+     "L1_C5": {
+      "conditioned": true,
+      "area_m2": 318.2
+     },
+     "L1_C6": {
+      "conditioned": true,
+      "area_m2": 444.7
+     },
+     "L1_C7": {
+      "conditioned": true,
+      "area_m2": 175.4
+     },
+     "L1_C8": {
+      "conditioned": true,
+      "area_m2": 83.8
+     },
+     "L2_U0": {
+      "conditioned": false,
+      "area_m2": 942.5
+     },
+     "L2_U1": {
+      "conditioned": false,
+      "area_m2": 8.6
+     },
+     "L2_C2": {
+      "conditioned": true,
+      "area_m2": 334.1
+     },
+     "L2_C3": {
+      "conditioned": true,
+      "area_m2": 330.2
+     },
+     "L2_C4": {
+      "conditioned": true,
+      "area_m2": 163.7
+     },
+     "L2_C5": {
+      "conditioned": true,
+      "area_m2": 318.2
+     },
+     "L2_C6": {
+      "conditioned": true,
+      "area_m2": 444.7
+     },
+     "L2_C7": {
+      "conditioned": true,
+      "area_m2": 175.6
+     },
+     "L2_C8": {
+      "conditioned": true,
+      "area_m2": 83.6
+     }
+    },
+    "outline_m2": {
+     "L0": 2630.4,
+     "L1": 2801.3,
+     "L2": 2801.2
+    },
+    "conditioned_m2": 5086.2,
+    "unconditioned_m2": 3146.7,
+    "by_level": {
+     "L0": {
+      "conditioned": 1526.0,
+      "unconditioned": 1104.3
+     },
+     "L1": {
+      "conditioned": 1710.0,
+      "unconditioned": 1091.2
+     },
+     "L2": {
+      "conditioned": 1850.1,
+      "unconditioned": 951.1
+     }
+    },
+    "stairs_m2": 574.2,
+    "voids_m2": {
+     "L0": 0.0,
+     "L1": 231.5,
+     "L2": 67.1
+    },
+    "glazed_m2": 1639.9,
+    "skylight_m2": 73.8,
+    "spaces_outside_envelope_m2": {
+     "L0": 0.0,
+     "L1": 0.0,
+     "L2": 0.0
+    },
+    "glazed_input_m2": 1643.8,
+    "n_shading": 86,
+    "levels_version": 2
+   },
+   "returncode": 0,
+   "severe": 0,
+   "fatal": 0,
+   "warnings": 3,
+   "warning_types": {
+    "Site:GroundTemperature:BuildingSurface: Some values fall outside the range of #C#": 1,
+    "Entered Zone Volumes differ from calculated zone volume(s)#": 1,
+    "CalculateZoneVolume: # zones are not fully enclosed# For more details use:  Output:Diagnostics,DisplayExtrawar": 1
+   },
+   "results": {
+    "cooling_load_kWh": 450644.1,
+    "heating_load_kWh": 26862.2,
+    "cooling_kWh_m2_cond": 88.6,
+    "heating_kWh_m2_cond": 5.3,
+    "peak_cooling_kW": 430.7,
+    "peak_heating_kW": 242.1,
+    "may_peak_cooling_kW": 347.2,
+    "lighting_kWh": 37452.8,
+    "equipment_kWh": 72282.3,
+    "cooling_elec_kWh_COP2": 225322.0,
+    "cooling_elec_kWh_COP3": 150214.7,
+    "cooling_elec_kWh_COP4": 112661.0
+   },
+   "unconditioned_air_C": {
+    "L0_U0": {
+     "min": 13.8,
+     "mean": 23.6,
+     "max": 34.0
+    },
+    "L1_U0": {
+     "min": 13.3,
+     "mean": 23.7,
+     "max": 34.4
+    },
+    "L1_U1": {
+     "min": 14.9,
+     "mean": 24.4,
+     "max": 31.8
+    },
+    "L2_U0": {
+     "min": 13.0,
+     "mean": 23.7,
+     "max": 34.9
+    },
+    "L2_U1": {
+     "min": 13.8,
+     "mean": 24.1,
+     "max": 32.5
+    }
+   }
+  },
+  "S_lamp_36W": {
+   "inputs": {
+    "roofU": 1.867,
+    "wallU": 1.41,
+    "winU": 3.34,
+    "shgc": 0.6,
+    "lampW": 36.0,
+    "ach": 0.5,
+    "cool": 24.0,
+    "heat": 22.0,
+    "cop": 2.0,
+    "stairs_cond": false,
+    "corr_cond": "none",
+    "louver_tau": 0.0,
+    "wx": "TMYx"
+   },
+   "area": {
+    "zones": {
+     "L0_U0": {
+      "conditioned": false,
+      "area_m2": 1104.3
+     },
+     "L0_C1": {
+      "conditioned": true,
+      "area_m2": 318.8
+     },
+     "L0_C2": {
+      "conditioned": true,
+      "area_m2": 403.5
+     },
+     "L0_C3": {
+      "conditioned": true,
+      "area_m2": 157.1
+     },
+     "L0_C4": {
+      "conditioned": true,
+      "area_m2": 334.1
+     },
+     "L0_C5": {
+      "conditioned": true,
+      "area_m2": 190.8
+     },
+     "L0_C6": {
+      "conditioned": true,
+      "area_m2": 121.7
+     },
+     "L1_U0": {
+      "conditioned": false,
+      "area_m2": 1082.6
+     },
+     "L1_U1": {
+      "conditioned": false,
+      "area_m2": 8.7
+     },
+     "L1_C2": {
+      "conditioned": true,
+      "area_m2": 334.1
+     },
+     "L1_C3": {
+      "conditioned": true,
+      "area_m2": 190.1
+     },
+     "L1_C4": {
+      "conditioned": true,
+      "area_m2": 163.6
+     },
+     "L1_C5": {
+      "conditioned": true,
+      "area_m2": 318.2
+     },
+     "L1_C6": {
+      "conditioned": true,
+      "area_m2": 444.7
+     },
+     "L1_C7": {
+      "conditioned": true,
+      "area_m2": 175.4
+     },
+     "L1_C8": {
+      "conditioned": true,
+      "area_m2": 83.8
+     },
+     "L2_U0": {
+      "conditioned": false,
+      "area_m2": 942.5
+     },
+     "L2_U1": {
+      "conditioned": false,
+      "area_m2": 8.6
+     },
+     "L2_C2": {
+      "conditioned": true,
+      "area_m2": 334.1
+     },
+     "L2_C3": {
+      "conditioned": true,
+      "area_m2": 330.2
+     },
+     "L2_C4": {
+      "conditioned": true,
+      "area_m2": 163.7
+     },
+     "L2_C5": {
+      "conditioned": true,
+      "area_m2": 318.2
+     },
+     "L2_C6": {
+      "conditioned": true,
+      "area_m2": 444.7
+     },
+     "L2_C7": {
+      "conditioned": true,
+      "area_m2": 175.6
+     },
+     "L2_C8": {
+      "conditioned": true,
+      "area_m2": 83.6
+     }
+    },
+    "outline_m2": {
+     "L0": 2630.4,
+     "L1": 2801.3,
+     "L2": 2801.2
+    },
+    "conditioned_m2": 5086.2,
+    "unconditioned_m2": 3146.7,
+    "by_level": {
+     "L0": {
+      "conditioned": 1526.0,
+      "unconditioned": 1104.3
+     },
+     "L1": {
+      "conditioned": 1710.0,
+      "unconditioned": 1091.2
+     },
+     "L2": {
+      "conditioned": 1850.1,
+      "unconditioned": 951.1
+     }
+    },
+    "stairs_m2": 574.2,
+    "voids_m2": {
+     "L0": 0.0,
+     "L1": 231.5,
+     "L2": 67.1
+    },
+    "glazed_m2": 1639.9,
+    "skylight_m2": 73.8,
+    "spaces_outside_envelope_m2": {
+     "L0": 0.0,
+     "L1": 0.0,
+     "L2": 0.0
+    },
+    "glazed_input_m2": 1643.8,
+    "n_shading": 86,
+    "levels_version": 2
+   },
+   "returncode": 0,
+   "severe": 0,
+   "fatal": 0,
+   "warnings": 3,
+   "warning_types": {
+    "Site:GroundTemperature:BuildingSurface: Some values fall outside the range of #C#": 1,
+    "Entered Zone Volumes differ from calculated zone volume(s)#": 1,
+    "CalculateZoneVolume: # zones are not fully enclosed# For more details use:  Output:Diagnostics,DisplayExtrawar": 1
+   },
+   "results": {
+    "cooling_load_kWh": 465020.4,
+    "heating_load_kWh": 57456.8,
+    "cooling_kWh_m2_cond": 91.4,
+    "heating_kWh_m2_cond": 11.3,
+    "peak_cooling_kW": 432.2,
+    "peak_heating_kW": 345.3,
+    "may_peak_cooling_kW": 357.1,
+    "lighting_kWh": 74920.1,
+    "equipment_kWh": 72282.3,
+    "cooling_elec_kWh_COP2": 232510.2,
+    "cooling_elec_kWh_COP3": 155006.8,
+    "cooling_elec_kWh_COP4": 116255.1
+   },
+   "unconditioned_air_C": {
+    "L0_U0": {
+     "min": 13.8,
+     "mean": 23.8,
+     "max": 34.0
+    },
+    "L1_U0": {
+     "min": 13.4,
+     "mean": 24.0,
+     "max": 34.5
+    },
+    "L1_U1": {
+     "min": 14.9,
+     "mean": 24.6,
+     "max": 31.8
+    },
+    "L2_U0": {
+     "min": 13.0,
+     "mean": 23.9,
+     "max": 35.0
+    },
+    "L2_U1": {
+     "min": 13.8,
+     "mean": 24.3,
+     "max": 32.5
+    }
+   }
+  },
+  "W_AMY2023": {
+   "inputs": {
+    "roofU": 1.867,
+    "wallU": 1.41,
+    "winU": 3.34,
+    "shgc": 0.6,
+    "lampW": 18.0,
+    "ach": 0.5,
+    "cool": 24.0,
+    "heat": 22.0,
+    "cop": 2.0,
+    "stairs_cond": false,
+    "corr_cond": "none",
+    "louver_tau": 0.0,
+    "wx": "AMY2023"
+   },
+   "area": {
+    "zones": {
+     "L0_U0": {
+      "conditioned": false,
+      "area_m2": 1104.3
+     },
+     "L0_C1": {
+      "conditioned": true,
+      "area_m2": 318.8
+     },
+     "L0_C2": {
+      "conditioned": true,
+      "area_m2": 403.5
+     },
+     "L0_C3": {
+      "conditioned": true,
+      "area_m2": 157.1
+     },
+     "L0_C4": {
+      "conditioned": true,
+      "area_m2": 334.1
+     },
+     "L0_C5": {
+      "conditioned": true,
+      "area_m2": 190.8
+     },
+     "L0_C6": {
+      "conditioned": true,
+      "area_m2": 121.7
+     },
+     "L1_U0": {
+      "conditioned": false,
+      "area_m2": 1082.6
+     },
+     "L1_U1": {
+      "conditioned": false,
+      "area_m2": 8.7
+     },
+     "L1_C2": {
+      "conditioned": true,
+      "area_m2": 334.1
+     },
+     "L1_C3": {
+      "conditioned": true,
+      "area_m2": 190.1
+     },
+     "L1_C4": {
+      "conditioned": true,
+      "area_m2": 163.6
+     },
+     "L1_C5": {
+      "conditioned": true,
+      "area_m2": 318.2
+     },
+     "L1_C6": {
+      "conditioned": true,
+      "area_m2": 444.7
+     },
+     "L1_C7": {
+      "conditioned": true,
+      "area_m2": 175.4
+     },
+     "L1_C8": {
+      "conditioned": true,
+      "area_m2": 83.8
+     },
+     "L2_U0": {
+      "conditioned": false,
+      "area_m2": 942.5
+     },
+     "L2_U1": {
+      "conditioned": false,
+      "area_m2": 8.6
+     },
+     "L2_C2": {
+      "conditioned": true,
+      "area_m2": 334.1
+     },
+     "L2_C3": {
+      "conditioned": true,
+      "area_m2": 330.2
+     },
+     "L2_C4": {
+      "conditioned": true,
+      "area_m2": 163.7
+     },
+     "L2_C5": {
+      "conditioned": true,
+      "area_m2": 318.2
+     },
+     "L2_C6": {
+      "conditioned": true,
+      "area_m2": 444.7
+     },
+     "L2_C7": {
+      "conditioned": true,
+      "area_m2": 175.6
+     },
+     "L2_C8": {
+      "conditioned": true,
+      "area_m2": 83.6
+     }
+    },
+    "outline_m2": {
+     "L0": 2630.4,
+     "L1": 2801.3,
+     "L2": 2801.2
+    },
+    "conditioned_m2": 5086.2,
+    "unconditioned_m2": 3146.7,
+    "by_level": {
+     "L0": {
+      "conditioned": 1526.0,
+      "unconditioned": 1104.3
+     },
+     "L1": {
+      "conditioned": 1710.0,
+      "unconditioned": 1091.2
+     },
+     "L2": {
+      "conditioned": 1850.1,
+      "unconditioned": 951.1
+     }
+    },
+    "stairs_m2": 574.2,
+    "voids_m2": {
+     "L0": 0.0,
+     "L1": 231.5,
+     "L2": 67.1
+    },
+    "glazed_m2": 1639.9,
+    "skylight_m2": 73.8,
+    "spaces_outside_envelope_m2": {
+     "L0": 0.0,
+     "L1": 0.0,
+     "L2": 0.0
+    },
+    "glazed_input_m2": 1643.8,
+    "n_shading": 86,
+    "levels_version": 2
+   },
+   "returncode": 0,
+   "severe": 0,
+   "fatal": 0,
+   "warnings": 3,
+   "warning_types": {
+    "Site:GroundTemperature:BuildingSurface: Some values fall outside the range of #C#": 1,
+    "Entered Zone Volumes differ from calculated zone volume(s)#": 1,
+    "CalculateZoneVolume: # zones are not fully enclosed# For more details use:  Output:Diagnostics,DisplayExtrawar": 1
+   },
+   "results": {
+    "cooling_load_kWh": 547821.5,
+    "heating_load_kWh": 33264.5,
+    "cooling_kWh_m2_cond": 107.7,
+    "heating_kWh_m2_cond": 6.5,
+    "peak_cooling_kW": 548.0,
+    "peak_heating_kW": 283.8,
+    "may_peak_cooling_kW": 271.5,
+    "lighting_kWh": 37452.8,
+    "equipment_kWh": 72282.3,
+    "cooling_elec_kWh_COP2": 273910.7,
+    "cooling_elec_kWh_COP3": 182607.2,
+    "cooling_elec_kWh_COP4": 136955.4
+   },
+   "unconditioned_air_C": {
+    "L0_U0": {
+     "min": 14.2,
+     "mean": 24.7,
+     "max": 34.5
+    },
+    "L1_U0": {
+     "min": 14.0,
+     "mean": 24.9,
+     "max": 35.0
+    },
+    "L1_U1": {
+     "min": 16.6,
+     "mean": 25.6,
+     "max": 32.4
+    },
+    "L2_U0": {
+     "min": 13.6,
+     "mean": 25.0,
+     "max": 35.7
+    },
+    "L2_U1": {
+     "min": 15.5,
+     "mean": 25.5,
+     "max": 33.2
+    }
+   }
+  },
+  "W_AMY2024": {
+   "inputs": {
+    "roofU": 1.867,
+    "wallU": 1.41,
+    "winU": 3.34,
+    "shgc": 0.6,
+    "lampW": 18.0,
+    "ach": 0.5,
+    "cool": 24.0,
+    "heat": 22.0,
+    "cop": 2.0,
+    "stairs_cond": false,
+    "corr_cond": "none",
+    "louver_tau": 0.0,
+    "wx": "AMY2024"
+   },
+   "area": {
+    "zones": {
+     "L0_U0": {
+      "conditioned": false,
+      "area_m2": 1104.3
+     },
+     "L0_C1": {
+      "conditioned": true,
+      "area_m2": 318.8
+     },
+     "L0_C2": {
+      "conditioned": true,
+      "area_m2": 403.5
+     },
+     "L0_C3": {
+      "conditioned": true,
+      "area_m2": 157.1
+     },
+     "L0_C4": {
+      "conditioned": true,
+      "area_m2": 334.1
+     },
+     "L0_C5": {
+      "conditioned": true,
+      "area_m2": 190.8
+     },
+     "L0_C6": {
+      "conditioned": true,
+      "area_m2": 121.7
+     },
+     "L1_U0": {
+      "conditioned": false,
+      "area_m2": 1082.6
+     },
+     "L1_U1": {
+      "conditioned": false,
+      "area_m2": 8.7
+     },
+     "L1_C2": {
+      "conditioned": true,
+      "area_m2": 334.1
+     },
+     "L1_C3": {
+      "conditioned": true,
+      "area_m2": 190.1
+     },
+     "L1_C4": {
+      "conditioned": true,
+      "area_m2": 163.6
+     },
+     "L1_C5": {
+      "conditioned": true,
+      "area_m2": 318.2
+     },
+     "L1_C6": {
+      "conditioned": true,
+      "area_m2": 444.7
+     },
+     "L1_C7": {
+      "conditioned": true,
+      "area_m2": 175.4
+     },
+     "L1_C8": {
+      "conditioned": true,
+      "area_m2": 83.8
+     },
+     "L2_U0": {
+      "conditioned": false,
+      "area_m2": 942.5
+     },
+     "L2_U1": {
+      "conditioned": false,
+      "area_m2": 8.6
+     },
+     "L2_C2": {
+      "conditioned": true,
+      "area_m2": 334.1
+     },
+     "L2_C3": {
+      "conditioned": true,
+      "area_m2": 330.2
+     },
+     "L2_C4": {
+      "conditioned": true,
+      "area_m2": 163.7
+     },
+     "L2_C5": {
+      "conditioned": true,
+      "area_m2": 318.2
+     },
+     "L2_C6": {
+      "conditioned": true,
+      "area_m2": 444.7
+     },
+     "L2_C7": {
+      "conditioned": true,
+      "area_m2": 175.6
+     },
+     "L2_C8": {
+      "conditioned": true,
+      "area_m2": 83.6
+     }
+    },
+    "outline_m2": {
+     "L0": 2630.4,
+     "L1": 2801.3,
+     "L2": 2801.2
+    },
+    "conditioned_m2": 5086.2,
+    "unconditioned_m2": 3146.7,
+    "by_level": {
+     "L0": {
+      "conditioned": 1526.0,
+      "unconditioned": 1104.3
+     },
+     "L1": {
+      "conditioned": 1710.0,
+      "unconditioned": 1091.2
+     },
+     "L2": {
+      "conditioned": 1850.1,
+      "unconditioned": 951.1
+     }
+    },
+    "stairs_m2": 574.2,
+    "voids_m2": {
+     "L0": 0.0,
+     "L1": 231.5,
+     "L2": 67.1
+    },
+    "glazed_m2": 1639.9,
+    "skylight_m2": 73.8,
+    "spaces_outside_envelope_m2": {
+     "L0": 0.0,
+     "L1": 0.0,
+     "L2": 0.0
+    },
+    "glazed_input_m2": 1643.8,
+    "n_shading": 86,
+    "levels_version": 2
+   },
+   "returncode": 0,
+   "severe": 0,
+   "fatal": 0,
+   "warnings": 3,
+   "warning_types": {
+    "Site:GroundTemperature:BuildingSurface: Some values fall outside the range of #C#": 1,
+    "Entered Zone Volumes differ from calculated zone volume(s)#": 1,
+    "CalculateZoneVolume: # zones are not fully enclosed# For more details use:  Output:Diagnostics,DisplayExtrawar": 1
+   },
+   "results": {
+    "cooling_load_kWh": 605128.4,
+    "heating_load_kWh": 26071.2,
+    "cooling_kWh_m2_cond": 119.0,
+    "heating_kWh_m2_cond": 5.1,
+    "peak_cooling_kW": 529.5,
+    "peak_heating_kW": 252.0,
+    "may_peak_cooling_kW": 348.6,
+    "lighting_kWh": 37452.8,
+    "equipment_kWh": 72282.3,
+    "cooling_elec_kWh_COP2": 302564.2,
+    "cooling_elec_kWh_COP3": 201709.5,
+    "cooling_elec_kWh_COP4": 151282.1
+   },
+   "unconditioned_air_C": {
+    "L0_U0": {
+     "min": 15.2,
+     "mean": 25.1,
+     "max": 34.0
+    },
+    "L1_U0": {
+     "min": 15.1,
+     "mean": 25.3,
+     "max": 34.5
+    },
+    "L1_U1": {
+     "min": 17.8,
+     "mean": 25.8,
+     "max": 32.3
+    },
+    "L2_U0": {
+     "min": 14.7,
+     "mean": 25.4,
+     "max": 35.0
+    },
+    "L2_U1": {
+     "min": 16.6,
+     "mean": 25.7,
+     "max": 33.0
+    }
+   }
+  },
+  "W_AMY2025": {
+   "inputs": {
+    "roofU": 1.867,
+    "wallU": 1.41,
+    "winU": 3.34,
+    "shgc": 0.6,
+    "lampW": 18.0,
+    "ach": 0.5,
+    "cool": 24.0,
+    "heat": 22.0,
+    "cop": 2.0,
+    "stairs_cond": false,
+    "corr_cond": "none",
+    "louver_tau": 0.0,
+    "wx": "AMY2025"
+   },
+   "area": {
+    "zones": {
+     "L0_U0": {
+      "conditioned": false,
+      "area_m2": 1104.3
+     },
+     "L0_C1": {
+      "conditioned": true,
+      "area_m2": 318.8
+     },
+     "L0_C2": {
+      "conditioned": true,
+      "area_m2": 403.5
+     },
+     "L0_C3": {
+      "conditioned": true,
+      "area_m2": 157.1
+     },
+     "L0_C4": {
+      "conditioned": true,
+      "area_m2": 334.1
+     },
+     "L0_C5": {
+      "conditioned": true,
+      "area_m2": 190.8
+     },
+     "L0_C6": {
+      "conditioned": true,
+      "area_m2": 121.7
+     },
+     "L1_U0": {
+      "conditioned": false,
+      "area_m2": 1082.6
+     },
+     "L1_U1": {
+      "conditioned": false,
+      "area_m2": 8.7
+     },
+     "L1_C2": {
+      "conditioned": true,
+      "area_m2": 334.1
+     },
+     "L1_C3": {
+      "conditioned": true,
+      "area_m2": 190.1
+     },
+     "L1_C4": {
+      "conditioned": true,
+      "area_m2": 163.6
+     },
+     "L1_C5": {
+      "conditioned": true,
+      "area_m2": 318.2
+     },
+     "L1_C6": {
+      "conditioned": true,
+      "area_m2": 444.7
+     },
+     "L1_C7": {
+      "conditioned": true,
+      "area_m2": 175.4
+     },
+     "L1_C8": {
+      "conditioned": true,
+      "area_m2": 83.8
+     },
+     "L2_U0": {
+      "conditioned": false,
+      "area_m2": 942.5
+     },
+     "L2_U1": {
+      "conditioned": false,
+      "area_m2": 8.6
+     },
+     "L2_C2": {
+      "conditioned": true,
+      "area_m2": 334.1
+     },
+     "L2_C3": {
+      "conditioned": true,
+      "area_m2": 330.2
+     },
+     "L2_C4": {
+      "conditioned": true,
+      "area_m2": 163.7
+     },
+     "L2_C5": {
+      "conditioned": true,
+      "area_m2": 318.2
+     },
+     "L2_C6": {
+      "conditioned": true,
+      "area_m2": 444.7
+     },
+     "L2_C7": {
+      "conditioned": true,
+      "area_m2": 175.6
+     },
+     "L2_C8": {
+      "conditioned": true,
+      "area_m2": 83.6
+     }
+    },
+    "outline_m2": {
+     "L0": 2630.4,
+     "L1": 2801.3,
+     "L2": 2801.2
+    },
+    "conditioned_m2": 5086.2,
+    "unconditioned_m2": 3146.7,
+    "by_level": {
+     "L0": {
+      "conditioned": 1526.0,
+      "unconditioned": 1104.3
+     },
+     "L1": {
+      "conditioned": 1710.0,
+      "unconditioned": 1091.2
+     },
+     "L2": {
+      "conditioned": 1850.1,
+      "unconditioned": 951.1
+     }
+    },
+    "stairs_m2": 574.2,
+    "voids_m2": {
+     "L0": 0.0,
+     "L1": 231.5,
+     "L2": 67.1
+    },
+    "glazed_m2": 1639.9,
+    "skylight_m2": 73.8,
+    "spaces_outside_envelope_m2": {
+     "L0": 0.0,
+     "L1": 0.0,
+     "L2": 0.0
+    },
+    "glazed_input_m2": 1643.8,
+    "n_shading": 86,
+    "levels_version": 2
+   },
+   "returncode": 0,
+   "severe": 0,
+   "fatal": 0,
+   "warnings": 3,
+   "warning_types": {
+    "Site:GroundTemperature:BuildingSurface: Some values fall outside the range of #C#": 1,
+    "Entered Zone Volumes differ from calculated zone volume(s)#": 1,
+    "CalculateZoneVolume: # zones are not fully enclosed# For more details use:  Output:Diagnostics,DisplayExtrawar": 1
+   },
+   "results": {
+    "cooling_load_kWh": 567348.9,
+    "heating_load_kWh": 35499.4,
+    "cooling_kWh_m2_cond": 111.5,
+    "heating_kWh_m2_cond": 7.0,
+    "peak_cooling_kW": 496.7,
+    "peak_heating_kW": 290.2,
+    "may_peak_cooling_kW": 344.7,
+    "lighting_kWh": 37452.8,
+    "equipment_kWh": 72282.3,
+    "cooling_elec_kWh_COP2": 283674.5,
+    "cooling_elec_kWh_COP3": 189116.3,
+    "cooling_elec_kWh_COP4": 141837.2
+   },
+   "unconditioned_air_C": {
+    "L0_U0": {
+     "min": 13.9,
+     "mean": 24.9,
+     "max": 35.2
+    },
+    "L1_U0": {
+     "min": 13.7,
+     "mean": 25.1,
+     "max": 35.5
+    },
+    "L1_U1": {
+     "min": 16.6,
+     "mean": 25.7,
+     "max": 32.7
+    },
+    "L2_U0": {
+     "min": 13.3,
+     "mean": 25.2,
+     "max": 36.0
+    },
+    "L2_U1": {
+     "min": 15.5,
+     "mean": 25.6,
+     "max": 33.3
+    }
+   }
+  }
+ },
+ "ladder_v3_to_v4": {
+  "1_V3_rebuilt": {
+   "inputs": {
+    "roofU": 1.867,
+    "wallU": 1.5,
+    "winU": 3.0,
+    "shgc": 0.6,
+    "lampW": 18.0,
+    "ach": 0.5,
+    "cool": 24.0,
+    "heat": 20.0,
+    "cop": 2.0,
+    "stairs_cond": true,
+    "corr_cond": "all",
+    "louver_tau": 0.5,
+    "wx": "TMYx"
+   },
+   "area": {
+    "zones": {
+     "L0_U0": {
+      "conditioned": false,
+      "area_m2": 26.0
+     },
+     "L0_C1": {
+      "conditioned": true,
+      "area_m2": 2639.4
+     },
+     "L1_U0": {
+      "conditioned": false,
+      "area_m2": 26.0
+     },
+     "L1_C1": {
+      "conditioned": true,
+      "area_m2": 2752.4
+     },
+     "L2_U0": {
+      "conditioned": false,
+      "area_m2": 26.0
+     },
+     "L2_C1": {
+      "conditioned": true,
+      "area_m2": 2752.4
+     }
+    },
+    "outline_m2": {
+     "L0": 2665.4,
+     "L1": 2778.4,
+     "L2": 2778.4
+    },
+    "conditioned_m2": 8144.2,
+    "unconditioned_m2": 77.9,
+    "by_level": {
+     "L0": {
+      "conditioned": 2639.4,
+      "unconditioned": 26.0
+     },
+     "L1": {
+      "conditioned": 2752.4,
+      "unconditioned": 26.0
+     },
+     "L2": {
+      "conditioned": 2752.4,
+      "unconditioned": 26.0
+     }
+    },
+    "stairs_m2": 57.6,
+    "voids_m2": {
+     "L0": 26.0,
+     "L1": 26.0,
+     "L2": 26.0
+    },
+    "glazed_m2": 1979.4,
+    "skylight_m2": 26.0,
+    "spaces_outside_envelope_m2": {
+     "L0": 0.0,
+     "L1": 0.0,
+     "L2": 0.0
+    },
+    "glazed_input_m2": 1979.8,
+    "n_shading": 92,
+    "levels_version": 2
+   },
+   "returncode": 0,
+   "severe": 0,
+   "fatal": 0,
+   "warnings": 10,
+   "warning_types": {
+    "ProcessSurfaceVertices: Possible non#planar surface:#, Max ## at Vertex # #": 9,
+    "Site:GroundTemperature:BuildingSurface: Some values fall outside the range of #C#": 1
+   },
+   "results": {
+    "cooling_load_kWh": 611496.7,
+    "heating_load_kWh": 25647.5,
+    "cooling_kWh_m2_cond": 75.1,
+    "heating_kWh_m2_cond": 3.1,
+    "peak_cooling_kW": 567.2,
+    "peak_heating_kW": 265.0,
+    "may_peak_cooling_kW": 443.1,
+    "lighting_kWh": 37455.6,
+    "equipment_kWh": 72279.9,
+    "cooling_elec_kWh_COP2": 305748.3,
+    "cooling_elec_kWh_COP3": 203832.2,
+    "cooling_elec_kWh_COP4": 152874.2
+   },
+   "unconditioned_air_C": {
+    "L0_U0": {
+     "min": 15.8,
+     "mean": 28.0,
+     "max": 42.8
+    },
+    "L1_U0": {
+     "min": 14.6,
+     "mean": 26.2,
+     "max": 39.4
+    },
+    "L2_U0": {
+     "min": 13.3,
+     "mean": 25.5,
+     "max": 39.9
+    }
+   }
+  },
+  "2_audit_derived_U_and_22C": {
+   "inputs": {
+    "roofU": 1.867,
+    "wallU": 1.41,
+    "winU": 3.34,
+    "shgc": 0.6,
+    "lampW": 18.0,
+    "ach": 0.5,
+    "cool": 24.0,
+    "heat": 22.0,
+    "cop": 2.0,
+    "stairs_cond": true,
+    "corr_cond": "all",
+    "louver_tau": 0.5,
+    "wx": "TMYx"
+   },
+   "area": {
+    "zones": {
+     "L0_U0": {
+      "conditioned": false,
+      "area_m2": 26.0
+     },
+     "L0_C1": {
+      "conditioned": true,
+      "area_m2": 2639.4
+     },
+     "L1_U0": {
+      "conditioned": false,
+      "area_m2": 26.0
+     },
+     "L1_C1": {
+      "conditioned": true,
+      "area_m2": 2752.4
+     },
+     "L2_U0": {
+      "conditioned": false,
+      "area_m2": 26.0
+     },
+     "L2_C1": {
+      "conditioned": true,
+      "area_m2": 2752.4
+     }
+    },
+    "outline_m2": {
+     "L0": 2665.4,
+     "L1": 2778.4,
+     "L2": 2778.4
+    },
+    "conditioned_m2": 8144.2,
+    "unconditioned_m2": 77.9,
+    "by_level": {
+     "L0": {
+      "conditioned": 2639.4,
+      "unconditioned": 26.0
+     },
+     "L1": {
+      "conditioned": 2752.4,
+      "unconditioned": 26.0
+     },
+     "L2": {
+      "conditioned": 2752.4,
+      "unconditioned": 26.0
+     }
+    },
+    "stairs_m2": 57.6,
+    "voids_m2": {
+     "L0": 26.0,
+     "L1": 26.0,
+     "L2": 26.0
+    },
+    "glazed_m2": 1979.4,
+    "skylight_m2": 26.0,
+    "spaces_outside_envelope_m2": {
+     "L0": 0.0,
+     "L1": 0.0,
+     "L2": 0.0
+    },
+    "glazed_input_m2": 1979.8,
+    "n_shading": 92,
+    "levels_version": 2
+   },
+   "returncode": 0,
+   "severe": 0,
+   "fatal": 0,
+   "warnings": 10,
+   "warning_types": {
+    "ProcessSurfaceVertices: Possible non#planar surface:#, Max ## at Vertex # #": 9,
+    "Site:GroundTemperature:BuildingSurface: Some values fall outside the range of #C#": 1
+   },
+   "results": {
+    "cooling_load_kWh": 609322.6,
+    "heating_load_kWh": 67793.6,
+    "cooling_kWh_m2_cond": 74.8,
+    "heating_kWh_m2_cond": 8.3,
+    "peak_cooling_kW": 569.5,
+    "peak_heating_kW": 411.9,
+    "may_peak_cooling_kW": 443.4,
+    "lighting_kWh": 37455.6,
+    "equipment_kWh": 72279.9,
+    "cooling_elec_kWh_COP2": 304661.3,
+    "cooling_elec_kWh_COP3": 203107.5,
+    "cooling_elec_kWh_COP4": 152330.7
+   },
+   "unconditioned_air_C": {
+    "L0_U0": {
+     "min": 15.7,
+     "mean": 28.0,
+     "max": 42.7
+    },
+    "L1_U0": {
+     "min": 14.5,
+     "mean": 26.2,
+     "max": 39.4
+    },
+    "L2_U0": {
+     "min": 13.2,
+     "mean": 25.4,
+     "max": 39.8
+    }
+   }
+  },
+  "3_opaque_shelves": {
+   "inputs": {
+    "roofU": 1.867,
+    "wallU": 1.41,
+    "winU": 3.34,
+    "shgc": 0.6,
+    "lampW": 18.0,
+    "ach": 0.5,
+    "cool": 24.0,
+    "heat": 22.0,
+    "cop": 2.0,
+    "stairs_cond": true,
+    "corr_cond": "all",
+    "louver_tau": 0.0,
+    "wx": "TMYx"
+   },
+   "area": {
+    "zones": {
+     "L0_U0": {
+      "conditioned": false,
+      "area_m2": 26.0
+     },
+     "L0_C1": {
+      "conditioned": true,
+      "area_m2": 2639.4
+     },
+     "L1_U0": {
+      "conditioned": false,
+      "area_m2": 26.0
+     },
+     "L1_C1": {
+      "conditioned": true,
+      "area_m2": 2752.4
+     },
+     "L2_U0": {
+      "conditioned": false,
+      "area_m2": 26.0
+     },
+     "L2_C1": {
+      "conditioned": true,
+      "area_m2": 2752.4
+     }
+    },
+    "outline_m2": {
+     "L0": 2665.4,
+     "L1": 2778.4,
+     "L2": 2778.4
+    },
+    "conditioned_m2": 8144.2,
+    "unconditioned_m2": 77.9,
+    "by_level": {
+     "L0": {
+      "conditioned": 2639.4,
+      "unconditioned": 26.0
+     },
+     "L1": {
+      "conditioned": 2752.4,
+      "unconditioned": 26.0
+     },
+     "L2": {
+      "conditioned": 2752.4,
+      "unconditioned": 26.0
+     }
+    },
+    "stairs_m2": 57.6,
+    "voids_m2": {
+     "L0": 26.0,
+     "L1": 26.0,
+     "L2": 26.0
+    },
+    "glazed_m2": 1979.4,
+    "skylight_m2": 26.0,
+    "spaces_outside_envelope_m2": {
+     "L0": 0.0,
+     "L1": 0.0,
+     "L2": 0.0
+    },
+    "glazed_input_m2": 1979.8,
+    "n_shading": 92,
+    "levels_version": 2
+   },
+   "returncode": 0,
+   "severe": 0,
+   "fatal": 0,
+   "warnings": 10,
+   "warning_types": {
+    "ProcessSurfaceVertices: Possible non#planar surface:#, Max ## at Vertex # #": 9,
+    "Site:GroundTemperature:BuildingSurface: Some values fall outside the range of #C#": 1
+   },
+   "results": {
+    "cooling_load_kWh": 608702.7,
+    "heating_load_kWh": 68119.4,
+    "cooling_kWh_m2_cond": 74.7,
+    "heating_kWh_m2_cond": 8.4,
+    "peak_cooling_kW": 569.4,
+    "peak_heating_kW": 412.1,
+    "may_peak_cooling_kW": 443.3,
+    "lighting_kWh": 37455.6,
+    "equipment_kWh": 72279.9,
+    "cooling_elec_kWh_COP2": 304351.4,
+    "cooling_elec_kWh_COP3": 202900.9,
+    "cooling_elec_kWh_COP4": 152175.7
+   },
+   "unconditioned_air_C": {
+    "L0_U0": {
+     "min": 15.7,
+     "mean": 28.0,
+     "max": 42.7
+    },
+    "L1_U0": {
+     "min": 14.5,
+     "mean": 26.2,
+     "max": 39.4
+    },
+    "L2_U0": {
+     "min": 13.1,
+     "mean": 25.4,
+     "max": 39.8
+    }
+   }
+  },
+  "4_corridor_stairs_unconditioned": {
+   "inputs": {
+    "roofU": 1.867,
+    "wallU": 1.41,
+    "winU": 3.34,
+    "shgc": 0.6,
+    "lampW": 18.0,
+    "ach": 0.5,
+    "cool": 24.0,
+    "heat": 22.0,
+    "cop": 2.0,
+    "stairs_cond": false,
+    "corr_cond": "none",
+    "louver_tau": 0.0,
+    "wx": "TMYx"
+   },
+   "area": {
+    "zones": {
+     "L0_U0": {
+      "conditioned": false,
+      "area_m2": 482.8
+     },
+     "L0_U1": {
+      "conditioned": false,
+      "area_m2": 15.7
+     },
+     "L0_U2": {
+      "conditioned": false,
+      "area_m2": 17.8
+     },
+     "L0_C3": {
+      "conditioned": true,
+      "area_m2": 1044.7
+     },
+     "L0_C4": {
+      "conditioned": true,
+      "area_m2": 1104.4
+     },
+     "L1_U0": {
+      "conditioned": false,
+      "area_m2": 501.6
+     },
+     "L1_U1": {
+      "conditioned": false,
+      "area_m2": 12.1
+     },
+     "L1_U2": {
+      "conditioned": false,
+      "area_m2": 21.6
+     },
+     "L1_C3": {
+      "conditioned": true,
+      "area_m2": 1121.6
+     },
+     "L1_C4": {
+      "conditioned": true,
+      "area_m2": 1121.5
+     },
+     "L2_U0": {
+      "conditioned": false,
+      "area_m2": 501.6
+     },
+     "L2_C1": {
+      "conditioned": true,
+      "area_m2": 1133.7
+     },
+     "L2_C2": {
+      "conditioned": true,
+      "area_m2": 1143.1
+     }
+    },
+    "outline_m2": {
+     "L0": 2665.4,
+     "L1": 2778.4,
+     "L2": 2778.3
+    },
+    "conditioned_m2": 6668.9,
+    "unconditioned_m2": 1553.2,
+    "by_level": {
+     "L0": {
+      "conditioned": 2149.1,
+      "unconditioned": 516.3
+     },
+     "L1": {
+      "conditioned": 2243.1,
+      "unconditioned": 535.3
+     },
+     "L2": {
+      "conditioned": 2276.7,
+      "unconditioned": 501.6
+     }
+    },
+    "stairs_m2": 57.6,
+    "voids_m2": {
+     "L0": 26.0,
+     "L1": 26.0,
+     "L2": 26.0
+    },
+    "glazed_m2": 1979.0,
+    "skylight_m2": 26.0,
+    "spaces_outside_envelope_m2": {
+     "L0": 0.0,
+     "L1": 0.0,
+     "L2": 0.0
+    },
+    "glazed_input_m2": 1979.8,
+    "n_shading": 92,
+    "levels_version": 2
+   },
+   "returncode": 0,
+   "severe": 0,
+   "fatal": 0,
+   "warnings": 12,
+   "warning_types": {
+    "ProcessSurfaceVertices: Possible non#planar surface:#, Max ## at Vertex # #": 9,
+    "Site:GroundTemperature:BuildingSurface: Some values fall outside the range of #C#": 1,
+    "Entered Zone Volumes differ from calculated zone volume(s)#": 1,
+    "CalculateZoneVolume: # zones are not fully enclosed# For more details use:  Output:Diagnostics,DisplayExtrawar": 1
+   },
+   "results": {
+    "cooling_load_kWh": 600620.3,
+    "heating_load_kWh": 67643.3,
+    "cooling_kWh_m2_cond": 90.1,
+    "heating_kWh_m2_cond": 10.1,
+    "peak_cooling_kW": 568.4,
+    "peak_heating_kW": 329.9,
+    "may_peak_cooling_kW": 425.0,
+    "lighting_kWh": 37455.4,
+    "equipment_kWh": 72279.9,
+    "cooling_elec_kWh_COP2": 300310.1,
+    "cooling_elec_kWh_COP3": 200206.8,
+    "cooling_elec_kWh_COP4": 150155.1
+   },
+   "unconditioned_air_C": {
+    "L0_U0": {
+     "min": 14.5,
+     "mean": 23.8,
+     "max": 32.6
+    },
+    "L0_U1": {
+     "min": 15.1,
+     "mean": 23.0,
+     "max": 30.2
+    },
+    "L0_U2": {
+     "min": 16.8,
+     "mean": 24.0,
+     "max": 30.8
+    },
+    "L1_U0": {
+     "min": 14.0,
+     "mean": 23.9,
+     "max": 33.1
+    },
+    "L1_U1": {
+     "min": 13.9,
+     "mean": 23.7,
+     "max": 32.1
+    },
+    "L1_U2": {
+     "min": 16.0,
+     "mean": 25.0,
+     "max": 32.1
+    },
+    "L2_U0": {
+     "min": 13.6,
+     "mean": 23.9,
+     "max": 33.6
+    }
+   }
+  },
+  "5_V4_storey_heights": {
+   "inputs": {
+    "roofU": 1.867,
+    "wallU": 1.41,
+    "winU": 3.34,
+    "shgc": 0.6,
+    "lampW": 18.0,
+    "ach": 0.5,
+    "cool": 24.0,
+    "heat": 22.0,
+    "cop": 2.0,
+    "stairs_cond": false,
+    "corr_cond": "none",
+    "louver_tau": 0.0,
+    "wx": "TMYx"
+   },
+   "area": {
+    "zones": {
+     "L0_U0": {
+      "conditioned": false,
+      "area_m2": 482.8
+     },
+     "L0_U1": {
+      "conditioned": false,
+      "area_m2": 15.7
+     },
+     "L0_U2": {
+      "conditioned": false,
+      "area_m2": 17.8
+     },
+     "L0_C3": {
+      "conditioned": true,
+      "area_m2": 1044.7
+     },
+     "L0_C4": {
+      "conditioned": true,
+      "area_m2": 1104.4
+     },
+     "L1_U0": {
+      "conditioned": false,
+      "area_m2": 501.6
+     },
+     "L1_U1": {
+      "conditioned": false,
+      "area_m2": 12.1
+     },
+     "L1_U2": {
+      "conditioned": false,
+      "area_m2": 21.6
+     },
+     "L1_C3": {
+      "conditioned": true,
+      "area_m2": 1121.6
+     },
+     "L1_C4": {
+      "conditioned": true,
+      "area_m2": 1121.5
+     },
+     "L2_U0": {
+      "conditioned": false,
+      "area_m2": 501.6
+     },
+     "L2_C1": {
+      "conditioned": true,
+      "area_m2": 1133.7
+     },
+     "L2_C2": {
+      "conditioned": true,
+      "area_m2": 1143.1
+     }
+    },
+    "outline_m2": {
+     "L0": 2665.4,
+     "L1": 2778.4,
+     "L2": 2778.3
+    },
+    "conditioned_m2": 6668.9,
+    "unconditioned_m2": 1553.2,
+    "by_level": {
+     "L0": {
+      "conditioned": 2149.1,
+      "unconditioned": 516.3
+     },
+     "L1": {
+      "conditioned": 2243.1,
+      "unconditioned": 535.3
+     },
+     "L2": {
+      "conditioned": 2276.7,
+      "unconditioned": 501.6
+     }
+    },
+    "stairs_m2": 57.6,
+    "voids_m2": {
+     "L0": 26.0,
+     "L1": 26.0,
+     "L2": 26.0
+    },
+    "glazed_m2": 1945.6,
+    "skylight_m2": 26.0,
+    "spaces_outside_envelope_m2": {
+     "L0": 0.0,
+     "L1": 0.0,
+     "L2": 0.0
+    },
+    "glazed_input_m2": 1946.4,
+    "n_shading": 92,
+    "levels_version": 2
+   },
+   "returncode": 0,
+   "severe": 0,
+   "fatal": 0,
+   "warnings": 12,
+   "warning_types": {
+    "ProcessSurfaceVertices: Possible non#planar surface:#, Max ## at Vertex # #": 9,
+    "Site:GroundTemperature:BuildingSurface: Some values fall outside the range of #C#": 1,
+    "Entered Zone Volumes differ from calculated zone volume(s)#": 1,
+    "CalculateZoneVolume: # zones are not fully enclosed# For more details use:  Output:Diagnostics,DisplayExtrawar": 1
+   },
+   "results": {
+    "cooling_load_kWh": 589519.6,
+    "heating_load_kWh": 65227.5,
+    "cooling_kWh_m2_cond": 88.4,
+    "heating_kWh_m2_cond": 9.8,
+    "peak_cooling_kW": 557.7,
+    "peak_heating_kW": 391.9,
+    "may_peak_cooling_kW": 418.7,
+    "lighting_kWh": 37455.4,
+    "equipment_kWh": 72279.9,
+    "cooling_elec_kWh_COP2": 294759.8,
+    "cooling_elec_kWh_COP3": 196506.5,
+    "cooling_elec_kWh_COP4": 147379.9
+   },
+   "unconditioned_air_C": {
+    "L0_U0": {
+     "min": 14.5,
+     "mean": 23.8,
+     "max": 32.7
+    },
+    "L0_U1": {
+     "min": 15.0,
+     "mean": 23.0,
+     "max": 30.4
+    },
+    "L0_U2": {
+     "min": 16.7,
+     "mean": 24.1,
+     "max": 30.9
+    },
+    "L1_U0": {
+     "min": 14.0,
+     "mean": 23.9,
+     "max": 33.1
+    },
+    "L1_U1": {
+     "min": 13.9,
+     "mean": 23.7,
+     "max": 32.0
+    },
+    "L1_U2": {
+     "min": 15.9,
+     "mean": 25.0,
+     "max": 32.0
+    },
+    "L2_U0": {
+     "min": 13.6,
+     "mean": 23.9,
+     "max": 33.5
+    }
+   }
+  }
+ }
+}
